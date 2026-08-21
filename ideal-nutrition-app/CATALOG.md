@@ -125,9 +125,32 @@ free meal; enrollment at store checkout. No third-party loyalty app — POS-side
 
 ## 8. Company
 
-(Filled from about-us / company-timeline / franchise pages — see
-`data-pipeline/raw/site_catalog.json` for the full agent capture.)
+- **Ideal Nutrition LLC**, founded 2016 by **Wolfgang Brunet** (Founder/CEO,
+  former South Florida law-enforcement officer); 2026 is the 10-year
+  anniversary (anniversary logo currently on-site)
+- Growth arc: 900 sq ft kitchen + 4 vehicles (2016) → first retail store WPB
+  (2019) → **first franchise location March 2020** → 43,000 sq ft flagship
+  kitchen (2022) → Inc. 5000 **#1757** national / #176 FL (2025) → 16 stores,
+  28+ refrigerated vehicles, new 45,000+ sq ft distribution center (2026)
+- Partnerships: **Miami Heat** (official partner since 2022), **Florida
+  Panthers** (official meal-prep company since 2024), **Miami Marlins**
+  (2025), Cognizant Classic (since 2021)
+- Community: 1,000+ lbs of meals donated weekly to shelters; Little Smiles;
+  "Save Lives, Save Money" discounts (military, veterans, first responders,
+  teachers, healthcare workers)
+- Employees: careers page claims "over 300" in one place and "200 (and
+  counting)" in another — inconsistent on their own site
+- Juices: **Ideal Juices** line launched 2026, powered by Monday Juicery
+  (Miami third-party cold-press supplier)
+- **Franchising:** public inquiry form plus a password-gated NDA franchise
+  portal at `api-v2.idealnutritionnow.com/franchise`; no public FDD/fee terms
+- Brand: green leaf identity with black/brand-yellow (#f7ca00) CTA palette,
+  Montserrat + Hanson Bold type
 
-- Founded 2016, West Palm Beach, FL; fresh-meal-prep delivery + retail
-- High-growth multi-location model expanding across Florida; actively
-  soliciting franchise inquiries (/pages/franchise)
+## 9. Data-quality notes
+
+- Macros for meals 34–36 (muffins, pancakes) are **per serving**, not per
+  container (e.g. pancakes: 4 servings × 80 cal), matching the label
+- The bare domain idealnutrition.com is an unrelated Kansas City site
+- Tier products (Bronze→Ideal) exist in the catalog but no public tier program
+- The employees figure conflicts on their own careers page (200 vs 300+)

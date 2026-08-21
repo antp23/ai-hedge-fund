@@ -2,9 +2,12 @@
  * Ideal Nutrition brand theme.
  *
  * Palette sampled from idealnutritionnow.com (Shopify theme CSS):
- * forest greens #14702c / #30783b, mint accent #45bea6, washes #ddfaf4 / #ecf1d9,
- * ink #252223, Inter type. Kept as a single token layer so the app can be
- * shown white-labeled by swapping this file.
+ * greens #14702c / #30783b (the leaf identity + health/eco accents),
+ * brand CTA yellow #f7ca00 (--colors_secondary), ink #252223,
+ * mint accent #45bea6, washes #ddfaf4 / #ecf1d9. Site type is
+ * Montserrat + Hanson Bold; the app uses system faces for the MVP.
+ * Kept as a single token layer so the app can be shown white-labeled
+ * by swapping this file.
  */
 
 export const palette = {
@@ -22,7 +25,7 @@ export const palette = {
   cream: '#faf9f4',
   danger: '#b3402a',
   warning: '#c98a12',
-  gold: '#c9a227',
+  gold: '#f7ca00',
 } as const;
 
 export const theme = {

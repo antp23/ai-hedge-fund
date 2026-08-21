@@ -1,8 +1,49 @@
 {
  "founded": 2016,
  "tagline": "Fresh, never frozen. Chef-crafted meals across Florida.",
- "story": "",
- "timeline": [],
+ "story": "Founded in 2016 by Wolfgang Brunet, a former South Florida law-enforcement officer, Ideal Nutrition grew from a 900 sq ft kitchen and four vehicles into Florida's leading fresh meal-prep company \u2014 two high-capacity kitchens including a 43,000 sq ft flagship, a 28+ vehicle refrigerated fleet, 16 retail stores, and an Inc. 5000 ranking (#1757, 2025). Official partner of the Miami Heat, Florida Panthers, and Cognizant Classic. Franchising since 2020.",
+ "timeline": [
+  {
+   "year": "2016",
+   "event": "Founded; began in a 900 sq ft commercial kitchen with a fleet of four vehicles"
+  },
+  {
+   "year": "2017-2018",
+   "event": "Growth via online purchases and home/office deliveries on value proposition of quality at an affordable price"
+  },
+  {
+   "year": "2019",
+   "event": "First walk-in retail location opened in West Palm Beach (February); upstairs office added \u2014 first step toward formal HQ"
+  },
+  {
+   "year": "2020",
+   "event": "First FRANCHISE retail location opened (March 2020)"
+  },
+  {
+   "year": "2021",
+   "event": "Relocated to 10,000 sq ft kitchen; added 11 fleet vehicles; corporate HQ launched; new storefronts Boca Raton and Palm Beach Gardens; yearly partnership with Cognizant Classic (formerly Honda Classic) began"
+  },
+  {
+   "year": "2022",
+   "event": "Opened flagship 43,000 sq ft kitchen off Haverhill Road (central production/logistics hub); became official partner of the Miami Heat"
+  },
+  {
+   "year": "2023",
+   "event": "Storefronts: Miami (March), Wellington (April), Stuart (December); began delivering to Miami-Dade County"
+  },
+  {
+   "year": "2024",
+   "event": "Became official meal prep company of the Florida Panthers (Stache Dash + community wellness); moved into larger premium office space; delivery extended south to Homestead; rolled out 4 marketing vehicles"
+  },
+  {
+   "year": "2025",
+   "event": "Updated sustainable packaging (10+ tons plastic saved); strengthened Miami Marlins partnership; INC 5000 recognition (#1757 national, #176 FL, #81 South FL, #31 consumer services); fleet grew to 28+ branded vehicles; storefronts opened in Gainesville, Fort Lauderdale, St. Petersburg, Lake Nona, Port St. Lucie; delivery extended north to Orlando and west to Naples"
+  },
+  {
+   "year": "2026",
+   "event": "10-year anniversary; storefronts added in Miramar, Boynton Beach, Estero, Lake Mary, Tampa with more planned; launched Ideal Juices (cold-pressed, powered by Monday Juicery); added new 45,000+ sq ft distribution center"
+  }
+ ],
  "foodSafety": [
   "Fresh, never frozen \u2014 meals stay fresh up to 12 days refrigerated, with a printed Consume By date",
   "Plated and packaged at USDA- and Florida DBPR-approved temperature-controlled facilities",

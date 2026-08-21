@@ -2392,6 +2392,153 @@
      "raw HTML files saved under /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/; parsed zone JSON at /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/zip_zones.json and county extract at .../county_pages.json"
     ]
    }
+  },
+  "company_tech": {
+   "summary": "Cataloged Ideal Nutrition company story (founded 2016 by Wolfgang Brunet, ex-law-enforcement; INC 5000 #1757 in 2025; 10-year timeline), franchise program (franchising since 2020; public inquiry form plus a password-gated NDA franchise portal on custom backend api-v2.idealnutritionnow.com; no terms public), tech stack (Shopify, custom private theme 'in-shopify-theme', Recharge subscriptions, Klaviyo, Analyzify GA4, PageFly, Lucky Orange, Shoplift, Zendesk, accessiBe, Zigpoll, Avada SEO, Instafeed, Elfsight, Consentmo, HulkApps forms), and brand (black + yellow #f7ca00, Montserrat body / Hanson Bold display, anniversary logo, 'Stop Cooking, Start Saving'). All pages returned 200; franchise, news, and events-and-partnerships pages have little or no unique body content (noted in data). Raw HTML saved under /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/.",
+   "data": {
+    "company": {
+     "founded": "2016",
+     "founders": [
+      {
+       "name": "Wolfgang Brunet",
+       "title": "Founder and CEO",
+       "background": "Former South Florida law enforcement officer; started the company to share the benefits he experienced from eating prepared meals made with whole, real ingredients"
+      }
+     ],
+     "legal_name": "Ideal Nutrition LLC",
+     "mission": "Create affordable, delicious, and healthy meals through teamwork, innovation, and a positive work environment, while maintaining an unwavering commitment to delivering a consistently high-quality product",
+     "story_highlights": [
+      "Began 2016 in a 900 sq ft commercial kitchen with a fleet of four vehicles",
+      "Healthy meal prep service serving Florida: Orlando to Homestead, East Coast to Fort Myers; goal of full statewide coverage",
+      "Now operates two high-capacity kitchens plus a centralized distribution center; flagship 43,000 sq ft kitchen off Haverhill Road (West Palm Beach) is the central production/logistics hub; new 45,000+ sq ft distribution center added in 2026",
+      "Delivers thousands of meals each week across Florida; fleet grew to 28+ branded vehicles by 2025 plus 4 marketing-specific vehicles (2024)",
+      "INC 5000 2025: ranked #1757 nationally (first year on list), #176 in Florida, #81 in South Florida, #31 nationally in consumer services",
+      "Sports partnerships: Cognizant Classic / formerly Honda Classic (yearly, since 2021), Miami Heat official partner (since 2022), Florida Panthers official meal prep company (since 2024, Stache Dash support), Miami Marlins choice for healthy prepared meals (2025)",
+      "2025 sustainable packaging launch eliminates 10+ tons of plastic waste in 2025 alone; containers 100% recycled material, recyclable, BPA free",
+      "Community: donates 1,000+ pounds of meals weekly to local shelters; supports Little Smiles (South Florida children's nonprofit); 'Save Lives, Save Money' discounts for active-duty military, veterans, first responders, teachers, healthcare workers; pet adoption/education/disaster-relief charity work",
+      "2026 marks the company's 10-year anniversary (site running an anniversary logo); launched Ideal Juices cold-pressed juice line powered by Monday Juicery ($8.49/juice, five SKUs: Greens, Roots, Zest, Citrus, Amber)",
+      "Meals plated/packaged at USDA- and Florida DBPR-approved temperature-controlled facilities with daily sanitation and QA inspection; 40+ meals on menu, new meals weekly, $8.49/meal price point, free delivery on subscriptions"
+     ],
+     "growth_stats": {
+      "revenue": null,
+      "meals_sold": "'Millions of Healthy Meals Sold' (careers page claim; no exact figure)",
+      "employees": "Careers page states both 'over 300 dedicated employees' and a stat block '200 Employees (and Counting)' \u2014 internally inconsistent; page also contains leftover lorem-ipsum placeholder text",
+      "other": [
+       "Thousands of meals delivered each week",
+       "'Highest Rated Meal Prep in Florida' (self-claim)",
+       "INC 5000 2025 rank #1757 of 5000",
+       "31 location/delivery-area pages listed in footer, ~19 retail storefronts named in timeline"
+      ]
+     },
+     "timeline": [
+      {
+       "year": "2016",
+       "event": "Founded; began in a 900 sq ft commercial kitchen with a fleet of four vehicles"
+      },
+      {
+       "year": "2017-2018",
+       "event": "Growth via online purchases and home/office deliveries on value proposition of quality at an affordable price"
+      },
+      {
+       "year": "2019",
+       "event": "First walk-in retail location opened in West Palm Beach (February); upstairs office added \u2014 first step toward formal HQ"
+      },
+      {
+       "year": "2020",
+       "event": "First FRANCHISE retail location opened (March 2020)"
+      },
+      {
+       "year": "2021",
+       "event": "Relocated to 10,000 sq ft kitchen; added 11 fleet vehicles; corporate HQ launched; new storefronts Boca Raton and Palm Beach Gardens; yearly partnership with Cognizant Classic (formerly Honda Classic) began"
+      },
+      {
+       "year": "2022",
+       "event": "Opened flagship 43,000 sq ft kitchen off Haverhill Road (central production/logistics hub); became official partner of the Miami Heat"
+      },
+      {
+       "year": "2023",
+       "event": "Storefronts: Miami (March), Wellington (April), Stuart (December); began delivering to Miami-Dade County"
+      },
+      {
+       "year": "2024",
+       "event": "Became official meal prep company of the Florida Panthers (Stache Dash + community wellness); moved into larger premium office space; delivery extended south to Homestead; rolled out 4 marketing vehicles"
+      },
+      {
+       "year": "2025",
+       "event": "Updated sustainable packaging (10+ tons plastic saved); strengthened Miami Marlins partnership; INC 5000 recognition (#1757 national, #176 FL, #81 South FL, #31 consumer services); fleet grew to 28+ branded vehicles; storefronts opened in Gainesville, Fort Lauderdale, St. Petersburg, Lake Nona, Port St. Lucie; delivery extended north to Orlando and west to Naples"
+      },
+      {
+       "year": "2026",
+       "event": "10-year anniversary; storefronts added in Miramar, Boynton Beach, Estero, Lake Mary, Tampa with more planned; launched Ideal Juices (cold-pressed, powered by Monday Juicery); added new 45,000+ sq ft distribution center"
+      }
+     ]
+    },
+    "franchise": {
+     "is_franchising": true,
+     "since": "March 2020 (first franchise retail location per company timeline)",
+     "terms_shown": "None public. No fees, royalties, investment ranges, or FDD details on the site. /pages/franchise contains only an iframe to https://api-v2.idealnutritionnow.com/franchise \u2014 a password-gated 'Ideal Nutrition Franchise Portal' with a 3-step flow: (1) enter access password provided by the Ideal Nutrition team, (2) e-sign a Non-Disclosure Agreement (name/email/title/company + drawn signature), (3) view a confidential franchise manual. /pages/franchise-inquiry hosts a public application form (HulkApps Form Builder) reviewed by the 'Ideal Nutrition home office'.",
+     "pitch_points": [
+      "Positioned as franchise opportunity with 'one of INC 5000's fastest growing private companies in America'",
+      "Applications submitted to home office for thorough review",
+      "Confidential materials (franchise manual) released only after password access + signed NDA",
+      "Custom in-house backend (api-v2.idealnutritionnow.com) runs the franchise portal \u2014 not a third-party franchise SaaS"
+     ]
+    },
+    "tech_stack": {
+     "platform": "Shopify (store: ideal-nutrition-now.myshopify.com, shop_id 43089821856; Shop Pay / shop.app checkout, Shopify Web Pixels Manager; bilingual EN/Espanol storefront)",
+     "theme": "Custom private theme 'in-shopify-theme/master' (schema_name 'Ideal Nutrition', schema_version 1.0.0, theme id 184321081708, theme_store_id null \u2014 not a theme-store theme; Vite-hashed bundles in-theme.DpnZ4MH4.js / in-theme.hyz5_J7d.css, theme version t/178; Splide.js 4.1.4 carousel via jsdelivr)",
+     "subscription_app": "Recharge (static.rechargecdn.com/assets/js/widget.min.js script tag; products carry native Shopify selling_plan_groups)",
+     "loyalty_app": "None detected on-site. Retail loyalty is an in-store POS points program ($2.50 spent = 1 point; 100 points = free meal, join at retail checkout); online 'rewards' = subscription perks (free delivery, priority delivery dates) plus first-responder/military/teacher/healthcare discount program. GrowaveWishlist/PushOwl/Okendo strings on pages are PageFly's integration catalog, not installed apps",
+     "sms_or_push_app": "Klaviyo (email + onsite, company_id WKBvNF, klaviyo-email-marketing-sms embed block); no dedicated SMS app (Postscript/Attentive) detected",
+     "reviews_app": "None actively rendering. Theme JS contains Okendo metafield hooks (okendoProductReviewAverageValue/Count) but no Okendo widget script; no Judge.me/Loox/Yotpo/Stamped scripts. Elfsight widget platform loaded (static.elfsight.com + apps.elfsight.com, app id f179570c-35b7-4b9d-8eea-c7f53f374c17) \u2014 likely powers testimonials/reviews embed",
+     "analytics": [
+      "Analyzify GA4 & Ads Tracking Shopify app (an_ga4_gads, an_fb, an_gtm, an_gtag_ss server-side gtag modules)",
+      "Google Analytics 4 via gtag (G-P7DHQH7X9Y)",
+      "Lucky Orange session recording/heatmaps (site-id 2f766875)",
+      "Shoplift A/B testing / CRO (shoplift.ai, price-test observers in theme)",
+      "Zigpoll surveys/polls (accountId 6696c251922950380bc7e291)",
+      "Veritone pixel (pixel.veritone-ce.com, pixel-id 94b31727-30f4-4d3b-b565-3646d4fa88ee) \u2014 ad attribution",
+      "Shopify Web Pixels Manager (sandboxed customer events)"
+     ],
+     "other_apps": [
+      "PageFly Landing Page Builder (extension 01a01da9-...; gmap, instagram, facebook, htmlvideo elements)",
+      "HulkApps Form Builder (powers franchise-inquiry and other forms)",
+      "Consentmo GDPR cookie consent (gdpr-backpack)",
+      "Zendesk chat/support widget (key 699d4b24-bb63-4453-9e17-dc96d12760c8)",
+      "accessiBe accessibility widget (acsbapp.com, leadColor #146ff8)",
+      "Instafeed Instagram feed (cdn.nfcube.com)",
+      "Avada SEO Suite (seo.apps.avada.io)",
+      "Elfsight widget platform",
+      "Custom in-house backend: api-v2.idealnutritionnow.com (franchise NDA portal; company runs custom APIs alongside Shopify)",
+      "Google Fonts (Montserrat variable)"
+     ]
+    },
+    "brand": {
+     "logo_url": "https://idealnutritionnow.com/cdn/shop/files/anniversary-logo_1088x.png (current = 10-year anniversary variant of logo)",
+     "primary_colors": {
+      "primary_black": "#000000 (--colors_primary)",
+      "brand_yellow_cta": "#f7ca00 (--colors_secondary; CTA buttons; hover #e6ba00; light tint #fff2b9)",
+      "text_dark": "#252223 (--colors_default)",
+      "warning_yellow": "#ffc529",
+      "danger_red": "#ee4343",
+      "green_accent": "#30763c / #30783b (health/eco accents)",
+      "neutrals": "#5b5b5b, #c1c9c9, #f3f4f4, #f8f8f8"
+     },
+     "fonts": {
+      "body_and_ui": "Montserrat (Google Fonts variable 100-900, italic; 109 uses in theme CSS \u2014 dominant face)",
+      "display": "Hanson Bold (custom @font-face, HansonBold.woff2 self-hosted, weight 700 \u2014 headline/display font)"
+     },
+     "tagline": "Hero: 'Stop Cooking, Start Saving'. SEO/OG title: 'Florida's Fresh & Healthy Meal Delivery Service'. Recurring triad: 'Fresh, Healthy, and Convenient'. Advantage bullets: Clean Ingredients, Always Fresh, Macro Friendly, Chef Crafted, Locally Made, Community Focused, USDA and FDA certified, $8.49/meal",
+     "tone_notes": "Energetic, value-forward ('affordable', '$8.49/meal', 'free delivery'), health/macro-focused, community- and service-member-oriented (founder ex-law-enforcement, first-responder discounts, charity), family-feel customer service voice, eco-conscious messaging, bilingual EN/ES, black-and-yellow athletic aesthetic (Hanson Bold display + Montserrat)"
+    },
+    "page_notes": {
+     "franchise": "Body is only the gated iframe portal (api-v2.idealnutritionnow.com/franchise); no marketing copy",
+     "news": "Renders a contact/support template (phone, email, live chat, Support/Sales departments) \u2014 no news articles",
+     "events-and-partnerships": "Empty body \u2014 nav/footer only",
+     "ideal-careers": "Contains leftover placeholder content ('Heading 4', lorem ipsum); job listings routed to Indeed.com",
+     "raw_html_dir": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/"
+    }
+   }
   }
  }
 }

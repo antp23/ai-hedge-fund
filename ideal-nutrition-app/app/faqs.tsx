@@ -80,6 +80,27 @@ export default function FaqsScreen() {
           <Text style={styles.muted}>FAQs loading…</Text>
         ) : null}
       </View>
+
+      {company?.story ? (
+        <>
+          <Text style={styles.storyHeading}>Our story</Text>
+          <Card>
+            <Text style={styles.answer}>{company.story}</Text>
+          </Card>
+          {company.timeline.length > 0 ? (
+            <Card style={{ marginTop: theme.spacing(2) }}>
+              {company.timeline.map((t) => (
+                <Row key={t.year} style={{ alignItems: 'flex-start', marginVertical: 4 }}>
+                  <Text style={styles.timelineYear}>{t.year}</Text>
+                  <Text style={[styles.answer, { flex: 1, marginTop: 0 }]}>
+                    {t.event}
+                  </Text>
+                </Row>
+              ))}
+            </Card>
+          ) : null}
+        </>
+      ) : null}
       <View style={{ height: 32 }} />
     </ScrollView>
   );
@@ -97,4 +118,15 @@ const styles = StyleSheet.create({
     marginTop: theme.spacing(2),
   },
   muted: { ...theme.text.caption, color: theme.colors.textMuted },
+  storyHeading: {
+    ...theme.text.title,
+    color: theme.colors.text,
+    marginTop: theme.spacing(6),
+    marginBottom: theme.spacing(2.5),
+  },
+  timelineYear: {
+    ...theme.text.label,
+    color: theme.colors.primary,
+    width: 76,
+  },
 });
