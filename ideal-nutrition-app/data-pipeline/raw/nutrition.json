@@ -1,0 +1,878 @@
+{
+ "06-blackened-shrimp-fajita-with-brown-rice-and-black-bean-salsa-gf": {
+  "calories": 550,
+  "protein_g": 27,
+  "carbs_g": 50,
+  "fat_g": 29,
+  "other_facts": "Nutrition Facts panel on graphic: Saturated Fat 5.9g, Trans Fat 0g, Cholesterol 155mg, Sodium 981mg, Fiber 7.5g, Total Sugars 3.9g, 0g Added Sugars; 1 serving per container, Serving Size 1 Meal, Net Wt 12.3oz (350g); Contains: Shellfish; UPC 810090515021; BPA Free, Microwave/Dishwasher/Freezer Safe",
+  "badges": [
+   "GF",
+   "Gluten Free",
+   "Made with Real Vegetables",
+   "No Added Sugar",
+   "No Artificial Flavors",
+   "No Added GMOs",
+   "Good Source of Fiber",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "greens": {
+  "calories": 50,
+  "protein_g": 1,
+  "carbs_g": 12,
+  "fat_g": 0,
+  "other_facts": "Nutrition Facts label (GreensNutritionalLabel.png): Serving Size 1 Bottle; Saturated Fat 0g, Trans Fat 0g, Cholesterol 0mg, Sodium 80mg, Dietary Fiber 1g, Total Sugars 7g (0g added), Calcium 88mg, Iron 2mg, Potassium 793mg. Ingredients: Cucumber, Spinach, Celery, Lemon, Dandelion. Label says 'Distributed by Monday' (mondayjuice.com), Miami FL \u2014 third-party cold-pressed juice supplier, not an Ideal Nutrition icons graphic",
+  "badges": [
+   "Cold Pressed | Never Heated",
+   "Keep Refrigerated | Shake Well"
+  ],
+  "source": "label-image"
+ },
+ "16-chicken-tikka-masala-with-long-grain-white-rice-gf": {
+  "calories": 486,
+  "protein_g": 44,
+  "carbs_g": 44,
+  "fat_g": 18,
+  "other_facts": "Nutrition Facts panel on graphic: Saturated Fat 7g, Trans Fat 0g, Cholesterol 125mg, Sodium 720mg, Fiber 2g, Total Sugars 4g, 0g Added Sugars; 1 serving per container, Serving Size 1 Meal, Net Wt 13oz (369g); Contains: Dairy; UPC 810090515007",
+  "badges": [
+   "GF",
+   "High Protein",
+   "No Added Sugar",
+   "Gluten Free",
+   "Made with Real Chicken Breast",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "36-chocolate-chip-protein-pancakes": {
+  "calories": 80,
+  "protein_g": 4,
+  "carbs_g": 7,
+  "fat_g": 2,
+  "other_facts": "IMPORTANT: macros are PER PANCAKE \u2014 4 servings per container, Serving Size 1 Pancake (so full container = 320 cal, 16g protein, 8g fat, 28g carbs). Panel: Saturated Fat 1g, Trans Fat 0g, Cholesterol 10mg, Sodium 65mg, Fiber 1g, Total Sugars 7g, 0g Added Sugars; Net Wt 11oz (311g); Contains Allergens: Milk, Wheat, Soy; UPC 810090510347",
+  "badges": [
+   "Made with Real Chocolate Chips",
+   "Made with Whey Protein",
+   "No Added Sugar",
+   "Portion Controlled",
+   "Made Fresh",
+   "Chef Crafted",
+   "Microwave Ready"
+  ],
+  "source": "icons-image"
+ },
+ "13-grilled-bbq-chicken-with-roasted-peppers-and-creamy-mac-n-cheese": {
+  "calories": 559,
+  "protein_g": 63,
+  "carbs_g": 46,
+  "fat_g": 15,
+  "other_facts": "Nutrition Facts panel on graphic: Saturated Fat 8g, Trans Fat 0g, Cholesterol 145mg, Sodium 1,180mg, Fiber 3g, Total Sugars 8g, Incl. 5g Added Sugars; 1 serving per container, Serving Size 1 Meal, Net Wt 12oz (340g); Contains: Milk, Wheat; UPC 810090515090",
+  "badges": [
+   "High Protein",
+   "Made with Real Cheddar Cheese",
+   "Made with Roasted Peppers",
+   "Made with Real Chicken Breast",
+   "Chef Crafted",
+   "No Artificial Flavors",
+   "Portion Controlled"
+  ],
+  "source": "icons-image"
+ },
+ "12-southwest-chicken-bowl-with-cilantro-rice-pico-de-gallo-and-sour-cream-gf": {
+  "calories": 462,
+  "protein_g": 32,
+  "carbs_g": 45,
+  "fat_g": 18,
+  "other_facts": "Nutrition Facts panel on graphic: Saturated Fat 1g, Trans Fat 0g, Cholesterol 90mg, Sodium 390mg, Fiber 2g, Total Sugars 0g, 0g Added Sugars; Serving Size 1 Meal + Sauce, Net Wt 15oz (425g); Sour cream contains Milk; sour cream side: Cal 90, Fat 10g, Carbs 1.5g, Protein 1; UPC 810090514970",
+  "badges": [
+   "GF",
+   "32g High Protein",
+   "No Added Sugar",
+   "Gluten Free",
+   "Made with Chicken Breast",
+   "Made with Real Vegetables",
+   "No Artificial Flavors",
+   "No Added GMOs"
+  ],
+  "source": "icons-image"
+ },
+ "18-paleo-grilled-chicken-and-sweet-potato-mash-gf": {
+  "calories": 378,
+  "protein_g": 42,
+  "carbs_g": 25,
+  "fat_g": 14,
+  "other_facts": "Macros from packaging graphic 20_PA_1_copy.jpg (in all_images, icons_url was null). Panel: Saturated Fat 1g, Trans Fat 0g, Cholesterol 140mg, Sodium 270mg, Fiber 4g, Total Sugars 4.5g, 0g Added Sugars; Serving Size 1 Meal+Sauce, Net Wt 12oz (340g); Sauce contains Eggs, Soy; sauce side: Cal 108, Fat 12g, Salt 190mg, Carbs 2g, Protein 0g; UPC 810090510170. body_html also lists: High Protein, Low Sodium, Gluten Free, No Added Sugar, No Added GMOs, No Artificial Flavors (matches graphic)",
+  "badges": [
+   "GF",
+   "High Protein",
+   "Low Sodium",
+   "Gluten Free",
+   "No Added Sugar",
+   "Made with Grilled Chicken Breast",
+   "No Added GMOs",
+   "No Artificial Flavors"
+  ],
+  "source": "label-image"
+ },
+ "3418513434": {
+  "calories": 360,
+  "protein_g": 40,
+  "carbs_g": 25,
+  "fat_g": 12,
+  "other_facts": "Nutrition Facts panel on graphic: Saturated Fat 5g, Trans Fat 0g, Cholesterol 280mg, Sodium 250mg, Fiber 4g, Total Sugars 3g, 0g Added Sugars; 1 serving per container, Serving Size 1 Meal, Net Wt 12oz (340g); Contains: Eggs, Milk, Wheat; UPC 810090510371",
+  "badges": [
+   "High Protein",
+   "Made Fresh",
+   "No Added Sugar",
+   "Made with Real Eggs",
+   "Made with Fresh Pico de Gallo",
+   "Breakfast Favorite",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "10-crispy-italian-chicken-with-garlic-mashed-potatoes-and-asparagus": {
+  "calories": 599,
+  "protein_g": 46,
+  "carbs_g": 38,
+  "fat_g": 31,
+  "other_facts": "Serving size 1 Meal, 1 serving per container, Net Wt 12.5oz (355g). Nutrition Facts panel: Sat Fat 13g, Trans Fat 0g, Cholesterol 155mg, Sodium 820mg, Fiber 4g, Total Sugars 3g (0g added). Contains: Wheat, Egg, Milk. UPC 810090514925.",
+  "badges": [
+   "High Protein",
+   "Made with Real Chicken Breast",
+   "No Added Sugar",
+   "No Artificial Flavors",
+   "No Added GMOs",
+   "Chef Crafted",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "33-vegan-butternut-squash-risotto-with-roasted-carrots-and-spinach-gf": {
+  "calories": 516,
+  "protein_g": 13,
+  "carbs_g": 69,
+  "fat_g": 24,
+  "other_facts": "Macros found on packaging label image (second image in all_images), not in body_html. Serving size 1 Meal, Net Wt 11oz (311g). Nutrition Facts panel: Sat Fat 4.2g, Trans Fat 0g, Cholesterol 0mg, Sodium 620mg, Fiber 7g, Total Sugars 8g (0g added). Contains: Tree Nuts, Sesame. UPC 810090511245. Body_html claims (no macros): Plant-Based, Cholesterol Free, Gluten Free, No Added Sugar, No Artificial Flavors, No Added GMOs, Chef Crafted.",
+  "badges": [
+   "V",
+   "GF",
+   "All Natural",
+   "No Artificial Flavors",
+   "No Added GMOs",
+   "Gluten Free"
+  ],
+  "source": "label-image"
+ },
+ "03-island-jerk-chicken-with-creamy-mashed-potatoes-and-seasoned-green-beans-gf": {
+  "calories": 460,
+  "protein_g": 45,
+  "carbs_g": 29,
+  "fat_g": 20,
+  "other_facts": "Serving size 1 Meal, Net Wt 12.5oz (355g). Nutrition Facts panel: Sat Fat 8g, Trans Fat 0g, Cholesterol 180mg, Sodium 820mg, Fiber 4g, Total Sugars 3g (0g added). Contains: Milk. UPC 810090510705.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "No Added Sugar",
+   "Gluten Free",
+   "Made with Chicken Breast",
+   "Made with Real Vegetables",
+   "No Artificial Flavors",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "17-paleo-chimichurri-chicken-meatballs-with-roasted-sweet-potato-wedges-gf": {
+  "calories": 559,
+  "protein_g": 47,
+  "carbs_g": 28,
+  "fat_g": 31,
+  "other_facts": "Serving size 1 Meal + Sauce, Net Wt 11.5oz (326g). Nutrition Facts panel: Sat Fat 5g, Trans Fat 0g, Cholesterol 155mg, Sodium 890mg, Fiber 5g, Total Sugars 7g (0g added). Contains: Egg, Soy. Label also prints Chimichurri Sauce nutritional info as shown: Cal:118, Fats:20g, Salt:260mg, Carbs:1.5g, Protein:1g (transcribed verbatim; the fats figure appears inconsistent with 118 cal). UPC 810090515137.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "No Added Sugar",
+   "Made with Chicken Breast",
+   "No Added GMOs",
+   "Gluten Free",
+   "No Artificial Flavors",
+   "Made Fresh"
+  ],
+  "source": "icons-image"
+ },
+ "42-honey-cranberry-chicken-wrap": {
+  "calories": 587,
+  "protein_g": 42,
+  "carbs_g": 48,
+  "fat_g": 27,
+  "other_facts": "Serving size 1 Meal, Net Wt 10.7oz (303g). Nutrition Facts panel: Sat Fat 5g, Trans Fat 0g, Cholesterol 95mg, Sodium 1,020mg, Fiber 4g, Total Sugars 15g (9g added). Contains: Wheat, Egg, Tree Nuts (Pecans). UPC 810090515106.",
+  "badges": [
+   "High Protein",
+   "Made Fresh",
+   "Made with Chicken Breast",
+   "Made with Real Honey",
+   "Made with Arugula",
+   "Made with Cranberries",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "02-signature-chicken-scampi-with-creamy-fettuccine-pasta": {
+  "calories": 501,
+  "protein_g": 44,
+  "carbs_g": 45,
+  "fat_g": 17,
+  "other_facts": "Serving size 1 Meal, Net Wt 10oz (284g). Nutrition Facts panel: Sat Fat 4g, Trans Fat 0g, Cholesterol 260mg, Sodium 300mg, Fiber 2, Total Sugars 4g (0g added). Contains: Milk, Wheat. UPC 810090515014.",
+  "badges": [
+   "High Protein",
+   "No Added Sugar",
+   "Made with Real Parmesan Cheese",
+   "Made with Real Chicken",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "16-paleo-korean-chicken-bowl-with-lemon-garlic-charred-broccoli-and-cauliflower-rice-gf": {
+  "calories": 272,
+  "protein_g": 35,
+  "carbs_g": 15,
+  "fat_g": 8,
+  "other_facts": "Serving size 1 Meal, Net Wt 12oz (340g). Nutrition Facts panel: Sat Fat 1.5g, Trans Fat 0g, Cholesterol 110mg, Sodium 720mg, Fiber 5g, Total Sugars 9g (6g added). Contains: Sesame, Soy. UPC 810090512037.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "Low Calories",
+   "Gluten Free",
+   "High in Fiber",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "2918512929": {
+  "calories": 188,
+  "protein_g": 12,
+  "carbs_g": 28,
+  "fat_g": 4,
+  "other_facts": "Macros are per serving; serving size 1 Muffin, 3 servings per container, Net Wt 5.9oz (169g). Nutrition Facts panel per serving: Sat Fat .5g, Trans Fat 0g, Cholesterol 15mg, Sodium 170mg, Fiber 2g, Total Sugars 14g (14g added). Contains: Eggs, Milk, Wheat, Soy. UPC 810090510323.",
+  "badges": [
+   "Made with Cocoa Powder",
+   "Portion Controlled",
+   "Made with Real Eggs",
+   "Made with Whey Protein",
+   "Made with Real Chocolate",
+   "Perfect On-the-Go Snack",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "22-keto-homestyle-buffalo-ranch-chicken-patty-with-loaded-cauliflower-mash-gf": {
+  "calories": 492,
+  "protein_g": 30,
+  "carbs_g": 8,
+  "fat_g": 40,
+  "other_facts": "Nutrition Facts panel: Total Fat 40g (Sat Fat 8g, Trans Fat 0g), Cholesterol 200mg, Sodium 660mg, Total Carb 8g, Fiber 5g, Total Sugars 1g (0g added), Protein 30g. Serving size 1 Meal + Sauce, 1 serving/container, Net Wt 10oz (283g). Vitamin D 5%, Calcium 30%, Iron 30%, Potassium 15%. Contains Milk; sauce contains Milk, Eggs. Sauce nutritional info: Cal 108, Fats 12g, Salt 190mg, Carbs 2g, Protein 0g. UPC 810090515151.",
+  "badges": [
+   "GF",
+   "Keto",
+   "High Protein",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Made with Real Chicken Breast",
+   "No Added Sugar",
+   "Gluten Free",
+   "Low Carb"
+  ],
+  "source": "icons-image"
+ },
+ "zest": {
+  "calories": 170,
+  "protein_g": 2,
+  "carbs_g": 42,
+  "fat_g": 0.5,
+  "other_facts": "Nutrition Facts from back-label image (ZEST_Back_label.png): Serving size 1 bottle; Calories 170; Total Fat 0.5g (Sat 0g, Trans 0g); Cholesterol 0mg; Sodium 5mg; Total Carbohydrate 42g; Dietary Fiber 0g; Total Sugars 34g (0g added); Protein 2g; Vitamin D 0mcg, Calcium 39mg 4%, Iron 1mg 6%, Potassium 521mg 10%. Ingredients: Watermelon, Pineapple, Apple, Lemon, Lime, Beet. 16 oz cold-pressed juice per body text. Label says 'Distributed by Monday, Miami FL' (co-packer). Hydration/energy/antioxidant claims are from body_html marketing copy, not the label.",
+  "badges": [
+   "Cold Pressed",
+   "Never Heated",
+   "BPA-free",
+   "Hydration Boost",
+   "Natural Energy",
+   "Antioxidant Support"
+  ],
+  "source": "label-image"
+ },
+ "23-keto-cheesy-chicken-fajita-bowl-gf": {
+  "calories": 437,
+  "protein_g": 30,
+  "carbs_g": 6,
+  "fat_g": 33,
+  "other_facts": "Nutrition Facts panel: Total Fat 33g (Sat Fat 11g, Trans Fat 0g), Cholesterol 130mg, Sodium 790mg, Total Carb 6g, Fiber 1g, Total Sugars 2g (0g added), Protein 30g. Serving size 1 Meal, 1 serving/container, Net Wt 9oz (255g). Vitamin D 2%, Calcium 20%, Iron 7%, Potassium 10%. Contains Milk. UPC 810090514857.",
+  "badges": [
+   "GF",
+   "Keto",
+   "High Protein",
+   "Low Carb",
+   "Gluten Free",
+   "No Artificial Flavors",
+   "No Added Sugar",
+   "Made with Real Chicken Breast",
+   "No Added GMOs"
+  ],
+  "source": "icons-image"
+ },
+ "26-keto-grilled-chicken-caprese-with-baby-arugula-and-balsamic-roasted-squash-gf": {
+  "calories": 362,
+  "protein_g": 30,
+  "carbs_g": 4,
+  "fat_g": 26,
+  "other_facts": "Nutrition Facts panel: Total Fat 26g (Sat Fat 8g, Trans Fat 0g), Cholesterol 120mg, Sodium 602mg, Total Carb 4g, Fiber 2g, Total Sugars 1g (0g added), Protein 30g. Serving size 1 Meal, 1 serving/container, Net Wt 12oz (340g). Vitamin A 15%, Calcium 24%, Iron 7%, Potassium 10%. Contains allergens: Milk. UPC 810090514659.",
+  "badges": [
+   "GF",
+   "Keto",
+   "High Protein",
+   "Low Calories",
+   "Gluten Free",
+   "No Added Sugar",
+   "Made with Grilled Chicken Breast",
+   "Made with Fresh Mozzarella",
+   "Low Carb"
+  ],
+  "source": "icons-image"
+ },
+ "05-chicken-and-plantain-rice-bowl-gf": {
+  "calories": 568,
+  "protein_g": 32,
+  "carbs_g": 58,
+  "fat_g": 24,
+  "other_facts": "Nutrition Facts panel: Total Fat 24g (Sat Fat 3g, Trans Fat 0g), Cholesterol 90mg, Sodium 555mg, Total Carb 58g, Fiber 2g, Total Sugars 8g (0g added), Protein 32g. Serving size 1 Meal+Sauce, 1 serving/container, Net Wt 14oz (400g). Vitamin D 0%, Calcium 4%, Iron 20%, Potassium 7%. Garlic Cream Sauce nutritional info: Cal 132, Fats 12g, Salt 166mg, Carbs 5g, Protein 1g; sauce contains Milk, Eggs. UPC 810090511702.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "No Added Sugar",
+   "Gluten Free",
+   "Made with Chicken Breast",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "All Natural"
+  ],
+  "source": "icons-image"
+ },
+ "strawberry-parfait": {
+  "calories": 435,
+  "protein_g": 14,
+  "carbs_g": 58,
+  "fat_g": 8,
+  "other_facts": "Only image is a product photo showing the lid label with macro chips: '435 CAL', '14g Protein', '8g Fat', and a carbs chip read as '58g Carbs' \u2014 calories/protein/fat are clearly legible at zoom; the carbs second digit is from a low-resolution photo (best reading 58, verify if precision matters). No macros in body_html. From body_html: Ingredients \u2014 Kontos Premium Greek Yogurt (cow and goat milk), Honey Almond Granola, fresh locally sourced strawberries; Contains: Dairy, Wheat.",
+  "badges": [],
+  "source": "label-image"
+ },
+ "31-vegan-high-protein-lentils-gf": {
+  "calories": 370,
+  "protein_g": 22,
+  "carbs_g": 62,
+  "fat_g": 9,
+  "other_facts": "Nutrition Facts panel: Total Fat 9g (Sat Fat 0g, Trans Fat 0g), Cholesterol 0mg, Sodium 135mg, Total Carb 62g, Fiber 12g (44% DV), Total Sugars 3g (incl. 1g added), Protein 22g. Serving size 1 Meal, 1 serving/container, Net Wt 10oz (283g). Vitamin D 0%, Calcium 6%, Iron 45%, Potassium 20%. UPC 810090510729.",
+  "badges": [
+   "V",
+   "GF",
+   "Vegan",
+   "Plant-Based",
+   "Cholesterol Free",
+   "Gluten Free",
+   "Excellent Source of Fiber",
+   "Made with Real Ingredients",
+   "No Artificial Flavors"
+  ],
+  "source": "icons-image"
+ },
+ "3018513030": {
+  "calories": 212,
+  "protein_g": 11,
+  "carbs_g": 36,
+  "fat_g": 4,
+  "other_facts": "Macros are per serving (1 muffin); 3 servings per container, so headline 212 cal / 11g protein / 4g fat / 36g carbs is per muffin. Nutrition Facts panel: Total Fat 4g (Sat Fat .5g, Trans Fat 0g), Cholesterol 15mg, Sodium 130mg, Total Carb 36g, Fiber 3g (20% DV), Total Sugars 12g, Protein 11g. Net Wt 5.8oz (164g). Vitamin D 250%, Calcium 2%, Iron 30%, Potassium 4%. Contains Eggs, Wheat, Milk, Soy. Not gluten-free. UPC 810090510330.",
+  "badges": [
+   "Made with Real Fruit",
+   "Made with Organic Baking Powder",
+   "Made with Real Eggs",
+   "Made with Whey Protein",
+   "Made with Madagascar Vanilla",
+   "No Artificial Flavors",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "40-creamy-coconut-overnight-oats-with-milk-chocolate-chips-gf": {
+  "calories": 440,
+  "protein_g": 13,
+  "carbs_g": 50,
+  "fat_g": 22,
+  "other_facts": "Nutrition Facts panel: Total Fat 22g (28% DV), Sat Fat 10g (50%), Trans Fat 0g, Cholesterol 0mg, Sodium 5mg, Total Carb 50g (18%), Fiber 8g (28%), Total Sugars 7g, 0g Added Sugars, Protein 13g. Vitamin D 0%, Calcium 6%, Iron 19%, Potassium 10%. Serving: 1 meal, Net Wt 12oz (340g). Contains: Tree Nuts, Soy, Milk. UPC 810090512075.",
+  "badges": [
+   "GF",
+   "Gluten Free",
+   "Made with Whole Grain Oats",
+   "No Added Sugar",
+   "Good Source of Fiber",
+   "No Added GMOs",
+   "Made with Real Coconut",
+   "No Artificial Flavors"
+  ],
+  "source": "icons-image"
+ },
+ "amber": {
+  "calories": 160,
+  "protein_g": 1,
+  "carbs_g": 39,
+  "fat_g": 0,
+  "other_facts": "Nutrition Facts label (AmberNutritionalLabel.png): Serving Size 1 Bottle. Total Fat 0g, Sat/Trans Fat 0g, Cholesterol 0mg, Sodium 75mg (3%), Total Carbohydrate 39g (14%), Dietary Fiber 1g (4%), Total Sugars 27g, 0g Added Sugars, Protein 1g. Vitamin D 0mcg, Calcium 53mg (4%), Iron 1mg (6%), Potassium 687mg (15%). Ingredients: Apple, Carrot, Jicama, Lime, Ginger, Turmeric. Label text: 'Cold pressed | Never heated', 'Keep refrigerated, shake well'. Label is branded 'Distributed by Monday' (Monday Juice, Miami FL). Body copy claims: antioxidant defense, anti-inflammatory support, hydration + vitamin C; 16 oz cold-pressed juice.",
+  "badges": [],
+  "source": "label-image"
+ },
+ "18-paleo-buffalo-chicken-with-spaghetti-squash-gf": {
+  "calories": 253,
+  "protein_g": 40,
+  "carbs_g": 5,
+  "fat_g": 9,
+  "other_facts": "Nutrition Facts panel: Total Fat 9g (11%), Sat Fat 1g (15%), Trans Fat 0g, Cholesterol 103mg (34%), Sodium 1000mg (43%), Total Carb 5g (2%), Fiber 2g (7%), Total Sugars 1g, 0g Added Sugars, Protein 40g. Serving: 1 meal, Net Wt 11oz (312g). Sauce contains Soy; sauce nutritional info: Cal 30, Fat 2.5g, Salt 800mg, Carbs 2g, Protein 0g. UPC 810090510590.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "No Artificial Flavors",
+   "Gluten Free",
+   "No Added Sugar",
+   "Made with Grilled Chicken Breast",
+   "Low Calories",
+   "No Added GMOs",
+   "Paleo"
+  ],
+  "source": "icons-image"
+ },
+ "25-keto-shepherds-pie-gf": {
+  "calories": 614,
+  "protein_g": 36,
+  "carbs_g": 14,
+  "fat_g": 46,
+  "other_facts": "Nutrition Facts panel: Total Fat 46g (59%), Sat Fat 21g (105%), Trans Fat 0g, Cholesterol 151mg (50%), Sodium 1200mg (55%), Total Carb 14g (5%), Fiber 2.8g (10%), Total Sugars 4g, 0g Added Sugars, Protein 36g. Vitamin D 2%, Calcium 25%, Iron 20%, Potassium 17%. Serving: 1 meal, Net Wt 9oz (257g). Contains: Milk. UPC 810090511115.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "High in Healthy Fats",
+   "Gluten Free",
+   "Made with Real Ingredients",
+   "All Natural",
+   "No Artificial Flavors",
+   "No Added GMOs",
+   "Keto"
+  ],
+  "source": "icons-image"
+ },
+ "44-pulled-chicken-by-the-oz-gf": {
+  "calories": 308,
+  "protein_g": 64,
+  "carbs_g": 0,
+  "fat_g": 3.4,
+  "other_facts": "Nutrition Facts panel: Total Fat 3.4g (4%), Sat Fat 1g (5%), Trans Fat 0g, Cholesterol 133mg (44%), Sodium 200mg (10%), Total Carb 0g, Fiber 0g, Total Sugars 0g, 0g Added Sugars, Protein 64g. Iron 11%, Potassium 15%. Serving: 1 meal, Net Wt 10oz (283g). Ingredients: Chicken Breast (Salt, Black Pepper, Granulated Garlic, Rice Bran Oil). UPC 810090510415.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "Low Calories",
+   "Gluten Free",
+   "Zero Carbs",
+   "No Added Sugar",
+   "Made with Grilled Chicken Breast",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "blueberry-parfait": {
+  "calories": 435,
+  "protein_g": 14,
+  "carbs_g": 58,
+  "fat_g": 8,
+  "other_facts": "Macros read from the physical package label visible in the product photo (web_in_parfait_blueberry.png), pills reading '435 CAL / 14g Protein / 58g Carbs / 8g Fat'. Photo is low resolution and label is at an angle: 435 cal and 14g protein are unambiguous; 58g carbs and 8g fat are the consistent readings across multiple enhanced crops but the digits are near the photo's resolution limit. Body text: Greek yogurt with blueberries, honey almond granola, honey drizzle. Ingredients: Kontos Premium Greek Yogurt, Honey Almond Granola, fresh locally sourced blueberries. Contains: Dairy, Treenuts.",
+  "badges": [],
+  "source": "label-image"
+ },
+ "40-ranchero-breakfast-hash-with-shredded-cheddar-and-bbq-aioli-gf": {
+  "calories": 565,
+  "protein_g": 42,
+  "carbs_g": 16,
+  "fat_g": 37,
+  "other_facts": "Nutrition Facts panel: Total Fat 37g (47%), Sat Fat 8g (40%), Trans Fat 0g, Cholesterol 488mg (162%), Sodium 900mg (39%), Total Carb 16g (5%), Fiber 0g (2%), Total Sugars 1g, 0g Added Sugars, Protein 42g. Vitamin A 19%, Calcium 7%, Iron 17%, Potassium 14%. Serving: 1 Meal+Sauce, Net Wt 14oz (397g). Contains: Egg, Milk, Soy. Sauce nutritional info: Cal 132, Fat 12g, Salt 166mg, Carbs 5g, Protein 1g. UPC 810090514611.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "Made with Real Cheddar Cheese",
+   "Gluten Free",
+   "No Added Sugar",
+   "Made with Chicken Breast",
+   "Made with Real Eggs",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "09-korean-ground-beef-with-brown-rice-gf": {
+  "calories": 490,
+  "protein_g": 22,
+  "carbs_g": 33,
+  "fat_g": 30,
+  "other_facts": "Nutrition Facts panel: Total Fat 30g (Sat Fat 1g, Trans Fat 0g), Cholesterol 120mg, Sodium 390mg, Total Carb 33g, Fiber 2g, Total Sugars 3g (0g added), Protein 22g. Net Wt 12oz (340g), 1 serving per container. Contains: Soy, Fish, Shellfish. UPC 810090514888.",
+  "badges": [
+   "GF",
+   "Made with Real Ground Beef",
+   "No Added Sugar",
+   "High Protein",
+   "Gluten Free",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "citrus": {
+  "calories": 210,
+  "protein_g": 2,
+  "carbs_g": 44,
+  "fat_g": 0,
+  "other_facts": "FDA Nutrition Facts label (CitrusNutritionalLabel.png): Serving Size 1 Bottle; Total Fat 0g, Sodium 190mg, Total Carbohydrate 44g (Fiber 1g, Total Sugars 29g, 0g added), Protein 2g, Potassium 639mg (15% DV), Calcium 50mg, Iron 1mg. Ingredients: Pineapple, Orange, Apple, Lemon, Turmeric, Ghost Pepper. Distributed by Monday (mondayjuice.com), Miami FL. body_html had marketing copy only (Immune Support / Metabolic Boost / Digestive Support), no macros.",
+  "badges": [
+   "Cold Pressed | Never Heated",
+   "Keep Refrigerated"
+  ],
+  "source": "label-image"
+ },
+ "37-protein-packed-breakfast-skillet-gf": {
+  "calories": 492,
+  "protein_g": 34,
+  "carbs_g": 31,
+  "fat_g": 28,
+  "other_facts": "Nutrition Facts panel: Total Fat 28g (Sat Fat 8g, Trans Fat 0g), Cholesterol 420mg, Sodium 980mg, Total Carb 31g, Fiber 5g, Total Sugars 3g (0g added), Protein 34g. Net Wt 14oz (397g). Contains: Eggs, Soy. UPC 810090515120.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "Made with Real Vegetables",
+   "No Added Sugar",
+   "Made with Whole Eggs",
+   "Chef Crafted",
+   "Gluten Free",
+   "Microwave Ready"
+  ],
+  "source": "icons-image"
+ },
+ "19-paleo-smoky-pork-tenderloin-with-sweet-potato-mash-and-asparagus-gf-2": {
+  "calories": 410,
+  "protein_g": 36,
+  "carbs_g": 43,
+  "fat_g": 17,
+  "other_facts": "Nutrition Facts panel: Total Fat 17g (Sat Fat 8g, Trans Fat 0g), Cholesterol 35mg, Sodium 115mg, Total Carb 43g, Fiber 13g, Total Sugars 7g (5g added), Protein 36g. Net Wt 11oz (312g). Contains: Tree Nuts. UPC 810090510163.",
+  "badges": [
+   "GF",
+   "High Protein",
+   "No Artificial Flavors",
+   "Gluten Free",
+   "Made with Pork Tenderloin",
+   "Made with Sweet Potatoes",
+   "Excellent Source of Fiber",
+   "No Added GMOs"
+  ],
+  "source": "icons-image"
+ },
+ "43-grilled-chicken-caesar-wrap-with-caesar-dressing": {
+  "calories": 540,
+  "protein_g": 33,
+  "carbs_g": 42,
+  "fat_g": 28,
+  "other_facts": "Nutrition Facts panel (Serving Size 1 Meal+Sauce): Total Fat 28g (Sat Fat 5g, Trans Fat 0g), Cholesterol 100mg, Sodium 1010mg, Total Carb 42g, Fiber 3g, Total Sugars 1g (0g added), Protein 33g. Net Wt 11oz (311g). Contains: Wheat, Milk; sauce contains Fish (Anchovies), Milk. Sauce nutritional info: Cal 148, Fat 16g, Sodium 250mg, Carbs 1g, Protein 0g. UPC 810090510095.",
+  "badges": [
+   "High Protein",
+   "Made Fresh",
+   "Made with Grilled Chicken Breast",
+   "No Added Sugar",
+   "Made with Organic Arugula",
+   "Made with Real Parmesan Cheese",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "29-vegan-bean-stew-gf": {
+  "calories": 304,
+  "protein_g": 10,
+  "carbs_g": 57,
+  "fat_g": 4,
+  "other_facts": "Nutrition Facts panel: Total Fat 4g (Sat Fat .5g, Trans Fat 0g), Cholesterol 0mg, Sodium 180mg, Total Carb 57g, Fiber 14g, Total Sugars 2g (0g added), Protein 10g. Net Wt 12oz (340g). UPC 810090511870.",
+  "badges": [
+   "V",
+   "GF",
+   "Vegan",
+   "Cholesterol Free",
+   "Gluten Free",
+   "No Added Sugar",
+   "Excellent Source of Fiber",
+   "Made with Real Ingredients",
+   "All Natural"
+  ],
+  "source": "icons-image"
+ },
+ "26-vegetarian-lemon-ricotta-farfalle-with-spinach": {
+  "calories": 286,
+  "protein_g": 12,
+  "carbs_g": 40,
+  "fat_g": 10,
+  "other_facts": "Label headline reads 'Vegetarian Lemon Ricotta Farfalle with Spinach' (no V/GF roundel). Nutrition Facts panel: Total Fat 10g (Sat Fat 2g, Trans Fat 0g), Cholesterol 15mg, Sodium 135mg, Total Carb 40g, Fiber 3g, Total Sugars 1g (0g added), Protein 12g. Net Wt 9.8oz (277g). Contains: Milk, Wheat. UPC 810090511894.",
+  "badges": [
+   "All Natural",
+   "No Artificial Flavors",
+   "No Added GMOs",
+   "Made with Real Ingredients",
+   "Made with Fresh Spinach",
+   "Low Calories",
+   "No Added Sugar"
+  ],
+  "source": "icons-image"
+ },
+ "14-mojo-pulled-pork-with-garlic-cream-sauce-gf": {
+  "calories": 650,
+  "protein_g": 41,
+  "carbs_g": 58,
+  "fat_g": 32,
+  "other_facts": "Nutrition Facts panel: Sat Fat 8g, Trans Fat 0g, Cholesterol 80mg, Sodium 840mg, Fiber 7g, Total Sugars 6g, 0g Added Sugars. Serving: 1 Meal + Sauce, Net Wt 14oz (397g). Garlic Cream Sauce separately: 132 cal, 12g fat, 5g carbs, 1g protein, 166mg salt. Sauce contains Milk, Eggs. UPC 810090515144.",
+  "badges": [
+   "High Protein",
+   "No Added Sugar",
+   "Made with Brown Rice & Pinto Beans",
+   "Gluten Free",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Good Source of Fiber",
+   "GF"
+  ],
+  "source": "icons-image"
+ },
+ "roots": {
+  "calories": 180,
+  "protein_g": 1,
+  "carbs_g": 42,
+  "fat_g": 0,
+  "other_facts": "Nutrition Facts label (RootsNutritionalLabel.png): Serving 1 Bottle, Sodium 40mg, Dietary Fiber 1g, Total Sugars 29g, 0g Added Sugars, Calcium 114mg, Iron 3mg, Potassium 988mg. Ingredients: carrot, apple, pineapple, beet, orange, lemon, ginger. Label says 'Distributed by Monday, Miami FL' (Monday Juice co-brand). Body text claims: Circulation Support, Recovery Support, Natural Energy; 16 oz cold-pressed juice.",
+  "badges": [
+   "Cold Pressed",
+   "Never Heated",
+   "Keep Refrigerated"
+  ],
+  "source": "label-image"
+ },
+ "31-vegetarian-tuscan-kale-and-white-bean-stew-with-parmesan-and-herbs-gf": {
+  "calories": 196,
+  "protein_g": 16,
+  "carbs_g": 38,
+  "fat_g": 4,
+  "other_facts": "Nutrition Facts panel: Sat Fat 0g, Trans Fat 0g, Cholesterol 10mg, Sodium 800mg, Fiber 14g, Total Sugars 1g, 0g Added Sugars. Serving: 1 Meal, Net Wt 10oz (283g). Contains Soy, Dairy. UPC 810090514376.",
+  "badges": [
+   "All Natural",
+   "No Added GMOs",
+   "Excellent Source of Fiber",
+   "Vegetarian Friendly",
+   "No Artificial Flavors",
+   "Made with Real Ingredients",
+   "Low Calories",
+   "GF"
+  ],
+  "source": "icons-image"
+ },
+ "14-healthy-tex-mex-chicken-enchiladas-with-cilantro-brown-rice-and-melted-cheese": {
+  "calories": 577,
+  "protein_g": 46,
+  "carbs_g": 60,
+  "fat_g": 17,
+  "other_facts": "Macros from the current 2026 packaging graphic found in all_images (icons_url was null): 577 cal / 46g P / 17g F / 60g C; its Nutrition Facts panel matches (Sat Fat 7g, Cholesterol 105mg, Sodium 980mg, Fiber 4g, Total Sugars 3g, 0g Added Sugars, Net Wt 13oz/386g, Contains Wheat, Milk, UPC 810090511443). An older standalone Nutrition Facts label image in the gallery shows different values: 520 cal, 44g carbs, same 46g protein / 17g fat. Body_html claims mirror the badges.",
+  "badges": [
+   "High Protein",
+   "No Added Sugar",
+   "Made with Real Chicken Breast",
+   "Made with Brown Rice",
+   "All Natural",
+   "No Artificial Flavors",
+   "No Added GMOs"
+  ],
+  "source": "label-image"
+ },
+ "16-short-rib-tortellini-with-mushroom-cream-sauce-parmesan-and-herbs": {
+  "calories": 502,
+  "protein_g": 31,
+  "carbs_g": 48,
+  "fat_g": 22,
+  "other_facts": "Nutrition Facts panel: Sat Fat 10g, Trans Fat 0.5g, Cholesterol 105mg, Sodium 1,180mg, Fiber 3g, Total Sugars 4g, 0g Added Sugars. Serving: 1 Meal, Net Wt 10oz (283g). Contains Milk, Wheat, Egg. UPC 810090515076.",
+  "badges": [
+   "High Protein",
+   "No Added Sugar",
+   "No Added MSG",
+   "Made with Roasted Mushrooms",
+   "Made with Real Ingredients",
+   "No Artificial Flavors",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ },
+ "mango-coconut-parfait": {
+  "calories": 356,
+  "protein_g": 20,
+  "carbs_g": 42,
+  "fat_g": 16,
+  "other_facts": "The 'hero' image is actually the package sleeve label showing macro strip: 356 Calories, 20 Protein, 16 Fat, 42 Carbs, 9 Fiber (numbers printed without 'g' units). Contains: Dairy, Treenuts (Pecans). Ingredients include Greek yogurt (cow and goat milk), honey, maple pecan granola, coconut flakes, mango. UPC 810090512914.",
+  "badges": [
+   "Premium Heirloom Greek Yogurt (printed 'REMIUM HEIRLOOM')",
+   "All Natural",
+   "No Artificial Flavors or Sweeteners",
+   "Made with Organic Ingredients"
+  ],
+  "source": "label-image"
+ },
+ "29-vegetarian-spinach-and-ricotta-ravioli-with-arrabiata-sauce-and-parmesan": {
+  "calories": 393,
+  "protein_g": 20,
+  "carbs_g": 44,
+  "fat_g": 17,
+  "other_facts": "Nutrition Facts panel: Sat Fat 7g, Trans Fat 0g, Cholesterol 44mg, Sodium 840mg, Fiber 4g, Total Sugars 8g, 0g Added Sugars. Serving: 1 Meal, Net Wt 10oz (283g). Contains Eggs, Milk, Wheat. UPC 810090513027.",
+  "badges": [
+   "Vegetarian",
+   "No Artificial Flavors",
+   "Made with Real Parmesan Cheese",
+   "No Added Sugar",
+   "Made with Spinach & Ricotta",
+   "Made with Real Ingredients",
+   "Chef Crafted"
+  ],
+  "source": "icons-image"
+ },
+ "03-protein-packed-turkey-taco-bowl-with-brown-rice-gf": {
+  "calories": 480,
+  "protein_g": 30,
+  "carbs_g": 50,
+  "fat_g": 20,
+  "other_facts": "Label panel: Total Fat 20g, Sat Fat 2.5g, Trans Fat 0g, Cholesterol 130mg, Sodium 420mg, Total Carb 50g, Fiber 5g, Total Sugars 4g (0g added), Protein 30g. Serving: 1 Meal + Sauce, Net Wt 13oz (368g). Sauce (sour cream) adds Cal 66, Fat 6g, Salt 10mg, Carbs 2g, Protein 1g. Contains Milk.",
+  "badges": [
+   "High Protein",
+   "No Added Sugar",
+   "Made with Lean Ground Turkey",
+   "Gluten Free",
+   "No Added GMOs",
+   "No Artificial Flavors",
+   "Ready in Minutes",
+   "GF"
+  ],
+  "source": "icons-image"
+ },
+ "07-gluten-free-chicken-parmigiana-with-creamy-yukon-mash-gf": {
+  "calories": 514,
+  "protein_g": 49,
+  "carbs_g": 33,
+  "fat_g": 22,
+  "other_facts": "Label panel: Total Fat 22g, Sat Fat 10g, Trans Fat 0.5g, Cholesterol 190mg, Sodium 1,100mg, Total Carb 33g, Fiber 3g, Total Sugars 4g (1g added), Protein 49g. Serving: 1 Meal, Net Wt 13oz (369g). Contains Milk.",
+  "badges": [
+   "49g High Protein",
+   "Gluten Free",
+   "Made with Real Mozzarella Cheese",
+   "Made with Chicken Breast",
+   "Chef Crafted",
+   "No Artificial Flavors",
+   "Made Fresh",
+   "GF"
+  ],
+  "source": "icons-image"
+ },
+ "38-southwest-breakfast-quesadilla-with-fresh-pico-de-gallo-sour-cream": {
+  "calories": 616,
+  "protein_g": 27,
+  "carbs_g": 40,
+  "fat_g": 40,
+  "other_facts": "Label panel: Total Fat 40g, Sat Fat 19g, Trans Fat 0.5g, Cholesterol 480mg, Sodium 900mg, Total Carb 40g, Fiber 3g, Total Sugars 5g (1g added), Protein 27g. Serving: 1 Meal + Sauce, Net Wt 11oz (311g). Sour cream sauce adds Cal 90, Fat 10g, Salt 16mg, Carbs 1.5g, Protein 1g. Contains Eggs, Milk, Soy, Wheat.",
+  "badges": [
+   "High Protein",
+   "Made with Real Cheddar Cheese",
+   "No Added Sugar",
+   "Made with Real Eggs",
+   "Made with Fresh Pico de Gallo",
+   "Made Fresh",
+   "Microwave Ready"
+  ],
+  "source": "icons-image"
+ },
+ "28-vegan-roasted-vegetable-lo-mein-with-toasted-sesame-and-edamame": {
+  "calories": 236,
+  "protein_g": 11.7,
+  "carbs_g": 40,
+  "fat_g": 3.5,
+  "other_facts": "Label panel: Total Fat 3.5g, Sat Fat 0.6g, Trans Fat 0g, Cholesterol 0mg, Sodium 150mg, Total Carb 40g, Fiber 5.5g, Total Sugars 6.1g (0g added), Protein 11.7g. Serving: 1 Meal, Net Wt 11oz (311g). Contains Wheat, Soy, Sesame.",
+  "badges": [
+   "Plant-Based",
+   "Dairy Free",
+   "No Added GMOs",
+   "Cholesterol Free",
+   "Good Source of Fiber",
+   "Low Fat",
+   "No Artificial Flavors",
+   "V (Vegan)"
+  ],
+  "source": "icons-image"
+ },
+ "23-keto-slow-cooked-turkey-chili-with-zucchini-cheese-and-sour-cream-gf": {
+  "calories": 365,
+  "protein_g": 30,
+  "carbs_g": 10,
+  "fat_g": 25,
+  "other_facts": "Label panel: Total Fat 25g, Sat Fat 6g, Trans Fat 0g, Cholesterol 170mg, Sodium 450mg, Total Carb 10g, Fiber 5g, Total Sugars 1g (0g added), Protein 30g. Serving: 1 Meal + Sauce, Net Wt 12oz (340g). Contains Milk.",
+  "badges": [
+   "High Protein",
+   "No Artificial Flavors",
+   "Made with Real Ingredients",
+   "Gluten Free",
+   "No Added Sugar",
+   "Made with Real Ground Turkey",
+   "Low Carb",
+   "GF"
+  ],
+  "source": "icons-image"
+ },
+ "08-korean-bbq-style-chicken-thighs-with-sticky-rice-gf": {
+  "calories": 463,
+  "protein_g": 35,
+  "carbs_g": 51,
+  "fat_g": 15,
+  "other_facts": "Label panel: Total Fat 15g, Sat Fat 3g, Trans Fat 0g, Cholesterol 130mg, Sodium 850mg, Total Carb 51g, Fiber 4g, Total Sugars 3g (0g added), Protein 35g. Serving: 1 Meal, Net Wt 10oz (283g). Contains allergens: Fish, Shellfish, Sesame, Soy.",
+  "badges": [
+   "35g High Protein",
+   "No Added Sugar",
+   "Gluten Free",
+   "No Added GMOs",
+   "Made Fresh",
+   "No Artificial Flavors",
+   "Ready in Minutes",
+   "GF"
+  ],
+  "source": "icons-image"
+ },
+ "01-firecracker-meatballs": {
+  "calories": 532,
+  "protein_g": 30,
+  "carbs_g": 45,
+  "fat_g": 28,
+  "other_facts": "Label panel: Total Fat 28g, Sat Fat 6g, Trans Fat 1g, Cholesterol 160mg, Sodium 800mg, Total Carb 45g, Fiber 5g, Total Sugars 3g (0g added), Protein 30g. Serving: 1 Meal + Sauce, Net Wt 13oz (368g). Sauce adds Cal 100, Fat 10g, Salt 95mg, Carbs 2g, Protein 0g. Contains Eggs, Sesame, Soy, Wheat, Milk.",
+  "badges": [
+   "30g High Protein",
+   "No Added Sugar",
+   "Good Source of Fiber",
+   "Made with Real Beef",
+   "Made with Real Vegetables",
+   "No Artificial Flavors",
+   "Ready in Minutes"
+  ],
+  "source": "icons-image"
+ }
+}

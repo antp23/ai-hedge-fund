@@ -34,17 +34,17 @@ export default function CartScreen() {
     return null;
   }, [cart.kind, cart.planId, plans]);
 
-  // Auto-match the plan to box size when subscribing.
+  // Live model: local weekly subscription unlocks at 12 meals (16 if shipped).
+  const minMeals = activePlan?.mealsPerWeek ?? 12;
+  const subscriptionQualified = count >= minMeals;
+
+  // Default to the local weekly plan when subscribing.
   useEffect(() => {
     if (cart.kind !== 'subscription' || plans.length === 0) return;
-    const eligible = [...plans]
-      .sort((a, b) => b.mealsPerWeek - a.mealsPerWeek)
-      .find((p) => count >= p.mealsPerWeek);
-    const fallback = [...plans].sort((a, b) => a.mealsPerWeek - b.mealsPerWeek)[0];
-    const target = (eligible ?? fallback).id;
-    if (cart.planId !== target) cart.setPlan(target);
+    const target = plans.find((p) => p.id === 'weekly-local') ?? plans[0];
+    if (cart.planId !== target.id) cart.setPlan(target.id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cart.kind, count, plans]);
+  }, [cart.kind, plans]);
 
   useEffect(() => {
     if (cart.lines.length === 0) {
@@ -108,16 +108,13 @@ export default function CartScreen() {
             {cart.kind === 'subscription' ? (
               <Card style={styles.planCard}>
                 <Text style={styles.planTitle}>
-                  {activePlan
-                    ? `${activePlan.label} · ${Math.round(activePlan.discount * 100)}% off`
-                    : 'Weekly box'}
+                  {subscriptionQualified
+                    ? '✅ You’ve qualified for subscription & free delivery'
+                    : `${count}/${minMeals} meals · Add ${minMeals - count} more for subscription & free delivery`}
                 </Text>
                 <Text style={styles.planBody}>
                   {activePlan?.description ??
-                    'Pick your meals each week, pause or skip anytime.'}
-                  {activePlan && count < activePlan.mealsPerWeek
-                    ? `\nAdd ${activePlan.mealsPerWeek - count} more to fill your ${activePlan.mealsPerWeek}-meal box.`
-                    : ''}
+                    'Pick 12+ meals each week for free delivery. Swap meals anytime; skip or cancel whenever.'}
                 </Text>
               </Card>
             ) : null}
@@ -164,7 +161,12 @@ export default function CartScreen() {
                 You’ll earn {quote.pointsToEarn} points with this order
               </Text>
               <Button
-                label="Choose pickup or delivery →"
+                label={
+                  cart.kind === 'subscription' && !subscriptionQualified
+                    ? `Add ${minMeals - count} more meals to subscribe`
+                    : 'Choose pickup or delivery →'
+                }
+                disabled={cart.kind === 'subscription' && !subscriptionQualified}
                 onPress={() => router.push('/checkout')}
                 style={{ marginTop: theme.spacing(3) }}
               />

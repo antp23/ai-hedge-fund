@@ -35,7 +35,9 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "check": "tsc --noEmit && python3 data-pipeline/validate_seed.py",
+    "seed": "python3 data-pipeline/build_seed.py && python3 data-pipeline/validate_seed.py"
   },
   "private": true
 }

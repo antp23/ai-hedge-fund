@@ -1,1 +1,618 @@
-[]
+[
+ {
+  "id": "ideal-nutrition-downtown-wpb",
+  "name": "Ideal Nutrition Downtown WPB",
+  "city": "West Palm Beach",
+  "kind": "store",
+  "address": "480 Hibiscus St, Suite 101, West Palm Beach, FL 33401",
+  "phone": "561-867-1414",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.707956,
+  "longitude": -80.054562,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Mon",
+   "Wed",
+   "Thu"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-pbg",
+  "name": "Ideal Nutrition PBG",
+  "city": "Palm Beach Gardens",
+  "kind": "store",
+  "address": "5510 PGA Blvd, Suite 113, Palm Beach Gardens, FL 33418",
+  "phone": "561-766-2122",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.838271,
+  "longitude": -80.119807,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Mon",
+   "Wed",
+   "Thu"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-downtown-boca-raton",
+  "name": "Ideal Nutrition Downtown Boca Raton",
+  "city": "Boca Raton",
+  "kind": "store",
+  "address": "329 E Palmetto Park Rd, Boca Raton, FL 33432",
+  "phone": "561-437-6100",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.3509,
+  "longitude": -80.080459,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Mon",
+   "Wed",
+   "Thu"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-wellington",
+  "name": "Ideal Nutrition Wellington",
+  "city": "Wellington",
+  "kind": "store",
+  "address": "10160 Forest Hill Blvd, Suite C-160, Wellington, FL 33414",
+  "phone": "561-990-2160",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.649267,
+  "longitude": -80.206022,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Mon",
+   "Wed",
+   "Thu"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-stuart",
+  "name": "Ideal Nutrition Stuart",
+  "city": "Stuart",
+  "kind": "store",
+  "address": "1909 NW Federal Hwy, Stuart, FL 34994",
+  "phone": "(772) 255-7655",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 27.227967,
+  "longitude": -80.265339,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-tradition-port-st-lucie",
+  "name": "Ideal Nutrition Tradition Port St Lucie",
+  "city": "Port St. Lucie",
+  "kind": "store",
+  "address": "10348 SW Discovery Way, Port St. Lucie, FL 34987",
+  "phone": "772-309-0272",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 27.254119017697764,
+  "longitude": -80.43140672883503,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-east-boynton-beach",
+  "name": "Ideal Nutrition East Boynton Beach",
+  "city": "Boynton Beach",
+  "kind": "store",
+  "address": "630 E Woolbright Rd, Suite D, Boynton Beach, FL 33435",
+  "phone": "561-437-2807",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.51356760956034,
+  "longitude": -80.0573006846598,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Wed"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-downtown-miami",
+  "name": "Ideal Nutrition Downtown Miami",
+  "city": "Miami",
+  "kind": "store",
+  "address": "900 Biscayne Blvd., Miami, FL 33132",
+  "phone": "786-788-6144",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "9PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "9PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 25.78344,
+  "longitude": -80.18997,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Mon",
+   "Thu"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-downtown-fort-lauderdale",
+  "name": "Ideal Nutrition Downtown Fort Lauderdale",
+  "city": "Fort Lauderdale",
+  "kind": "store",
+  "address": "150 SE 3rd Ave, Suite 103, Fort Lauderdale, FL 33301",
+  "phone": "(954) 271-1487",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "9PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "9PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.1213,
+  "longitude": -80.1397,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Mon",
+   "Wed",
+   "Thu"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-miramar",
+  "name": "Ideal Nutrition Miramar",
+  "city": "Miramar",
+  "kind": "store",
+  "address": "3 Main St, Miramar, FL 33025",
+  "phone": "954-271-3386",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 25.985466482240227,
+  "longitude": -80.30018855964795,
+  "comingSoon": false,
+  "pickupDays": [
+   "Sun",
+   "Wed"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-gainesville",
+  "name": "Ideal Nutrition Gainesville",
+  "city": "Gainesville",
+  "kind": "store",
+  "address": "3730 SW Archer Rd, Suite 230, Gainesville, FL 32608",
+  "phone": "(352) 565-1380",
+  "hours": [
+   {
+    "days": "Sun\u2013Fri",
+    "open": "9AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 29.621997,
+  "longitude": -82.379195,
+  "comingSoon": false,
+  "pickupDays": []
+ },
+ {
+  "id": "ideal-nutrition-st-petersburg",
+  "name": "Ideal Nutrition St. Petersburg",
+  "city": "St. Petersburg",
+  "kind": "store",
+  "address": "360 2nd Avenue South, Saint Petersburg, FL 33701",
+  "phone": "727-202-8977",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "9PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "9PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 27.769532705994095,
+  "longitude": -82.63734074590992,
+  "comingSoon": false,
+  "pickupDays": []
+ },
+ {
+  "id": "ideal-nutrition-lake-nona",
+  "name": "Ideal Nutrition Lake Nona",
+  "city": "Orlando",
+  "kind": "store",
+  "address": "12958 Sunstone Ave, Suite 104, Orlando, FL 32832",
+  "phone": "407-250-5531",
+  "hours": [
+   {
+    "days": "Sun\u2013Fri",
+    "open": "9AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 28.3789,
+  "longitude": -81.2416,
+  "comingSoon": false,
+  "pickupDays": [
+   "Wed"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-estero",
+  "name": "Ideal Nutrition Estero",
+  "city": "Estero",
+  "kind": "store",
+  "address": "22780 Via Villagio, Unit 107, Estero, FL 33928",
+  "phone": "239-523-0933",
+  "hours": [
+   {
+    "days": "Sun\u2013Fri",
+    "open": "9AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 26.41424308737711,
+  "longitude": -81.8108314615039,
+  "comingSoon": false,
+  "pickupDays": [
+   "Wed"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-lake-mary",
+  "name": "Ideal Nutrition Lake Mary",
+  "city": "Lake Mary",
+  "kind": "store",
+  "address": "242 Wheelhouse Ln, Unit 1250, Lake Mary, FL 32746",
+  "phone": "407-536-7756",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "9AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 28.75461752578877,
+  "longitude": -81.33575077116497,
+  "comingSoon": false,
+  "pickupDays": [
+   "Wed"
+  ]
+ },
+ {
+  "id": "ideal-nutrition-tampa-noho",
+  "name": "Ideal Nutrition Tampa NoHo",
+  "city": "Tampa",
+  "kind": "store",
+  "address": "507 N. Rome Avenue, Tampa, FL 33606",
+  "phone": "813-492-4399",
+  "hours": [
+   {
+    "days": "Mon\u2013Fri",
+    "open": "7AM",
+    "close": "8PM"
+   },
+   {
+    "days": "Saturday",
+    "open": "9AM",
+    "close": "6PM"
+   },
+   {
+    "days": "Sunday",
+    "open": "9AM",
+    "close": "8PM"
+   }
+  ],
+  "services": [
+   "in-store shopping",
+   "same-day in-store pickup",
+   "delivery"
+  ],
+  "latitude": 27.94885618098038,
+  "longitude": -82.47643313328916,
+  "comingSoon": false,
+  "pickupDays": []
+ },
+ {
+  "id": "ideal-nutrition-brandon",
+  "name": "Ideal Nutrition Brandon",
+  "city": "Tampa (Brandon)",
+  "kind": "store",
+  "address": "10501 Estuary Lakes Drive, Tampa, Florida 33619",
+  "phone": null,
+  "hours": [],
+  "services": [],
+  "latitude": 27.937868780845903,
+  "longitude": -82.3331603981488,
+  "comingSoon": true,
+  "pickupDays": []
+ },
+ {
+  "id": "ideal-nutrition-oviedo",
+  "name": "Ideal Nutrition Oviedo",
+  "city": "Oviedo",
+  "kind": "store",
+  "address": "1121 Alafaya Trail, Suite 1061, Oviedo, FL 32765",
+  "phone": "689-281-9941",
+  "hours": [],
+  "services": [],
+  "latitude": 28.666786084097822,
+  "longitude": -81.21198467135189,
+  "comingSoon": true,
+  "pickupDays": []
+ },
+ {
+  "id": "ideal-nutrition-ocoee",
+  "name": "Ideal Nutrition Ocoee",
+  "city": "Ocoee",
+  "kind": "store",
+  "address": "Ocoee Village Center, 10700 Clarcona Ocoee Road, Suite 160, Ocoee, FL 32703",
+  "phone": "407-885-0161",
+  "hours": [],
+  "services": [],
+  "latitude": 28.59956802848642,
+  "longitude": -81.54006935767103,
+  "comingSoon": true,
+  "pickupDays": []
+ }
+]

@@ -72,6 +72,8 @@ export interface StoreLocation {
   phone: string | null;
   hours: StoreHours[];
   services: string[];
+  /** Weekday codes (Sun/Mon/...) this store offers reserved online pickup. */
+  pickupDays: string[];
   latitude: number | null;
   longitude: number | null;
   comingSoon: boolean;
@@ -88,9 +90,11 @@ export interface DeliveryZone {
 
 export interface SubscriptionPlan {
   id: string;
+  /** Minimum meals per week to qualify (12 local / 16 carrier-shipped). */
   mealsPerWeek: number;
   label: string;
-  /** Fractional discount vs one-time, e.g. 0.1 for 10% off. */
+  /** Fractional item discount vs one-time. 0 on the live site — the
+   * subscription benefit is free delivery, not cheaper meals. */
   discount: number;
   freeDelivery: boolean;
   description: string;

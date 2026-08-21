@@ -110,7 +110,7 @@ export default function RewardsScreen() {
           ))}
         </Card>
 
-        <Text style={styles.section}>Membership tiers</Text>
+        <Text style={styles.section}>Membership tiers (preview)</Text>
         <View style={{ gap: theme.spacing(2) }}>
           {tiers.map((t, i) => (
             <Card

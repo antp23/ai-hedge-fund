@@ -1,1 +1,14 @@
-{"founded":2016,"tagline":"","story":"","timeline":[],"foodSafety":[],"heatingInstructions":null,"shelfLife":null}
+{
+ "founded": 2016,
+ "tagline": "Fresh, never frozen. Chef-crafted meals across Florida.",
+ "story": "",
+ "timeline": [],
+ "foodSafety": [
+  "Fresh, never frozen \u2014 meals stay fresh up to 12 days refrigerated, with a printed Consume By date",
+  "Plated and packaged at USDA- and Florida DBPR-approved temperature-controlled facilities",
+  "PFAS-free, BPA-free, 100% recyclable microwave-safe containers",
+  "Chilled delivery in insulated bags with gel packs, refrigerated vans, food kept below 40\u00b0F"
+ ],
+ "heatingInstructions": "Microwave only ('and nowhere else'). Remove any sauce cups from inside the package first; ensure the 'ideal seal' is cracked/open before microwaving. When heating from frozen, add a few extra minutes to the standard heating time (times vary by microwave). After the meal, recycle the container or run it through the dishwasher to reuse it.",
+ "shelfLife": "Meals stay fresh up to 12 days refrigerated; each label carries a printed 'Consume By' date. Meals can be safely frozen if not consumed by the printed date."
+}

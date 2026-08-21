@@ -47,7 +47,13 @@ export default function AccountScreen() {
             <Text style={theme.text.heading}>Weekly subscription</Text>
             {subscription ? (
               <Badge
-                label={subscription.status === 'active' ? 'Active' : 'Paused'}
+                label={
+                  subscription.status === 'active'
+                    ? 'Active'
+                    : subscription.status === 'paused'
+                      ? 'Paused'
+                      : 'Cancelled'
+                }
                 tone={subscription.status === 'active' ? 'green' : 'neutral'}
               />
             ) : (

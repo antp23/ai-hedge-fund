@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "id": "weekly-local",
+  "mealsPerWeek": 12,
+  "label": "Weekly Subscription",
+  "discount": 0,
+  "freeDelivery": true,
+  "description": "12+ meals per week unlocks the subscription: free local delivery or in-store pickup, priority delivery dates, weekly billing. Swap meals anytime; skip or cancel whenever."
+ },
+ {
+  "id": "weekly-carrier",
+  "mealsPerWeek": 16,
+  "label": "Weekly Subscription (Shipped)",
+  "discount": 0,
+  "freeDelivery": true,
+  "description": "16+ meals per week for carrier-shipped areas outside local delivery zones."
+ }
+]

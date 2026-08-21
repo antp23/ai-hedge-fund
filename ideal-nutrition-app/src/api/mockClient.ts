@@ -71,9 +71,9 @@ function defaultAccount(): Account {
     lastName: 'Rivera',
     email: 'alex@example.com',
     phone: '(561) 555-0192',
-    points: 620,
-    lifetimePoints: 2180,
-    tierId: rewards.tiers[1]?.id ?? rewards.tiers[0]?.id ?? 'base',
+    points: 240,
+    lifetimePoints: 620,
+    tierId: rewards.tiers[2]?.id ?? rewards.tiers[0]?.id ?? 'base',
     referralCode: 'ALEX-IDEAL',
     defaultZip: '33401',
     favoriteMealIds: [],
@@ -242,18 +242,27 @@ export class MockApiClient implements ApiClient {
 
   async getPickupSlots(locationId: string): Promise<PickupSlot[]> {
     await sleep(LATENCY_MS);
+    const location = locations.find((l) => l.id === locationId);
+    if (!location) return [];
+    // Mirrors the live model: each store offers reserved pickup on specific
+    // weekdays (from the store's live availability API), during store hours.
+    const days = location.pickupDays.length
+      ? location.pickupDays
+      : ['Sun', 'Mon', 'Wed', 'Thu'];
     const slots: PickupSlot[] = [];
-    const windows = ['10:00 AM – 12:00 PM', '12:00 PM – 3:00 PM', '3:00 PM – 6:00 PM'];
-    for (let day = 1; day <= 5; day++) {
-      windows.forEach((window, i) => {
-        slots.push({
-          id: `${locationId}-${day}-${i}`,
-          locationId,
-          date: isoDaysFromNow(day).slice(0, 10),
-          window,
-          // Demo texture: mark a repeatable pseudo-random subset unavailable.
-          available: (day * 3 + i) % 7 !== 2,
-        });
+    for (let offset = 1; offset <= 14 && slots.length < 6; offset++) {
+      const d = new Date();
+      d.setDate(d.getDate() + offset);
+      const weekday = d.toLocaleDateString('en-US', { weekday: 'short' });
+      if (!days.includes(weekday)) continue;
+      const hours = location.hours[0];
+      slots.push({
+        id: `${locationId}-${d.toISOString().slice(0, 10)}`,
+        locationId,
+        date: d.toISOString().slice(0, 10),
+        window: hours ? `${hours.open} – ${hours.close}` : 'Store hours',
+        // Orders close ~2 days before a pickup date on the live site.
+        available: offset >= 2,
       });
     }
     return slots;
@@ -307,6 +316,8 @@ export class MockApiClient implements ApiClient {
 
     let deliveryFee = 0;
     if (input.method === 'delivery') {
+      // Live site: subscriptions ship free; one-time delivery is charged at
+      // checkout via Shopify rates (amount not published — $9.99 demo value).
       const freeBySubscription = input.kind === 'subscription' && (plan?.freeDelivery ?? true);
       deliveryFee = freeBySubscription ? 0 : 9.99;
     }

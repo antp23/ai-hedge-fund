@@ -46,7 +46,10 @@ export default function SubscriptionScreen() {
             <Card key={p.id}>
               <Row style={{ justifyContent: 'space-between' }}>
                 <Text style={theme.text.title}>{p.label}</Text>
-                <Badge label={`${Math.round(p.discount * 100)}% off`} tone="green" />
+                <Badge
+                  label={p.freeDelivery ? 'Free delivery' : `${p.mealsPerWeek}+ meals`}
+                  tone="green"
+                />
               </Row>
               <Text style={styles.planBody}>{p.description}</Text>
             </Card>
@@ -82,7 +85,8 @@ export default function SubscriptionScreen() {
           {subscription.method === 'pickup' ? 'Pickup' : 'Delivery'}
         </Text>
         <Text style={styles.cutoff}>
-          ✏️ Swap deadline: Thursday 11:59 PM before each delivery week
+          ✏️ Swap meals or change your pickup/delivery day anytime. Orders
+          process Friday 11 PM – Saturday 6 AM (subscriptions lock briefly).
         </Text>
       </Card>
 
@@ -111,48 +115,59 @@ export default function SubscriptionScreen() {
 
       <Text style={styles.section}>Manage</Text>
       <View style={{ gap: theme.spacing(2) }}>
-        {subscription.status === 'active' ? (
+        {subscription.status !== 'active' ? (
           <Button
-            label="Pause subscription"
-            variant="secondary"
-            loading={busy}
-            onPress={() => setStatus('paused')}
-          />
-        ) : (
-          <Button
-            label="Resume subscription"
+            label="Reactivate subscription"
             loading={busy}
             onPress={() => setStatus('active')}
           />
-        )}
+        ) : null}
         <Button
-          label="Skip next week"
-          variant="ghost"
-          onPress={async () => {
-            const next = new Date(subscription.nextDeliveryDate);
-            next.setDate(next.getDate() + 7);
-            const nextBilling = new Date(subscription.nextBillingDate);
-            nextBilling.setDate(nextBilling.getDate() + 7);
-            await api().updateSubscription({
-              nextDeliveryDate: next.toISOString(),
-              nextBillingDate: nextBilling.toISOString(),
-            });
-            await refresh();
-            Alert.alert('Skipped', 'Your next box moved out one week.');
+          label="Skip next delivery"
+          variant="secondary"
+          onPress={() => {
+            const when = new Date(
+              subscription.nextDeliveryDate,
+            ).toLocaleDateString();
+            Alert.alert(
+              'Skip next delivery?',
+              `By proceeding, you are skipping your delivery for ${when}.`,
+              [
+                { text: 'Keep it', style: 'cancel' },
+                {
+                  text: 'Skip',
+                  onPress: async () => {
+                    const next = new Date(subscription.nextDeliveryDate);
+                    next.setDate(next.getDate() + 7);
+                    const nextBilling = new Date(subscription.nextBillingDate);
+                    nextBilling.setDate(nextBilling.getDate() + 7);
+                    await api().updateSubscription({
+                      nextDeliveryDate: next.toISOString(),
+                      nextBillingDate: nextBilling.toISOString(),
+                    });
+                    await refresh();
+                  },
+                },
+              ],
+            );
           }}
         />
         <Button
           label="Cancel subscription"
           variant="danger"
           onPress={() =>
-            Alert.alert('Cancel subscription?', 'You can restart anytime.', [
-              { text: 'Keep it', style: 'cancel' },
-              {
-                text: 'Cancel it',
-                style: 'destructive',
-                onPress: () => setStatus('cancelled'),
-              },
-            ])
+            Alert.alert(
+              'Cancel subscription?',
+              'No contracts — you can cancel anytime and restart whenever you like.',
+              [
+                { text: 'Keep Subscription', style: 'cancel' },
+                {
+                  text: 'Cancel Subscription',
+                  style: 'destructive',
+                  onPress: () => setStatus('cancelled'),
+                },
+              ],
+            )
           }
         />
       </View>
