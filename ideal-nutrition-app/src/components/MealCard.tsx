@@ -45,55 +45,54 @@ export function MealCard({ meal }: { meal: Meal }) {
   const setQuantity = useCart((s) => s.setQuantity);
   const inCart = lines.find((l) => l.mealId === meal.id)?.quantity ?? 0;
 
+  // The navigate area and the add/stepper controls are siblings, never nested
+  // Pressables: react-native-web fires BOTH handlers on nested presses
+  // (stopPropagation doesn't cross its press system), which made "+ Add"
+  // also open the meal page on web.
   return (
-    <Pressable
-      style={({ pressed }) => [styles.card, pressed && { opacity: 0.92 }]}
-      onPress={() => router.push(`/meal/${meal.handle}`)}
-    >
-      <View style={styles.imageWrap}>
-        {meal.heroImage ? (
-          <Image
-            source={{ uri: meal.heroImage }}
-            style={styles.image}
-            contentFit="cover"
-            transition={150}
-          />
-        ) : (
-          <View style={[styles.image, styles.imageFallback]}>
-            <Text style={{ fontSize: 32 }}>🥗</Text>
-          </View>
-        )}
-        {meal.menuNumber ? (
-          <View style={styles.numberTag}>
-            <Text style={styles.numberTagText}>{meal.menuNumber}</Text>
-          </View>
-        ) : null}
-      </View>
-      <View style={styles.body}>
-        <MealBadges meal={meal} />
-        <Text style={styles.title} numberOfLines={2}>
-          {meal.displayTitle}
-        </Text>
-        <MacroStrip meal={meal} compact />
-        <View style={styles.footer}>
-          <Text style={styles.price}>${meal.price.toFixed(2)}</Text>
-          {inCart === 0 ? (
-            <Pressable
-              hitSlop={6}
-              onPress={(e) => {
-                e.stopPropagation();
-                add(meal.id);
-              }}
-              style={styles.addButton}
-            >
-              <Text style={styles.addButtonText}>+ Add</Text>
-            </Pressable>
+    <View style={styles.card}>
+      <Pressable
+        style={({ pressed }) => pressed && { opacity: 0.92 }}
+        onPress={() => router.push(`/meal/${meal.handle}`)}
+      >
+        <View style={styles.imageWrap}>
+          {meal.heroImage ? (
+            <Image
+              source={{ uri: meal.heroImage }}
+              style={styles.image}
+              contentFit="cover"
+              transition={150}
+            />
           ) : (
-            <Stepper value={inCart} onChange={(v) => setQuantity(meal.id, v)} />
+            <View style={[styles.image, styles.imageFallback]}>
+              <Text style={{ fontSize: 32 }}>🥗</Text>
+            </View>
           )}
+          {meal.menuNumber ? (
+            <View style={styles.numberTag}>
+              <Text style={styles.numberTagText}>{meal.menuNumber}</Text>
+            </View>
+          ) : null}
         </View>
+        <View style={styles.body}>
+          <MealBadges meal={meal} />
+          <Text style={styles.title} numberOfLines={2}>
+            {meal.displayTitle}
+          </Text>
+          <MacroStrip meal={meal} compact />
+        </View>
+      </Pressable>
+      <View style={[styles.body, styles.footer]}>
+        <Text style={styles.price}>${meal.price.toFixed(2)}</Text>
+        {inCart === 0 ? (
+          <Pressable hitSlop={6} onPress={() => add(meal.id)} style={styles.addButton}>
+            <Text style={styles.addButtonText}>+ Add</Text>
+          </Pressable>
+        ) : (
+          <Stepper value={inCart} onChange={(v) => setQuantity(meal.id, v)} />
+        )}
       </View>
-    </Pressable>
+    </View>
   );
 }
 
@@ -131,7 +130,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginTop: theme.spacing(1),
+    paddingTop: 0,
   },
   price: { ...theme.text.heading, color: theme.colors.text },
   addButton: {
