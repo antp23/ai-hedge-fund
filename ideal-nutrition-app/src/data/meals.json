@@ -1,0 +1,1708 @@
+[
+ {
+  "id": "7492225826976",
+  "menuNumber": "01",
+  "handle": "01-firecracker-meatballs",
+  "title": "01 - Firecracker Meatballs with White Rice and Seasoned Green Beans",
+  "displayTitle": "Firecracker Meatballs with White Rice and Seasoned Green Beans",
+  "description": "Our longtime fan favorite. Tender, freshly baked meatballs infused with bold Asian flavors, topped with our signature sweet-spicy Firecracker Sauce. Served with fluffy long-grain white rice and perfectly seasoned green beans for a balanced, satisfying meal.",
+  "ingredients": "Beef Meatballs, Italian Breadcrumbs, Parmesan Cheese, Eggs, Garlic, Long Grain White Rice, Green Beans, Mayonnaise, Soy Sauce, Sriracha, Salt, Coarse, Honey, Sea Salt, Black Pepper, Fresh Parsley, Sesame Seeds. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Sesame",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/firecrackermeatballsedit_sm_5371af10-019d-4316-bbda-05a07369f9c1.png?v=1781550431",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/firecrackermeatballsedit_sm_5371af10-019d-4316-bbda-05a07369f9c1.png?v=1781550431",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Firecracker_Meatballs_with_White_Rice_and_Green_Beans.jpg?v=1764712281"
+  ]
+ },
+ {
+  "id": "15038379458924",
+  "menuNumber": "02",
+  "handle": "02-signature-chicken-scampi-with-creamy-fettuccine-pasta",
+  "title": "02 - Signature Chicken Scampi with Creamy Fettuccine Pasta",
+  "displayTitle": "Signature Chicken Scampi with Creamy Fettuccine Pasta",
+  "description": "Juicy marinated chicken breast served over velvety fettuccine and tossed in a rich, buttery scampi sauce. Finished with fresh parsley and grated Romano for the perfect savory touch.",
+  "ingredients": "Chicken Breast, Fettuccine Pasta, Scampi Sauce, Heavy Cream, White Vinegar, Garlic, Crushed Red Pepper, Parsley, Unsalted Butter, Chicken Broth, Italian Seasoning. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2026-03-14",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/chicken_scampi-v2_1.png?v=1784311883",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/chicken_scampi-v2_1.png?v=1784311883",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Signature_Chicken_Scampi_with_Creamy_Fettuccine_Pasta_a229e037-3e85-4489-a92a-16a6dd32f377.jpg?v=1784310252"
+  ]
+ },
+ {
+  "id": "15217324556652",
+  "menuNumber": "03",
+  "handle": "03-island-jerk-chicken-with-creamy-mashed-potatoes-and-seasoned-green-beans-gf",
+  "title": "03 - Island Jerk Chicken with Creamy Mashed Potatoes and Seasoned Green Beans (GF)",
+  "displayTitle": "Island Jerk Chicken with Creamy Mashed Potatoes and Seasoned Green Beans (GF)",
+  "description": "All-natural chicken infused with bold jerk spices, served with creamy Yukon Gold mashed potatoes and seasoned green beans. A flavorful combination of smoky heat, rich comfort, and fresh roasted vegetables for a satisfying, balanced meal.",
+  "ingredients": "Chicken Breast, Yukon Potatoes, Green Beans, Parmesan Cheese, Heavy Cream, Unsalted Butter, Cream Cheese, Salt, Black Pepper, Garlic, Jerk Seasoning, Coarse Sea Salt, Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/image_2_1_1_85df5136-18fc-419e-8ec6-930f0cc6e119.png?v=1785265187",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/image_2_1_1_85df5136-18fc-419e-8ec6-930f0cc6e119.png?v=1785265187"
+  ]
+ },
+ {
+  "id": "15230056268140",
+  "menuNumber": "04",
+  "handle": "03-protein-packed-turkey-taco-bowl-with-brown-rice-gf",
+  "title": "04 - Protein Packed Turkey Taco Bowl with Brown Rice (GF)",
+  "displayTitle": "Protein Packed Turkey Taco Bowl with Brown Rice (GF)",
+  "description": "Our all-natural roasted ground turkey is seasoned with bold taco-inspired spices and served over hearty brown rice with melted cheese. Finished with sliced jalape\u00f1os, a dollop of cool sour cream, and a fresh lime wedge, this protein-packed bowl delivers the perfect balance of savory, creamy, and zesty flavors in every bite.",
+  "ingredients": "All Natural Ground Turkey, Brown Rice, Mozzarella Cheese, Sliced Jalapenos, Sour Cream, Onion, Lime Juice, Lime. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Turkey_Taco_Bowl-Updated-3.png?v=1785945042",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Turkey_Taco_Bowl-Updated-3.png?v=1785945042",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Turkey_Taco_Bowl_with_Brown_Rice_Corn_and_Mozzarella_Cheese_GF__810090510125_e26f0caa-5b2e-48e7-a3dc-167575d18b16.jpg?v=1785870658"
+  ]
+ },
+ {
+  "id": "15162577781100",
+  "menuNumber": "05",
+  "handle": "05-chicken-and-plantain-rice-bowl-gf",
+  "title": "05 - Chicken and Sweet Plantain Bowl with Brown Rice (GF)",
+  "displayTitle": "Chicken and Sweet Plantain Bowl with Brown Rice (GF)",
+  "description": "Tender chicken breast served over hearty brown rice and topped with our scratch-made Cilantro Garlic Sauce for a fresh, zesty finish. Paired with sweet plantains for the perfect balance of savory flavor and natural sweetness.",
+  "ingredients": "Chicken Breast, Sweet Plantain, Brown Rice, Cilantro Cream Sauce. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/PulledChickenwithPolloCilantro_web-v2_copy_ab7a801f-1a1d-4c5a-8efc-c1feecf93907.png?v=1781553244",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/PulledChickenwithPolloCilantro_web-v2_copy_ab7a801f-1a1d-4c5a-8efc-c1feecf93907.png?v=1781553244",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Cilantro_Garlic_Pulled_Chicken_With_Brown_Rice_e139e30b-cb2a-47aa-860e-eadae76a6d93.png?v=1781118214"
+  ]
+ },
+ {
+  "id": "15244020351340",
+  "menuNumber": "06",
+  "handle": "06-blackened-shrimp-fajita-with-brown-rice-and-black-bean-salsa-gf",
+  "title": "06 - Blackened Shrimp Fajita with Brown Rice, and Black Bean Salsa (GF)",
+  "displayTitle": "Blackened Shrimp Fajita with Brown Rice, and Black Bean Salsa (GF)",
+  "description": "Jumbo shrimps are seared with bold Cajun blackening spices to create a smoky, peppery crust. Paired with a zesty black bean salsa and hearty brown rice for a satisfying, protein-forward meal. Topped with charred peppers and a squeeze of lime to brighten each bite.",
+  "ingredients": ": Shrimp, Brown Rice, Black Bean, Corn, Lime Juice, Parsley, Chili Powder, Garlic Powder, Onion Powder, Oregano, Red Bell Pepper, Green Bell Pepper, Red Onion, Cajun Spice, Salt, Black Pepper, Brown Rice, Lime. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Fish",
+   "Shellfish"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2026-08-22",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/BlackenedShrimpFajitaBowlw_BlackBeans_RoastedCorn_BrownRice_PDP_02_5a8c87fb-98cb-4cd3-8dd2-988cbcb93a80.png?v=1786470976",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/BlackenedShrimpFajitaBowlw_BlackBeans_RoastedCorn_BrownRice_PDP_02_5a8c87fb-98cb-4cd3-8dd2-988cbcb93a80.png?v=1786470976",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Blackened_Shrimp_Fajita_with_Brown_Rice_Black_Bean_Salsa_8d4f29fc-f0d9-4247-b7b3-fc74c4dc0594.jpg?v=1786470976",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Blackened_Shrimp_Fajita_with_Brown_Rice_and_Black_Bean_Salsa_USDA_Label_621b8408-2edf-4827-b542-8039c46ba718.jpg?v=1786470975"
+  ]
+ },
+ {
+  "id": "15217323639148",
+  "menuNumber": "07",
+  "handle": "07-gluten-free-chicken-parmigiana-with-creamy-yukon-mash-gf",
+  "title": "07 - Gluten-Free Chicken Parmigiana with Creamy Yukon Mash (GF)",
+  "displayTitle": "Gluten-Free Chicken Parmigiana with Creamy Yukon Mash (GF)",
+  "description": "Crisp, gluten-free breaded chicken breast topped with a savory, homemade marinara sauce and melted mozzarella cheese, served alongside creamy roasted mashed potatoes. Classic comfort with a gluten-free finish fit to enjoy anytime, anywhere.",
+  "ingredients": "Chicken Breast, Marinara Sauce, Mozzarella Cheese, Mashed Potatoes. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/BakedChickenParmigiana_update_1869603b-c2a0-4ef8-b8fe-827ef3c92e9b.png?v=1785264474",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/BakedChickenParmigiana_update_1869603b-c2a0-4ef8-b8fe-827ef3c92e9b.png?v=1785264474",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Gluten_Free_Chicken_Parm_Nutrition_Label_USDA_Page_2_509b527e-f2c4-4cff-b970-dd5fdb740000.jpg?v=1785264474",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Gluten_Free_Chicken_Parm_Nutrition_Label_USDA_Page_1_1fff4826-f483-4161-ae79-3f64d6b2d35a.jpg?v=1785264473"
+  ]
+ },
+ {
+  "id": "14945772994924",
+  "menuNumber": "08",
+  "handle": "08-korean-bbq-style-chicken-thighs-with-sticky-rice-gf",
+  "title": "08 - Korean BBQ Style Chicken Thigh with Fluffy Sticky Rice (GF)",
+  "displayTitle": "Korean BBQ Style Chicken Thigh with Fluffy Sticky Rice (GF)",
+  "description": "Savor the bold flavors of our Korean BBQ Chicken Thighs, marinated to perfection in a rich blend of soy sauce, sesame oil, and garlic for an irresistible taste. Grilled until caramelized and juicy. Served alongside a generous portion of sticky rice, this dish brings together a delightful combination of savory, tangy, and sweet elements.",
+  "ingredients": "Chicken Thighs, Long Grain White Rice, Tamari Soy Sauce, Kimchi Base, Honey, Chicken Stock. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Sesame",
+   "Soy"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2025-11-22",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-3_2_2_96371081-e23c-4a7d-ab0d-937da74c8c80.png?v=1762891777",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-3_2_2_96371081-e23c-4a7d-ab0d-937da74c8c80.png?v=1762891777",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Korean_BBQ_Style_Chicken_Thighs_with_Brussel_Sprout_Slaw_and_Sticky_Rice_GF.jpg?v=1782246718"
+  ]
+ },
+ {
+  "id": "6871278878880",
+  "menuNumber": "09",
+  "handle": "09-korean-ground-beef-with-brown-rice-gf",
+  "title": "09 - Korean BBQ Ground Beef Bowl with White Rice and Cucumbers (GF)",
+  "displayTitle": "Korean BBQ Ground Beef Bowl with White Rice and Cucumbers (GF)",
+  "description": "Sweet and spicy Korean-style ground beef served over fluffy white rice with crisp cucumber slices and fresh green onions.",
+  "ingredients": "Korean Ground Beef, Kimchi Base , White Rice, Cucumber, Green Onion. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Fish",
+   "Shellfish",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Korean-Ground-Beef-2_1.png?v=1776794109",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Korean-Ground-Beef-2_1.png?v=1776794109",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Korean_BBQ_Ground_Beef_Bowl_with_White_Rice_and_Cucumbers_GF___810090514888_df28c597-ade5-43c7-a9ce-a1804b8bf03f.jpg?v=1776794053"
+  ]
+ },
+ {
+  "id": "14983445217644",
+  "menuNumber": "10",
+  "handle": "10-crispy-italian-chicken-with-garlic-mashed-potatoes-and-asparagus",
+  "title": "10 - Crispy Italian Chicken with Creamy Mashed Potatoes and Asparagus",
+  "displayTitle": "Crispy Italian Chicken with Creamy Mashed Potatoes and Asparagus",
+  "description": "Golden, crispy Italian-breaded chicken breast served with creamy mashed potatoes and saut\u00e9ed asparagus for a comforting, flavorful meal.",
+  "ingredients": "Chicken Breast, Asparagus, Yukon Potatoes, Parsley, Parmesan Cheese, Unsalted Butter, Cream Cheese, Salt, Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2026-08-22",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Crispy_Italian_Chicken_w__Garlic_Mashed_Potatoes_Asparagus_PDP_02.png?v=1766594198",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Crispy_Italian_Chicken_w__Garlic_Mashed_Potatoes_Asparagus_PDP_02.png?v=1766594198",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Crispy_Italian_Chicken_w__Garlic_Mashed_Potatoes_Asparagus_PDP_06.png?v=1766601062",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Crispy_Italian_Chicken_Full_Nutrition_Label_FDA_LABEL.jpg?v=1766601062"
+  ]
+ },
+ {
+  "id": "15142843351404",
+  "menuNumber": "11",
+  "handle": "16-short-rib-tortellini-with-mushroom-cream-sauce-parmesan-and-herbs",
+  "title": "11 - Short Rib Tortellini with Roasted Mushroom Bolognese and Parmesan Cheese",
+  "displayTitle": "Short Rib Tortellini with Roasted Mushroom Bolognese and Parmesan Cheese",
+  "description": "Hand\u2011rolled tortellini filled with slow\u2011braised short rib, tossed in a savory wild\u2011mushroom Bolognese, finished with shaved Parmesan and a sprinkle of fresh herb, providing a rich, earthy, and perfectly balanced meal that makes it a wonderfully hearty option for lunch or dinner.",
+  "ingredients": "Short Rib Tortellini, Onion, Carrot, Celery, Red Wine, Potato Flake, Mushroom Cream Sauce, Parmesan Cheese. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ShortRibTortelliniWithMushroomCreamSauce_ParmesanandHerbsPlated.png?v=1779216333",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ShortRibTortelliniWithMushroomCreamSauce_ParmesanandHerbsPlated.png?v=1779216333",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ShortRibTortelliniWithMushroomCreamSauce_ParmesanandHerbsPlatedinTray.jpg?v=1779216269",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Short_Rib_Tortellini_Nutrition_Panel_Page_1.jpg?v=1779286058"
+  ]
+ },
+ {
+  "id": "15022260322668",
+  "menuNumber": "12",
+  "handle": "12-southwest-chicken-bowl-with-cilantro-rice-pico-de-gallo-and-sour-cream-gf",
+  "title": "12 - Southwest Chicken Bowl with Cilantro Rice, Pico de Gallo, and Sour Cream (GF)",
+  "displayTitle": "Southwest Chicken Bowl with Cilantro Rice, Pico de Gallo, and Sour Cream (GF)",
+  "description": "Tender diced chicken served over fragrant cilantro rice, topped with fresh pico de gallo and a cool dollop of sour cream for a bright, Southwest-inspired finish. Gluten-free and perfectly balanced with savory, zesty flavors.",
+  "ingredients": "Chicken Breast, Long Grain White Rice, Tomato, Cilantro, Lime, Sour Cream, Butter, Sea Salt, Freshly Ground Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2026-02-28",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChickenBowl_menu_d60bf3ba-4f90-48bc-81d8-7a1e1f01d1cb_-v5.png?v=1771360482",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChickenBowl_menu_d60bf3ba-4f90-48bc-81d8-7a1e1f01d1cb_-v5.png?v=1771360482",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Southwest_Chicken_Bowl_with_Cilantro_Rice_Pico_de_Gallo_and_Sour_Cream_GF.jpg?v=1771450301",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Southwest_Chicken_Bowl_with_Cilantro_Rice_Pico_de_Gallo_and_Sour_Cream.jpg?v=1772216611"
+  ]
+ },
+ {
+  "id": "15162559529324",
+  "menuNumber": "13",
+  "handle": "13-grilled-bbq-chicken-with-roasted-peppers-and-creamy-mac-n-cheese",
+  "title": "13 - Grilled BBQ Chicken with Roasted Peppers and Creamy Mac n' Cheese",
+  "displayTitle": "Grilled BBQ Chicken with Roasted Peppers and Creamy Mac n' Cheese",
+  "description": "Smoky, char\u2011grilled chicken brushed with tangy house barbecue glaze, topped with sweet roasted peppers and onions for a savory contrast. Served alongside our signature Mac n' Cheese for a comforting contrast of bold, smoky flavors and indulgent, velvety richness. Perfect for that summertime BBQ craving!",
+  "ingredients": "Chicken Breast, BBQ Sauce, Red Bell Pepper, Green Bell Pepper, Onion, Elbow Macaroni, Cheese Sauce, Parmesan Cheese. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/GrilledBBQChickenwRoastedPeppersandCreamyMacn_Cheese_384ec68b-34d9-4d1c-9785-6dcb44325bb0.png?v=1781550193",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/GrilledBBQChickenwRoastedPeppersandCreamyMacn_Cheese_384ec68b-34d9-4d1c-9785-6dcb44325bb0.png?v=1781550193",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/00810090515090_Grilled_BBQ_Chicken_with_Roasted_Peppers_and_Creamy_Mac_n_Cheese.png?v=1781114613",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Grilled_BBQ_Chicken_with_Roasted_Peppers_and_Creamy_Mac_n_Cheesemeal_3-2_2.jpg?v=1781547556"
+  ]
+ },
+ {
+  "id": "15229670392172",
+  "menuNumber": "14",
+  "handle": "14-mojo-pulled-pork-with-garlic-cream-sauce-gf",
+  "title": "14 - Mojo Pulled Pork with Garlic Cream Sauce (GF)",
+  "displayTitle": "Mojo Pulled Pork with Garlic Cream Sauce (GF)",
+  "description": "Our take on a Cuban classic features all-natural pork shoulder marinated with fresh orange juice, garlic, and traditional spices, then slow-roasted until exceptionally tender and hand-shredded into bite-sized pieces. Finished with our scratch-made creamy garlic sauce, this flavorful dish is served alongside wholesome brown rice and hearty pinto beans for a satisfying, well-balanced meal.",
+  "ingredients": "Pork Shoulder, Pinto Beans, Brown Rice, Lime Juice, Garlic Cream Sauce. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Mojo_Pulled_Pork_with_Garlic_Cream_Sauce_GF_Pork_brown_rice_and_pinto_beans.png?v=1785869472",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Mojo_Pulled_Pork_with_Garlic_Cream_Sauce_GF_Pork_brown_rice_and_pinto_beans.png?v=1785869472"
+  ]
+ },
+ {
+  "id": "15011546726764",
+  "menuNumber": "15",
+  "handle": "14-healthy-tex-mex-chicken-enchiladas-with-cilantro-brown-rice-and-melted-cheese",
+  "title": "15 - Healthy Tex-Mex Chicken Enchiladas with Cilantro Brown Rice and Melted Cheese",
+  "displayTitle": "Healthy Tex-Mex Chicken Enchiladas with Cilantro Brown Rice and Melted Cheese",
+  "description": "Tender pulled chicken wrapped in soft flour tortillas, smothered in rich enchilada sauce, and topped with melted cheese. Served with a side of fragrant cilantro brown rice for a wholesome Tex-Mex favorite.",
+  "ingredients": "Chicken breast, Long Grain Brown rice, Enchilada Sauce, Flour Tortilla, Cheddar Cheese, Fresh Cilantro, Lime Juice, Coarse Sea Salt, Lemon Pepper Spice Blend, Celery, Fresh Garlic. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Wheat"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Healthy_Tex-Mex_Chicken_Enchiladas_1.png?v=1770144265",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Healthy_Tex-Mex_Chicken_Enchiladas_1.png?v=1770144265",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/15_Healthy_Tex-Mex_Chicken_Enchiladas_with_Cilantro_Brown_Rice_and_Melted_Cheese_New_2026_810090511443-3_copy.jpg?v=1783705003",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chicken_Enchiladas_Nutrition_Label_1.jpg?v=1770238956",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Healthy_Tex-Mex_Chicken_Enchiladas_with_Cilantro_Brown_Rice_and_Melted_Cheese.jpg?v=1783091842"
+  ]
+ },
+ {
+  "id": "15217327669612",
+  "menuNumber": "16",
+  "handle": "16-chicken-tikka-masala-with-long-grain-white-rice-gf",
+  "title": "16 - Chicken Tikka Masala with Long Grain White Rice (GF)",
+  "displayTitle": "Chicken Tikka Masala with Long Grain White Rice (GF)",
+  "description": "Tender chicken pieces are simmered in a creamy, tomato-based tikka masala sauce rich with garam masala and warm spices. Served atop aromatic spiced basmati rice that soaks up every savory drop. Garnished with fresh cilantro for a bright herbal balance.",
+  "ingredients": "Chicken Breast, Long Grain White Rice, Black Pepper, Salt, Ginger, Garlic, Onion, Tomato Sauce, Garam Masala, Coriander, Cumin, Turmeric, Cayenne Pepper, Cilantro. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "traditional",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChickenTikkaMasalaw_BasmatiRice_PDP_02_d44e73d8-db5b-4660-8530-f2951be1d405.png?v=1785266206",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChickenTikkaMasalaw_BasmatiRice_PDP_02_d44e73d8-db5b-4660-8530-f2951be1d405.png?v=1785266206",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChickenTikkaMasalaw_BasmatiRice_PDP_05_27e1a2ff-b4b9-4c59-bd0d-51437acfd5a2.jpg?v=1785266205"
+  ]
+ },
+ {
+  "id": "15192087298412",
+  "menuNumber": "17",
+  "handle": "17-paleo-chimichurri-chicken-meatballs-with-roasted-sweet-potato-wedges-gf",
+  "title": "17 - Paleo Chimichurri Chicken Meatballs with Roasted Sweet Potato Wedges (GF)",
+  "displayTitle": "Paleo Chimichurri Chicken Meatballs with Roasted Sweet Potato Wedges (GF)",
+  "description": "Our roasted garlic and herb chicken meatballs are served with crisp-roasted sweet potato wedges and finished with a bright, garlicky chimichurri of parsley, cilantro and red wine vinegar for a fresh, tangy lift, naturally gluten-free and paleo-friendly. Perfect for a healthy indulgent meal anytime of day. \ud83d\udfe0 High Protein \ud83d\udfe0 No Added Sugar \ud83d\udfe0 Made with Chicken Breast \ud83d\udfe0 No Added GMOs \ud83d\udfe0 Gluten Free \ud83d\udfe0 No Artificial Flavors \ud83d\udfe0 Made Fresh",
+  "ingredients": "Chicken Meatballs, Sweet Potato, Chimichurri Sauce. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Soy"
+  ],
+  "category": "paleo",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meatballs_coated_with_chimichurri_sauce-3_31c9f3d8-0127-4f84-bd66-8dfc2f158a30.png?v=1784053735",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meatballs_coated_with_chimichurri_sauce-3_31c9f3d8-0127-4f84-bd66-8dfc2f158a30.png?v=1784053735",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Chimichurri_Beef_Meatballs_with_Roasted_Sweet_Potato_Wedges_4318d41a-f270-4649-b77d-2a1840d6aa1b.jpg?v=1784053735",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chimichuri_Sauce_Ideal_Nutrition_USDA_Nutrition_Panel_Request_Page_1.jpg?v=1784217248",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chimichuri_Sauce_Ideal_Nutrition_USDA_Nutrition_Panel_Request_Page_2.jpg?v=1784217249",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Chicken_Meatballs_w_Sweet_Potato_Wedges_and_Chimmichurri_USDA_PAN_C_Page_1.jpg?v=1784217249",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Chicken_Meatballs_w_Sweet_Potato_Wedges_and_Chimmichurri_USDA_PAN_C_Page_2.jpg?v=1784217249",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Chicken_Meatballs_w_Sweet_Potato_Wedges_and_Chimmichurri_USDA_PAN_C_Page_3.jpg?v=1784217248"
+  ]
+ },
+ {
+  "id": "15206470484332",
+  "menuNumber": "18",
+  "handle": "18-paleo-buffalo-chicken-with-spaghetti-squash-gf",
+  "title": "18 - Buffalo Chicken Power Bowl with Roasted Spaghetti Squash (GF)",
+  "displayTitle": "Buffalo Chicken Power Bowl with Roasted Spaghetti Squash (GF)",
+  "description": "Our all-natural chicken breast is tender, juicy, and packed with flavor. Served with a side of bold buffalo sauce and paired with roasted spaghetti squash, this dish delivers all the satisfaction of classic buffalo chicken pasta, without the extra carbs. \ud83d\udfe0 High Protein \ud83d\udfe0 No Artificial Flavors \ud83d\udfe0 Gluten Free \ud83d\udfe0 No Added Sugar \ud83d\udfe0 Made with Grilled Chicken Breast \ud83d\udfe0 Low Calories \ud83d\udfe0 No Added GMOs",
+  "ingredients": "Chicken Breast, Spaghetti Squash, Buffalo Sauce, Coarse Sea Salt. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Soy"
+  ],
+  "category": "paleo",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Buffalo_chicken_dish.png?v=1784660644",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Buffalo_chicken_dish.png?v=1784660644",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Buffalo_Chicken_Power_Bowl_with_Roasted_Spaghetti_Squash_GF.png?v=1785440430"
+  ]
+ },
+ {
+  "id": "15175612858732",
+  "menuNumber": "19",
+  "handle": "19-paleo-smoky-pork-tenderloin-with-sweet-potato-mash-and-asparagus-gf-2",
+  "title": "19 - Paleo Smoky Pork Tenderloin with Sweet Potato Mash and Asparagus (GF)",
+  "displayTitle": "Paleo Smoky Pork Tenderloin with Sweet Potato Mash and Asparagus (GF)",
+  "description": "All-natural smoked pork loin glazed with paleo-friendly maple and cider vinegar, topped with almonds. Served with oven-baked sweet potato mash and a side of fresh asparagus. \ud83d\udfe0 High Protein \ud83d\udfe0 No Artificial Flavors \ud83d\udfe0 Gluten Free \ud83d\udfe0 Made with Pork Tenderloin \ud83d\udfe0 Made with Sweet Potatoes \ud83d\udfe0 Excellent Source of Fiber \ud83d\udfe0 No Added GMOs",
+  "ingredients": "Pork Loin, Sweet Potato, Asparagus, Whole Unblanched Almonds, Maple Syrup, Paprika, Cinnamon, Freshly Ground Black Pepper. Refer To the Product Label for a Comprehensive Listing of Ingredients.",
+  "allergens": [
+   "Tree Nuts"
+  ],
+  "category": "paleo",
+  "dietTags": [
+   "glp-1",
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/PaleoSmokyPorkTenderloin_GF__sm_760a17c0-6bdb-4732-b932-bfd080c2a309.png?v=1782243229",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/PaleoSmokyPorkTenderloin_GF__sm_760a17c0-6bdb-4732-b932-bfd080c2a309.png?v=1782243229",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Smoky_Pork_Tenderloin_with_Sweet_Potato_Mash_and_Asparagus_GF.jpg?v=1783091864"
+  ]
+ },
+ {
+  "id": "6658283012256",
+  "menuNumber": "20",
+  "handle": "18-paleo-grilled-chicken-and-sweet-potato-mash-gf",
+  "title": "20 - Paleo Grilled Chicken with Sweet Potato Mash, Lemon Garlic Charred Broccoli, and Sweet and Tangy Sauce (GF)",
+  "displayTitle": "Paleo Grilled Chicken with Sweet Potato Mash, Lemon Garlic Charred Broccoli, and Sweet and Tangy Sauce (GF)",
+  "description": "Tender, herb-marinated chicken breast served with creamy cinnamon sweet potato mash, garlic lemon roasted broccoli, and a scratch-made sweet and tangy sauce for the perfect flavorful finish. \ud83d\udfe0 High Protein \ud83d\udfe0 Low Sodium \ud83d\udfe0 Gluten Free \ud83d\udfe0 No Added Sugar \ud83d\udfe0 Made with Grilled Chicken Breast \ud83d\udfe0 No Added GMOs \ud83d\udfe0 No Artificial Flavors Sauce Contains: Eggs, Soy",
+  "ingredients": "All-Natural Chicken Breast, Sweet Potato, Broccoli, Cajun Spice Blend, Cinnamon, Garlic, Honey, Mayonnaise, Parsley, Sriracha, Lemon Juice. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Soy"
+  ],
+  "category": "paleo",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2025-08-16",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/smwsaucePaleoChickenSweetPotatoMashandBroccoli_69304a68-c392-4869-981d-ccbfcb4bccbc.png?v=1772648642",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/smwsaucePaleoChickenSweetPotatoMashandBroccoli_69304a68-c392-4869-981d-ccbfcb4bccbc.png?v=1772648642",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/20_PA_1_copy.jpg?v=1783969833",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Grilled_Chicken_with_Sweet_Potato_Mash_and_Sweet_and_Tangy_Sauce_GF.jpg?v=1772648642"
+  ]
+ },
+ {
+  "id": "14921356706156",
+  "menuNumber": "21",
+  "handle": "16-paleo-korean-chicken-bowl-with-lemon-garlic-charred-broccoli-and-cauliflower-rice-gf",
+  "title": "21 - Paleo Korean Chicken Bowl with Lemon Garlic Charred Broccoli and Cauliflower Rice (GF)",
+  "displayTitle": "Paleo Korean Chicken Bowl with Lemon Garlic Charred Broccoli and Cauliflower Rice (GF)",
+  "description": "Tender Korean-style chicken served over light, fluffy cauliflower rice, paired with zesty lemon garlic charred broccoli for a flavorful and wholesome paleo meal. \ud83d\udfe0 High Protein \ud83d\udfe0 Low Calories \ud83d\udfe0 Gluten Free \ud83d\udfe0 High in Fiber \ud83d\udfe0 No Added GMOs \ud83d\udfe0 No Artificial Flavors \ud83d\udfe0 Chef Crafted",
+  "ingredients": "Chicken Breast, Korean BBQ Sauce, Cauliflower Rice, Broccoli, Lemon Juice, Rice Bran Oil, Sesame Seed, Green Onion, Salt, Pepper . Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Sesame",
+   "Soy"
+  ],
+  "category": "paleo",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2025-11-01",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/PaleoKoreanChickenBowl810090512037_1.png?v=1772647029",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/PaleoKoreanChickenBowl810090512037_1.png?v=1772647029",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Paleo_Korean_Chicken_Bowl_Nutrition_Label.jpg?v=1772647029"
+  ]
+ },
+ {
+  "id": "15244644680044",
+  "menuNumber": "22",
+  "handle": "22-keto-homestyle-buffalo-ranch-chicken-patty-with-loaded-cauliflower-mash-gf",
+  "title": "22 - Keto Homestyle Buffalo Ranch Chicken Patty with Loaded Cauliflower Mash (GF)",
+  "displayTitle": "Keto Homestyle Buffalo Ranch Chicken Patty with Loaded Cauliflower Mash (GF)",
+  "description": "Turn up the flavor with our Keto Homestyle Buffalo Ranch Chicken Patty-a scratch-made, all-natural chicken patty seasoned to perfection and topped with a bold, creamy buffalo ranch sauce. Served alongside our rich loaded cauliflower mash blended with sharp cheddar cheese. \ud83d\udfe3 High Protein \ud83d\udfe3 No Added GMOs \ud83d\udfe3 No Artificial Flavors \ud83d\udfe3 Made with Real Chicken Breast \ud83d\udfe3 No Added Sugar \ud83d\udfe3 Gluten Free \ud83d\udfe3 Low Carb",
+  "ingredients": "Chicken Breast, Cauliflower , Buffalo Ranch Dressing, Lemon Juice, Cheddar Cheese, Green Onion. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk"
+  ],
+  "category": "keto",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2026-08-22",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Burger_V-4.png?v=1786474992",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Burger_V-4.png?v=1786474992",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Keto_Buffalo_Ranch_Burger_with_Loaded_Roasted_Cauliflower_GF___810090511573_1.jpg?v=1786473755"
+  ]
+ },
+ {
+  "id": "15045591826796",
+  "menuNumber": "23",
+  "handle": "23-keto-slow-cooked-turkey-chili-with-zucchini-cheese-and-sour-cream-gf",
+  "title": "23 - Keto Slow Cooked Turkey Chili with Zucchini, Cheese, and Sour Cream (GF)",
+  "displayTitle": "Keto Slow Cooked Turkey Chili with Zucchini, Cheese, and Sour Cream (GF)",
+  "description": "All-natural turkey chili, which is delicious, healthy yet hearty and packed with flavor you won\u2019t even miss the beef! It\u2019s packed with lean ground turkey, cheddar cheese, beans, veggies and vigorous seasonings. Served with zucchini and sour cream on the side. \ud83d\udfe3 High Protein \ud83d\udfe3 No Artificial Flavors \ud83d\udfe3 Made with Real Ingredients \ud83d\udfe3 Gluten Free \ud83d\udfe3 No Added Sugar \ud83d\udfe3 Made with Real Ground Turkey \ud83d\udfe3 Low Carb",
+  "ingredients": "Ground Turkey, Kidney Red Beans, Tomato Sauce, Sour Cream, Zucchini, Green Bell Pepper, Red Bell Pepper Red, Yellow Medium Onion, Ground Oregano, Cheddar Cheese, Cayenne Pepper Minced Garlic, Ground Cumin, Salt Coarse, Paprika, Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "keto",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2026-03-21",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoSlowCookedTurkeyChili_810090511719_bf72864b-6669-4e9d-af60-6d4202bb7a94.png?v=1773171149",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoSlowCookedTurkeyChili_810090511719_bf72864b-6669-4e9d-af60-6d4202bb7a94.png?v=1773171149",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Keto_Slow_Cooked_Turkey_Chili_GF_b4007f84-1784-44b3-80a6-8e809c1749a8.jpg?v=1773778098"
+  ]
+ },
+ {
+  "id": "14932054049132",
+  "menuNumber": "24",
+  "handle": "23-keto-cheesy-chicken-fajita-bowl-gf",
+  "title": "24 - Keto Cheesy Chicken Fajita Bowl (GF)",
+  "displayTitle": "Keto Cheesy Chicken Fajita Bowl (GF)",
+  "description": "A savory keto-friendly skillet featuring tender chicken strips layered with melted cheese, saut\u00e9ed peppers, and caramelized onions. This indulgent yet low-carb dish delivers bold flavors and hearty comfort in every bite, perfect for a satisfying, guilt-free meal. \ud83d\udfe3 High Protein \ud83d\udfe3 Low Carb \ud83d\udfe3 No Artificial Flavors \ud83d\udfe3 Gluten Free \ud83d\udfe3 No Added Sugar \ud83d\udfe3 Made with Real Chicken Breast \ud83d\udfe3 No Added GMOs",
+  "ingredients": "Chicken Breast, Red Bell Pepper, Green Bell Pepper, Cheese Sauce, Cream Cheese, Mozzarella Cheese, Swiss Cheese, Chicken Stock, Black Pepper, Green Onion. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "keto",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Keto_Chicken_Cheesesteak_Skillet-1.png?v=1761755000",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Keto_Chicken_Cheesesteak_Skillet-1.png?v=1761755000",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoChickenCheesesteakSkillet-3.png?v=1776519911"
+  ]
+ },
+ {
+  "id": "8832652345504",
+  "menuNumber": "25",
+  "handle": "25-keto-shepherds-pie-gf",
+  "title": "25 - Keto Shepherd's Pie with Cauliflower Mash (GF)",
+  "displayTitle": "Keto Shepherd's Pie with Cauliflower Mash (GF)",
+  "description": "This low carb keto shepherd's pie recipe is pure comfort food bliss! Healthy cauliflower shepherd's pie features flavorful ground beef, veggies, and a healthier topping. \ud83d\udfe3 High Protein \ud83d\udfe3 High in Healthy Fats \ud83d\udfe3 Gluten Free \ud83d\udfe3 Made with Real Ingredients \ud83d\udfe3 All Natural \ud83d\udfe3 No Artificial Flavors \ud83d\udfe3 No Added GMOs",
+  "ingredients": "Ground Beef, Butter, Cream Cheese, Cauliflower Florets, Parmesan Grated Cheese, Green Peas, Medium Mushrooms, Carrots, Fresh Garlic, Onion, Sea Salt, Freshly Ground Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "keto",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoShepherdsPie_noBG_small_810090511115_5bb72d30-4416-4785-a7e4-da5b3ac4b7e5.png?v=1683557676",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoShepherdsPie_noBG_small_810090511115_5bb72d30-4416-4785-a7e4-da5b3ac4b7e5.png?v=1683557676",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Keto_Shepherd_s_Pie.png?v=1753453749"
+  ]
+ },
+ {
+  "id": "15186069750124",
+  "menuNumber": "26",
+  "handle": "26-keto-grilled-chicken-caprese-with-baby-arugula-and-balsamic-roasted-squash-gf",
+  "title": "26 - Keto Grilled Chicken Caprese with Baby Arugula and Balsamic Roasted Squash (GF)",
+  "displayTitle": "Keto Grilled Chicken Caprese with Baby Arugula and Balsamic Roasted Squash (GF)",
+  "description": "Juicy, grilled chicken breast layered with ripe Roma tomatoes and creamy fresh mozzarella, drizzled with a sweet balsamic reduction. Topped with peppery baby arugula for a fresh contrast and served alongside balsamic-roasted squash for a flavorful vegetable side. A classic Italian-inspired dish showcasing vibrant flavors and fresh ingredients. \ud83d\udfe3 High Protein \ud83d\udfe3 Low Calories \ud83d\udfe3 Gluten Free \ud83d\udfe3 No Added Sugar \ud83d\udfe3 Made with Grilled Chicken Breast \ud83d\udfe3 Made with Fresh Mozzarella \ud83d\udfe3 Low Carb Allergens: Milk",
+  "ingredients": "Chicken Breast, Yellow Squash, Zucchini, Arugula, Roma Tomatoes, Fresh Mozzarella, Basil, Balsamic Glaze. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk"
+  ],
+  "category": "keto",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoChickenCaprese_03e7c6d5-4cdb-45fb-b5be-8e2fcb4386e4.png?v=1783450565",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/KetoChickenCaprese_03e7c6d5-4cdb-45fb-b5be-8e2fcb4386e4.png?v=1783450565",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Keto_Grilled_Chicken_Caprese_with_Baby_Arugula_and_Balsamic_Roasted_Squash_GF.jpg?v=1784309914"
+  ]
+ },
+ {
+  "id": "7692428935328",
+  "menuNumber": "27",
+  "handle": "26-vegetarian-lemon-ricotta-farfalle-with-spinach",
+  "title": "27 - Vegetarian Lemon Ricotta Farfalle with Spinach",
+  "displayTitle": "Vegetarian Lemon Ricotta Farfalle with Spinach",
+  "description": "Delicate farfalle pasta, bathed in a lusciously creamy lemon ricotta sauce that's as silky as it is dairy-free. The addition of spinach and tomatoes not only adds a burst of color but also a touch of freshness that elevates each bite. And here's the twist: Our ingredients are locally sourced, ensuring the highest quality and a farm-to-table experience that's both eco-conscious and delicious. \ud83d\udd35 All Natural \ud83d\udd35 No Artificial Flavors \ud83d\udd35 No Added GMOs \ud83d\udd35 Made with Real Ingredients \ud83d\udd35 Made with Fresh Spinach \ud83d\udd35 Low Calories \ud83d\udd35 No Added Sugar",
+  "ingredients": "Farfalle Pasta, Lemon Ricotta Sauce, Grated Parmesan Cheese, Oil Blend Vegetable, Lemon Juice, Diced Tomatoes, Spinach. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Wheat"
+  ],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegetarian"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2024-03-23",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Spinachandtomatofarfalle_sm.png?v=1693519574",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Spinachandtomatofarfalle_sm.png?v=1693519574"
+  ]
+ },
+ {
+  "id": "15168220070252",
+  "menuNumber": "28",
+  "handle": "28-vegan-roasted-vegetable-lo-mein-with-toasted-sesame-and-edamame",
+  "title": "28 - Vegan Roasted Vegetable Lo Mein with Toasted Sesame and Edamame",
+  "displayTitle": "Vegan Roasted Vegetable Lo Mein with Toasted Sesame and Edamame",
+  "description": "A savory and vibrant Asian-inspired noodle dish featuring perfectly roasted mixed vegetables tossed with tender lo mein noodles, complemented by protein-rich edamame and fresh snap peas. This dish offers a harmonious blend of smoky flavors, crisp textures, and satisfying umami, making it a wholesome and vegan meal option. \ud83d\udd35 Plant-Based \ud83d\udd35 Dairy Free \ud83d\udd35 No Added GMOs \ud83d\udd35 Cholesterol Free \ud83d\udd35 Good Source of Fiber \ud83d\udd35 Low Fat \ud83d\udd35 No Artificial Flavors",
+  "ingredients": "Lo Mein Noodles, Broccoli, Red Bell Pepper, Asparagus, Green Pea, Edamame, Snap Peas, Salt, Black Pepper, Vegetable Stock, Sesame Oil, Rice Wine Vinegar, White Miso Paste, Garlic, Ginger, Soy Sauce. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Sesame",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegan"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-5_5_8aa4df43-4f48-4b83-a46e-eb8ca0b91bc5.png?v=1781722030",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-5_5_8aa4df43-4f48-4b83-a46e-eb8ca0b91bc5.png?v=1781722030",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Roasted_Vegetable_Lo_Mein_Nutrition_Label_213c2418-a5b7-4a8d-b3ad-7031c778c6c2.png?v=1781722027",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-5-3_a724aff1-bda3-46d9-a7ff-e5f61bee39d6.jpg?v=1781722028"
+  ]
+ },
+ {
+  "id": "7692402950304",
+  "menuNumber": "29",
+  "handle": "29-vegan-bean-stew-gf",
+  "title": "29 - Hearty Three Bean Vegan Stew with White Rice (GF)",
+  "displayTitle": "Hearty Three Bean Vegan Stew with White Rice (GF)",
+  "description": "Protein-packed kidney, garbanzo, and pinto beans, paired with long-grain white rice. \ud83d\udd35 Vegan \ud83d\udd35 Cholesterol Free \ud83d\udd35 Gluten Free \ud83d\udd35 No Added Sugar \ud83d\udd35 Excellent Source of Fiber \ud83d\udd35 Made with Real Ingredients \ud83d\udd35 All Natural",
+  "ingredients": "Long Grain White Rice, Garbanzo Beans, Kidney Beans, Pinto Beans, Tomato Sauce, Carrot, Yellow Onion, Celery, Fresh Parsley, Fresh Rosemary, Fresh Bay Leaf, Crushed Red Pepper, Fresh Basil, Fresh Garlic, Crushed Oregano. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegan"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2026-01-17",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/VeganBeanStew_GF_810090511870_3bce7a6d-36d0-420d-9117-cffa30d2f2ca.png?v=1767733257",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/VeganBeanStew_GF_810090511870_3bce7a6d-36d0-420d-9117-cffa30d2f2ca.png?v=1767733257",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Vegan_Bean_Stew_with_White_Rice_GF__00810090511870_aff4e5db-dd90-4441-8f3f-74361529a20e.png?v=1767809932",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Vegan_Bean_Stew_with_White_Rice_GF__MV_810090511870_bcdaa3ec-e200-4b89-ae5a-b37f272478e8.jpg?v=1767809932"
+  ]
+ },
+ {
+  "id": "14624734413164",
+  "menuNumber": "30",
+  "handle": "29-vegetarian-spinach-and-ricotta-ravioli-with-arrabiata-sauce-and-parmesan",
+  "title": "30 -  Vegetarian Spinach and Ricotta Ravioli with Arrabbiata Sauce and Parmesan",
+  "displayTitle": "Vegetarian Spinach and Ricotta Ravioli with Arrabbiata Sauce and Parmesan",
+  "description": "Tender spinach and ricotta-filled ravioli tossed in a bold, zesty arrabbiata sauce and finished with freshly grated parmesan for a perfect balance of comfort and flavor. \ud83d\udd35 Vegetarian \ud83d\udd35 No Artificial Flavors \ud83d\udd35 Made with Real Parmesan Cheese \ud83d\udd35 No Added Sugar \ud83d\udd35 Made with Spinach & Ricotta \ud83d\udd35 Made with Real Ingredients \ud83d\udd35 Chef Crafted Allergens: Egg, Milk, Wheat",
+  "ingredients": "Spinach Ravioli, Arrabbiata Sauce, Red Chile Flakes, Dried Oregano, Dried Basil, Salt, Brown Sugar, Sundried Tomatoes, Vine-Ripened Tomatoes, Garlic, Onion Powder, Fresh Basil, Fresh Parsley, Yellow Onion, Ricotta, Parmesan Cheese. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Wheat"
+  ],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegetarian"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2024-10-12",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/MEAL-3_4_12bfe73e-758c-4a5f-b896-37d02f72c45d.png?v=1731432631",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/MEAL-3_4_12bfe73e-758c-4a5f-b896-37d02f72c45d.png?v=1731432631",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-4_3.png?v=1767449299",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/MEAL_4-2_8fcb43fa-8a8e-4d71-9314-770aedcce882.jpg?v=1767449299",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-4-2.jpg?v=1767449299",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/barcode_38.png?v=1767449299"
+  ]
+ },
+ {
+  "id": "15142935855468",
+  "menuNumber": "31",
+  "handle": "31-vegetarian-tuscan-kale-and-white-bean-stew-with-parmesan-and-herbs-gf",
+  "title": "31 - Vegetarian Tuscan Kale and White Bean Stew with Parmesan and Herbs (GF)",
+  "displayTitle": "Vegetarian Tuscan Kale and White Bean Stew with Parmesan and Herbs (GF)",
+  "description": "A hearty Tuscan kale and white bean stew simmered with fresh vegetables and herbs, finished with aged Parmesan for rich, savory flavor. \ud83d\udd35 All Natural \ud83d\udd35 No Added GMOs \ud83d\udd35 Excellent Source of Fiber \ud83d\udd35 Vegetarian Friendly \ud83d\udd35 No Artificial Flavors \ud83d\udd35 Made with Real Ingredients \ud83d\udd35 Low Calories Allergens: Soy, Dairy",
+  "ingredients": "White Navy Beans, Kale, Carrots, Celery, Onion, Garlic, Vegetable Stock, Mushrooms, Onions, Carrots, Celery, Fennel, Parsley, Red Chile Flake, Black Pepper, Salt, Rice Bran Oil, Rosemary, Sage, Oregano, Parmesan Cheese. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Soy"
+  ],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegetarian"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/TuscanKaleandWhiteBeanStewwithParmesanandHerb_Vegetarian_f3393f97-1a9e-465c-894f-dbab72470fd7.png?v=1779221686",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/TuscanKaleandWhiteBeanStewwithParmesanandHerb_Vegetarian_f3393f97-1a9e-465c-894f-dbab72470fd7.png?v=1779221686",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Vegetarian_Tuscan_Kale_and_White_Bean_Stew_with_Parmesan_and_Herb__810090514376_ca07c89a-7254-4fa2-ae8b-a56a7b9df8f8.jpg?v=1779221685"
+  ]
+ },
+ {
+  "id": "7275336335520",
+  "menuNumber": "32",
+  "handle": "31-vegan-high-protein-lentils-gf",
+  "title": "32 - Vegan High Protein Lentils with Brown Rice and Butternut Squash (GF)",
+  "displayTitle": "Vegan High Protein Lentils with Brown Rice and Butternut Squash (GF)",
+  "description": "Hearty lentils that are delicious, nutritious, rich in minerals, protein, low in fat, and high in fiber. They are a terrific vegan source of protein with 25% of the calories in lentils attributable to protein. Served with roasted cubed butternut squash and fluffy brown rice. \ud83d\udd35 Plant-Based \ud83d\udd35 Cholesterol Free \ud83d\udd35 Vegan \ud83d\udd35 Gluten Free \ud83d\udd35 Excellent Source of Fiber \ud83d\udd35 Made with Real Ingredients \ud83d\udd35 No Artificial Flavors",
+  "ingredients": "All Natural Lentil Beans, All Natural Brown Rice, All Natural Butternut Squash, Vegetable Base, Fresh Cilantro, Fresh Garlic, Green Bell Pepper, Red Bell Pepper, Coarse Sea Salt, Freshly Ground Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegan"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2025-04-26",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/VEGAN-HIGH-PROTEIN-LENTILS-SKU-VE447PL_33e85266-f9be-496a-ab6a-278ea4dc8504.png?v=1772646106",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/VEGAN-HIGH-PROTEIN-LENTILS-SKU-VE447PL_33e85266-f9be-496a-ab6a-278ea4dc8504.png?v=1772646106",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/barcode_29.gif?v=1772646106"
+  ]
+ },
+ {
+  "id": "15168183959916",
+  "menuNumber": "33",
+  "handle": "33-vegan-butternut-squash-risotto-with-roasted-carrots-and-spinach-gf",
+  "title": "33 - Vegan Butternut Squash Risotto with Roasted Carrots and Spinach (GF)",
+  "displayTitle": "Vegan Butternut Squash Risotto with Roasted Carrots and Spinach (GF)",
+  "description": "Italian-style risotto, gets a vegan upgrade with the addition of tender spinach, roasted butternut squash, and coconut milk for creaminess. It\u2019s topped with pecans and Dukkah style carrots. \ud83d\udd35 Plant-Based \ud83d\udd35 Cholesterol Free \ud83d\udd35 Gluten Free \ud83d\udd35 No Added Sugar \ud83d\udd35 No Artificial Flavors \ud83d\udd35 No Added GMOs \ud83d\udd35 Chef Crafted",
+  "ingredients": "Arborio Rice, Coconut Milk, Spinach, Butternut Squash, Onion, Leek, Sauternes Wine, Water, Rice Bran Oil, Salt, Black Pepper, Carrot, Sesame Seed, Coriander, Cumin, Pecans. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Sesame",
+   "Tree Nuts"
+  ],
+  "category": "vegan-vegetarian",
+  "dietTags": [
+   "non-gmo",
+   "vegan"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/sm_ButternutSquashRisottowDukkahCarrots8_1_a056602b-1d4d-47de-b491-ab1eec932144.png?v=1781719173",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/sm_ButternutSquashRisottowDukkahCarrots8_1_a056602b-1d4d-47de-b491-ab1eec932144.png?v=1781719173",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/33_Vegan_Butternut_Squash_Risotto_with_Roasted_Carrots_and_Spinach_GF__NEW_2026_810090511245_copy.jpg?v=1781796009",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Vegan_Butternut_Squash_Risotto_with_Roasted_Carrots_and_Spinach_1_b2179c51-f6d6-4df5-9ffd-64ca3e309483.png?v=1781719173",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/USDA_Risotto_True_Calc_Vegan_Butternut_Squash_Risotto_with_Roasted_Carrots_and_Spinach_GF__NEW_2026_810090511245_f81e095e-8bb4-419f-b2a8-df73de48b1f2.jpg?v=1781719173"
+  ]
+ },
+ {
+  "id": "5850187071648",
+  "menuNumber": "34",
+  "handle": "2918512929",
+  "title": "34 - Chocolate Protein Muffins",
+  "displayTitle": "Chocolate Protein Muffins",
+  "description": "Sink your teeth into moist, rich chocolate muffins, made with the finest natural ingredients. Each bite is a decadent delight that's not only indulgent but also packed with protein to keep you fueled and satisfied. \ud83d\udfe1 Made with Cocoa Powder \ud83d\udfe1 Portion Controlled \ud83d\udfe1 Made with Real Eggs \ud83d\udfe1 Made with Whey Protein \ud83d\udfe1 Made with Real Chocolate \ud83d\udfe1 Perfect On-the-Go Snack \ud83d\udfe1 Chef Crafted",
+  "ingredients": "Egg, Sugar, Chocolate Chips, Unsalted Butter, Buttermilk, Madagascar Vanilla Bean, Organic Baking Powder, Whey Protein, Cocoa Powder, Semi Sweet Chocolate Chips, Whole Milk, Pure Vanilla Extract. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "breakfast",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/products/chocolatemuffins_sm.png?v=1663776420",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/products/chocolatemuffins_sm.png?v=1663776420"
+  ]
+ },
+ {
+  "id": "5850185531552",
+  "menuNumber": "35",
+  "handle": "3018513030",
+  "title": "35 - Blueberry Protein Muffins",
+  "displayTitle": "Blueberry Protein Muffins",
+  "description": "Plump, juicy blueberries nestled within a tender muffin, each bite bursting with natural sweetness. But what sets these muffins apart is the added protein, ensuring they're not only delicious but also nourishing. \ud83d\udfe1 Made with Real Fruit \ud83d\udfe1 Made with Organic Baking Powder \ud83d\udfe1 Made with Real Eggs \ud83d\udfe1 Made with Whey Protein \ud83d\udfe1 Made with Madagascar Vanilla \ud83d\udfe1 No Artificial Flavors \ud83d\udfe1 Chef Crafted",
+  "ingredients": "Egg, Sugar, Blueberries, Unsalted Butter, Buttermilk, Madagascar Vanilla Bean, Organic Baking Powder, Whey Protein Supplement, Vanilla Extract. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "breakfast",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/products/blueberrymuffins_sm.png?v=1663776438",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/products/blueberrymuffins_sm.png?v=1663776438"
+  ]
+ },
+ {
+  "id": "15072879051116",
+  "menuNumber": "36",
+  "handle": "36-chocolate-chip-protein-pancakes",
+  "title": "36 - Chocolate Chip Protein Pancakes",
+  "displayTitle": "Chocolate Chip Protein Pancakes",
+  "description": "Wholegrain, hand made pancakes infused with whey protein and chocolate chips, served with sugar free syrup. \ud83d\udfe1 Made with Real Chocolate Chips \ud83d\udfe1 Made with Whey Protein \ud83d\udfe1 No Added Sugar \ud83d\udfe1 Portion Controlled \ud83d\udfe1 Made Fresh \ud83d\udfe1 Chef Crafted \ud83d\udfe1 Microwave Ready",
+  "ingredients": "Pancake Batter, Chocolate Chips, Whey Protein, Sugar Free Syrup. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "breakfast",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChocolateChipProteinPancakes_sm.png?v=1774979172",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ChocolateChipProteinPancakes_sm.png?v=1774979172"
+  ]
+ },
+ {
+  "id": "15192078582124",
+  "menuNumber": "37",
+  "handle": "37-protein-packed-breakfast-skillet-gf",
+  "title": "37 - Protein-Packed Breakfast Skillet (GF)",
+  "displayTitle": "Protein-Packed Breakfast Skillet (GF)",
+  "description": "Kickstart your day with a hearty, protein-packed breakfast. Our Protein Packed Breakfast Skillet features fluffy scrambled eggs, seasoned green beans, applewood bacon, and roasted Yukon potatoes. Made with clean, wholesome ingredients, it's the perfect way to fuel your morning and support lasting energy. \ud83d\udfe1 High Protein \ud83d\udfe1 Made With Real Vegetables \ud83d\udfe1 No Added Sugar \ud83d\udfe1 Made with Whole Eggs \ud83d\udfe1 Chef Crafted \ud83d\udfe1 Gluten Free \ud83d\udfe1 Microwave Ready",
+  "ingredients": "Scrambled Eggs, Yukon Potatoes, Green Beans, Bacon. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Soy"
+  ],
+  "category": "breakfast",
+  "dietTags": [],
+  "glutenFree": true,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Protein-PackedBreakfastSkillet.png?v=1784052301",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Protein-PackedBreakfastSkillet.png?v=1784052301",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Meal_6_PDP_05.jpg?v=1784052156",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Protein-Packed_Breakfast_Skillet_USDA_Nutrition_Panel_Request_Page_1.jpg?v=1784052572",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Protein-Packed_Breakfast_Skillet_USDA_Nutrition_Panel_Request_Page_2.jpg?v=1784052571",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Protein-Packed_Breakfast_Skillet_USDA_Nutrition_Panel_Request_Page_3.jpg?v=1784052571"
+  ]
+ },
+ {
+  "id": "15192062001516",
+  "menuNumber": "38",
+  "handle": "38-southwest-breakfast-quesadilla-with-fresh-pico-de-gallo-sour-cream",
+  "title": "38 - Southwest Breakfast Quesadilla with Fresh Pico de Gallo & Sour Cream",
+  "displayTitle": "Southwest Breakfast Quesadilla with Fresh Pico de Gallo & Sour Cream",
+  "description": "Wake up your taste buds with our Southwest Breakfast Quesadilla, filled with fluffy scrambled eggs, roasted bell peppers, and sharp cheddar in a golden grilled flour tortilla. Served with fresh pico de gallo and tangy sour cream, it's a flavorful, protein-packed breakfast to fuel your morning. \ud83d\udfe1 High Protein \ud83d\udfe1 Made With Real Cheddar Cheese \ud83d\udfe1 No Added Sugar \ud83d\udfe1 Made with Real Eggs \ud83d\udfe1 Made with Fresh Pico de Gallo \ud83d\udfe1 Made Fresh \ud83d\udfe1 Microwave Ready",
+  "ingredients": "Scrambled Eggs, Red Bell Peppers, Green Bell Peppers, Cheddar Cheese, Flour Tortilla, Pico de Gallo, Sour Cream. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Soy",
+   "Wheat"
+  ],
+  "category": "breakfast",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Southwest_Breakfast_Quesadilla_with_Fresh_Pico_de_Gallo_Sour_Cream.png?v=1784051246",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Southwest_Breakfast_Quesadilla_with_Fresh_Pico_de_Gallo_Sour_Cream.png?v=1784051246",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/SouthwestBreakfastQuesadillawithFreshPicodeGallo_SourCream_Plating.jpg?v=1784049926",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Southwest_Breakfast_Quesadilla_with_Fresh_Pico_de_Gallo_Sour_Cream_USDA_LABEL_Page_1.jpg?v=1784051029",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Southwest_Breakfast_Quesadilla_with_Fresh_Pico_de_Gallo_Sour_Cream_USDA_LABEL_Page_2.jpg?v=1784051029"
+  ]
+ },
+ {
+  "id": "5850185662624",
+  "menuNumber": "39",
+  "handle": "3418513434",
+  "title": "39 - Protein Breakfast Wrap with Fresh Pico de Gallo",
+  "displayTitle": "Protein Breakfast Wrap with Fresh Pico de Gallo",
+  "description": "A savory bacon-and-egg wrap elevated with our fresh, scratch-made Pico de Gallo for a bright, zesty kick in every bite. \ud83d\udfe1 High Protein \ud83d\udfe1 Made Fresh \ud83d\udfe1 No Added Sugar \ud83d\udfe1 Made with Real Eggs \ud83d\udfe1 Made with Fresh Pico de Gallo \ud83d\udfe1 Breakfast Favorite \ud83d\udfe1 Chef Crafted",
+  "ingredients": "Eggs, Flour Tortilla, Cheddar Cheese, Tomatoes, Green Bell Pepper, Mozzarella Cheese, Red Bell Pepper, Crumbled Bacon, Onion, Pico de Gallo. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Wheat"
+  ],
+  "category": "breakfast",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/products/ProteinBreakfastBurrito_sm.png?v=1654024847",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/products/ProteinBreakfastBurrito_sm.png?v=1654024847",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/barcode_7.gif?v=1767448735"
+  ]
+ },
+ {
+  "id": "15245093437804",
+  "menuNumber": "40",
+  "handle": "40-creamy-coconut-overnight-oats-with-milk-chocolate-chips-gf",
+  "title": "40 - Creamy Coconut Overnight Oats with Milk Chocolate Chips (GF)",
+  "displayTitle": "Creamy Coconut Overnight Oats with Milk Chocolate Chips (GF)",
+  "description": "Creamy overnight oats made with coconut milk and finished with milk chocolate chips for a smooth, lightly indulgent bite. \ud83d\udfe1 Gluten Free \ud83d\udfe1 Made with Whole Grain Oats \ud83d\udfe1 No Added Sugar \ud83d\udfe1 Good Source of Fiber \ud83d\udfe1 No Added GMOs \ud83d\udfe1 Made with Real Coconut \ud83d\udfe1 No Artificial Flavors",
+  "ingredients": ": Whole Grain Rolled Oats, Coconut Milk, Light Brown Sugar, Sweetened Coconut Flakes, Almond Slivers, Milk Chocolate Chips. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Milk",
+   "Soy",
+   "Tree Nuts"
+  ],
+  "category": "breakfast",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2026-08-22",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/IdealJoyVeganOvernightOats_sm_75848fed-12da-4d28-baa9-18c5df973267.png?v=1786476209",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/IdealJoyVeganOvernightOats_sm_75848fed-12da-4d28-baa9-18c5df973267.png?v=1786476209",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Ideal_Overnight_Oats_810090512075_CFO_d2fda4bc-574b-4575-bca0-bf04b7e7fa70.jpg?v=1786476209"
+  ]
+ },
+ {
+  "id": "14712734384492",
+  "menuNumber": "41",
+  "handle": "40-ranchero-breakfast-hash-with-shredded-cheddar-and-bbq-aioli-gf",
+  "title": "41 - Ranchero Breakfast Hash with Shredded Cheddar and BBQ Aioli (GF)",
+  "displayTitle": "Ranchero Breakfast Hash with Shredded Cheddar and BBQ Aioli (GF)",
+  "description": "A hearty blend of diced chicken, crispy bacon, seasoned potatoes, and bell peppers, topped with melted cheddar and finished with smoky BBQ aioli for a bold, flavorful start to your day. \ud83d\udfe1 High Protein \ud83d\udfe1 Made with Real Cheddar Cheese \ud83d\udfe1 Gluten Free \ud83d\udfe1 No Added Sugar \ud83d\udfe1 Made with Chicken Breast \ud83d\udfe1 Made with Real Eggs \ud83d\udfe1 Chef Crafted Allergens: Egg, Milk, Soy",
+  "ingredients": "All Natural Chicken Breast, Smoked Bacon, Whole Pasteurized Eggs, Green Bell Pepper, Red Bell Pepper, Onion, Salt, Yukon Potatoes, Cajun Seasoning, Cheddar Cheese, BBQ Sauce, Mayonnaise , Sriracha, Cumin, Paprika, Black Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Milk",
+   "Soy"
+  ],
+  "category": "breakfast",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": true,
+  "newAsOf": "2025-04-19",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chicken_Bacon_EggBreakfastHashcopy_d11ca0c3-c98f-4805-8eef-2ea4516b774b.png?v=1743865427",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chicken_Bacon_EggBreakfastHashcopy_d11ca0c3-c98f-4805-8eef-2ea4516b774b.png?v=1743865427",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chicken_Bacon_EggBreakfastHash-2-1_4f307b01-b65a-4f62-9acb-7316624fd25b.jpg?v=1767448510",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Chicken_Bacon_EggBreakfastHash-3_8c5afe40-3c3f-4fdd-878e-923fb3c30c9b.jpg?v=1767448510"
+  ]
+ },
+ {
+  "id": "15162562806124",
+  "menuNumber": "42",
+  "handle": "42-honey-cranberry-chicken-wrap",
+  "title": "42 - Honey Cranberry Chicken Wrap",
+  "displayTitle": "Honey Cranberry Chicken Wrap",
+  "description": "Succulent, marinated grilled chicken breast layered with a bed of peppery arugula, chewy tart cranberries and crunchy toasted pecans. Lightly dressed in a creamy honey vinaigrette that brightens the savory chicken and balances the nutty pecans, with a hint of cracked black pepper and cayenne pepper. Perfect for an easy grab n' go option for lunch or dinner! \ud83d\udfe0 High Protein \ud83d\udfe0 Made Fresh \ud83d\udfe0 Made with Chicken Breast \ud83d\udfe0 Made with Real Honey \ud83d\udfe0 Made with Arugula \ud83d\udfe0 Made with Cranberries \ud83d\udfe0 Chef Crafted",
+  "ingredients": "Chicken Breast, Dried Cranberries, Pecans, Celery, Mayonnaise, Honey, Black Pepper, Cayenne Pepper, Arugula, Flour Tortilla. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Eggs",
+   "Tree Nuts",
+   "Wheat"
+  ],
+  "category": "comfort-cravings",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/GrilledBBQChickenwithRoastedPeppersandCreamyMacn_Cheese_9ee903c1-a8d4-4241-9721-080daadc0155.png?v=1781552996",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/GrilledBBQChickenwithRoastedPeppersandCreamyMacn_Cheese_9ee903c1-a8d4-4241-9721-080daadc0155.png?v=1781552996",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/00810090515106_Honey_Cranberry_Chicken_Wrap.png?v=1781115931",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/Honey_Cranberry_Chicken_Wrap_meal_5-2_2.jpg?v=1781547642"
+  ]
+ },
+ {
+  "id": "15072877281644",
+  "menuNumber": "43",
+  "handle": "43-grilled-chicken-caesar-wrap-with-caesar-dressing",
+  "title": "43 - Grilled Chicken Caesar Wrap with Caesar Dressing",
+  "displayTitle": "Grilled Chicken Caesar Wrap with Caesar Dressing",
+  "description": "A fresh twist on a classic. Juicy grilled chicken breast, crisp arugula, and roasted tomatoes come together with creamy Caesar dressing and shaved parmesan, all wrapped in a soft spinach tortilla for a hearty, flavorful bite. \ud83d\udfe0 High Protein \ud83d\udfe0 Made Fresh \ud83d\udfe0 No Added Sugar \ud83d\udfe0 Made with Grilled Chicken Breast \ud83d\udfe0 Made with Real Parmesan Cheese \ud83d\udfe0 Made with Organic Arugula \ud83d\udfe0 Chef Crafted",
+  "ingredients": "Chicken Breast, Caesar Dressing, Arugula, Roasted Tomatoes, Spinach Tortilla, Parmesan Shred Cheese, Coarse Sea Salt, Fresh Cracked Blend Pepper. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [
+   "Fish",
+   "Milk",
+   "Wheat"
+  ],
+  "category": "comfort-cravings",
+  "dietTags": [
+   "non-gmo"
+  ],
+  "glutenFree": false,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": "2026-04-11",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-8_1_babfe1ac-39ec-458d-b7fe-dab6b5c21c40.png?v=1781553154",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/meal-8_1_babfe1ac-39ec-458d-b7fe-dab6b5c21c40.png?v=1781553154"
+  ]
+ },
+ {
+  "id": "15162576306540",
+  "menuNumber": "44",
+  "handle": "44-pulled-chicken-by-the-oz-gf",
+  "title": "44 - 10 oz Grilled Chicken Breast (GF)",
+  "displayTitle": "10 oz Grilled Chicken Breast (GF)",
+  "description": "Ten ounces of our very popular, tender, and succulent chicken breast. \u26aa High Protein \u26aa Low Calories \u26aa Gluten Free \u26aa Zero Carbs \u26aa No Added Sugar \u26aa Made with Grilled Chicken Breast \u26aa Chef Crafted",
+  "ingredients": "Chicken Breast, Salt. Refer to the product label for a comprehensive listing of ingredients.",
+  "allergens": [],
+  "category": "protein-by-the-oz",
+  "dietTags": [
+   "glp-1",
+   "non-gmo"
+  ],
+  "glutenFree": true,
+  "nonGmo": true,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/pulled_chicken.png?v=1781118876",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/pulled_chicken.png?v=1781118876",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/GRILLEDCHICKENBYTHEOZ.jpg?v=1781117470"
+  ]
+ },
+ {
+  "id": "15216574234988",
+  "menuNumber": null,
+  "handle": "amber",
+  "title": "Amber",
+  "displayTitle": "Amber",
+  "description": "Antioxidant + anti-inflammatory support ANTIOXIDANT DEFENSE | ANTI-INFLAMMATORY SUPPORT | HYDRATION + VITAMIN C 16 oz of delicious, nutritious cold-pressed juices. Crafted with love. BENEFITS: ANTIOXIDANT DEFENSE Helps protect cells from daily oxidative stress. ANTI-INFLAMMATORY SUPPORT Ginger and turmeric support recovery and balance. HYDRATION + VITAMIN C Citrus ingredients support immune and skin health. Each juice is made from fresh, high-quality fruits and vegetables selected for their proven health benefits. We focus on clean, nutrient-dense ingredients using organic produce whenever possible. We then press them at their freshest to preserve vitamins, minerals, and natural flavor. Nothing artificial, just honest ingredients that support your wellbeing.",
+  "ingredients": null,
+  "allergens": [],
+  "category": "juices",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": "2026-08-08",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/amber_ideal2.png?v=1785178715",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/amber_ideal2.png?v=1785178715",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/AmberNutritionalLabel.png?v=1785178472"
+  ]
+ },
+ {
+  "id": "11848730706080",
+  "menuNumber": null,
+  "handle": "blueberry-parfait",
+  "title": "Blueberry Parfait",
+  "displayTitle": "Blueberry Parfait",
+  "description": "This exquisite treat layers vibrant, plump blueberries with velvety Greek yogurt, creating a symphony of textures and tastes. Each spoonful is a burst of antioxidant-rich goodness, as the juicy blueberries contribute a sweet and tangy punch while promoting heart health and cognitive function. The luscious Greek yogurt adds a creamy, protein-packed element, supporting muscle strength and digestive well-being. Topped with a sprinkle of crunchy granola and a drizzle of honey.",
+  "ingredients": "Kontos Premium Greek Yogurt (Cultured Pasteurized Grade A Cows and Goats Milk, Skim Milk, Cream), Honey Almond Granola, Fresh Locally Sourced Blueberries",
+  "allergens": [
+   "Milk",
+   "Tree Nuts",
+   "Wheat"
+  ],
+  "category": "parfaits",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 5.99,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/web_in_parfait_blueberry.png?v=1703093586",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/web_in_parfait_blueberry.png?v=1703093586"
+  ]
+ },
+ {
+  "id": "15216574333292",
+  "menuNumber": null,
+  "handle": "citrus",
+  "title": "Citrus",
+  "displayTitle": "Citrus",
+  "description": "Immunity + metabolism support IMMUNE SUPPORT | METABOLIC BOOST| DIGESTIVE SUPPORT 16 oz of delicious, nutritious cold-pressed juices. Crafted with love. BENEFITS: IMMUNE SUPPORT Vitamin-C rich citrus helps support immune defense. METABOLIC BOOST Turmeric and pepper provide a warm functional kick. DIGESTIVE SUPPORT Pineapple enzymes help support digestion. Each juice is made from fresh, high-quality fruits and vegetables selected for their proven health benefits. We focus on clean, nutrient-dense ingredients using organic produce whenever possible. We then press them at their freshest to preserve vitamins, minerals, and natural flavor. Nothing artificial, just honest ingredients that support your wellbeing.",
+  "ingredients": null,
+  "allergens": [],
+  "category": "juices",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": "2026-08-08",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/citrus_ideal2.png?v=1785178715",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/citrus_ideal2.png?v=1785178715",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/CitrusNutritionalLabel.png?v=1785178412"
+  ]
+ },
+ {
+  "id": "15148522176876",
+  "menuNumber": null,
+  "handle": "greens",
+  "title": "Greens",
+  "displayTitle": "Greens",
+  "description": "Gut-friendly green reset + hydration DAILY RESET | HYDRATION + MINERALS | GUT-FRIENDLY SUPPORT 16 oz of delicious, nutritious cold-pressed juices. Crafted with love. BENEFITS: DAILY RESET A clean green profile for everyday balance. HYDRATION + MINERALS Cucumber and celery support hydration status. GUT-FRIENDLY SUPPORT Green ingredients help support digestive comfort. Each juice is made from fresh, high-quality fruits and vegetables selected for their proven health benefits. We focus on clean, nutrient-dense ingredients using organic produce whenever possible. We then press them at their freshest to preserve vitamins, minerals, and natural flavor. Nothing artificial, just honest ingredients that support your wellbeing.",
+  "ingredients": null,
+  "allergens": [],
+  "category": "juices",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": "2026-08-08",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/green_ideal2.png?v=1785178715",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/green_ideal2.png?v=1785178715",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/GreensNutritionalLabel.png?v=1785178325"
+  ]
+ },
+ {
+  "id": "14535826702496",
+  "menuNumber": null,
+  "handle": "mango-coconut-parfait",
+  "title": "Mango Coconut Parfait",
+  "displayTitle": "Mango Coconut Parfait",
+  "description": "A light tropical indulgence to start your day or serve as a mid-day snack, our Mango Coconut Parfaits are packed with sweet mango, our own creamy Greek yogurt blend and locally made almond granola topped with toasted coconut.",
+  "ingredients": null,
+  "allergens": [
+   "Milk",
+   "Tree Nuts"
+  ],
+  "category": "parfaits",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 5.99,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/MangoCoconutParfait_810090512914copy.jpg?v=1723832966",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/MangoCoconutParfait_810090512914copy.jpg?v=1723832966",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/barcode_24.png?v=1723832999"
+  ]
+ },
+ {
+  "id": "15216574300524",
+  "menuNumber": null,
+  "handle": "roots",
+  "title": "Roots",
+  "displayTitle": "Roots",
+  "description": "Circulation + recovery support CIRCULATION SUPPORT | RECOVERY SUPPORT | NATURAL ENERGY 16 oz of delicious, nutritious cold-pressed juices. Crafted with love. BENEFITS: CIRCULATION SUPPORT Beet nitrates support blood flow and performance. RECOVERY SUPPORT Ginger and citrus support post-activity recovery. NATURAL ENERGY Nutrient-dense roots support steady vitality. Each juice is made from fresh, high-quality fruits and vegetables selected for their proven health benefits. We focus on clean, nutrient-dense ingredients using organic produce whenever possible. We then press them at their freshest to preserve vitamins, minerals, and natural flavor. Nothing artificial, just honest ingredients that support your wellbeing.",
+  "ingredients": null,
+  "allergens": [],
+  "category": "juices",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": "2026-08-08",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/roots_ideal2.png?v=1785178715",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/roots_ideal2.png?v=1785178715",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/RootsNutritionalLabel.png?v=1785178438"
+  ]
+ },
+ {
+  "id": "11848741453984",
+  "menuNumber": null,
+  "handle": "strawberry-parfait",
+  "title": "Strawberry Parfait",
+  "displayTitle": "Strawberry Parfait",
+  "description": "Plump, ruby-red strawberries provide a burst of natural sweetness and a wealth of antioxidants. Nestled within layers of creamy Greek yogurt, this parfait not only indulges your senses but also nurtures your well-being. The strawberries contribute vitamins and fiber, promoting heart health and radiant skin, while the Greek yogurt adds a velvety texture and a protein-packed punch for sustained energy. Crowned with a sprinkle of wholesome granola and a drizzle of honey, our Healthy Strawberry Parfait is a guilt-free delight, inviting you to experience the perfect balance of flavor and nutrition.",
+  "ingredients": "Kontos Premium Greek Yogurt (Cultured Pasteurized Grade A Cows and Goats Milk, Skim Milk, Cream), Honey Almond Granola, Fresh Locally Sourced Strawberries",
+  "allergens": [
+   "Milk",
+   "Wheat"
+  ],
+  "category": "parfaits",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": null,
+  "price": 5.99,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/web_in_parfait_strawberry.png?v=1703093766",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/web_in_parfait_strawberry.png?v=1703093766"
+  ]
+ },
+ {
+  "id": "15216574202220",
+  "menuNumber": null,
+  "handle": "zest",
+  "title": "Zest",
+  "displayTitle": "Zest",
+  "description": "Hydration + natural energy HYDRATION BOOST | NATURAL ENERGY | ANTIOXIDANT SUPPORT 16 oz of delicious, nutritious cold-pressed juices. Crafted with love. BENEFITS: HYDRATION BOOST Watermelon and citrus support fluid balance. NATURAL ENERGY Fruit-based nutrients support a clean energy feel. ANTIOXIDANT SUPPORT Beet and citrus compounds support cellular wellness. Each juice is made from fresh, high-quality fruits and vegetables selected for their proven health benefits. We focus on clean, nutrient-dense ingredients using organic produce whenever possible. We then press them at their freshest to preserve vitamins, minerals, and natural flavor. Nothing artificial, just honest ingredients that support your wellbeing.",
+  "ingredients": null,
+  "allergens": [],
+  "category": "juices",
+  "dietTags": [],
+  "glutenFree": false,
+  "nonGmo": false,
+  "bestSeller": false,
+  "newAsOf": "2026-08-08",
+  "price": 8.49,
+  "macros": {
+   "calories": null,
+   "proteinG": null,
+   "carbsG": null,
+   "fatG": null
+  },
+  "heroImage": "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/zest_ideal2.png?v=1785178715",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/zest_ideal2.png?v=1785178715",
+   "https://cdn.shopify.com/s/files/1/0430/8982/1856/files/ZEST_Back_label.png?v=1786049612"
+  ]
+ }
+]

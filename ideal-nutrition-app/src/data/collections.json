@@ -1,0 +1,86 @@
+[
+ {
+  "id": "620791398764",
+  "handle": "breakfast",
+  "title": "Breakfast",
+  "description": "",
+  "category": "breakfast"
+ },
+ {
+  "id": "639410110828",
+  "handle": "cold-pressed-juices",
+  "title": "Cold Pressed Juices",
+  "description": "",
+  "category": "juices"
+ },
+ {
+  "id": "620791464300",
+  "handle": "comfort-cravings",
+  "title": "Comfort Cravings",
+  "description": "",
+  "category": "comfort-cravings"
+ },
+ {
+  "id": "634938622316",
+  "handle": "glp1",
+  "title": "glp1",
+  "description": "",
+  "category": null
+ },
+ {
+  "id": "634691584364",
+  "handle": "gluten-free",
+  "title": "Gluten Free",
+  "description": "",
+  "category": null
+ },
+ {
+  "id": "634938327404",
+  "handle": "non-gmo",
+  "title": "Non-gmo",
+  "description": "",
+  "category": null
+ },
+ {
+  "id": "620791267692",
+  "handle": "paleo",
+  "title": "Paleo",
+  "description": "",
+  "category": "paleo"
+ },
+ {
+  "id": "634930823532",
+  "handle": "parfaits",
+  "title": "Parfaits",
+  "description": "",
+  "category": "parfaits"
+ },
+ {
+  "id": "620791497068",
+  "handle": "protein-by-the-oz",
+  "title": "Protein By The Oz",
+  "description": "",
+  "category": "protein-by-the-oz"
+ },
+ {
+  "id": "620791234924",
+  "handle": "traditional",
+  "title": "Traditional",
+  "description": "",
+  "category": "traditional"
+ },
+ {
+  "id": "620791333228",
+  "handle": "keto",
+  "title": "Traditional",
+  "description": "",
+  "category": "keto"
+ },
+ {
+  "id": "620791365996",
+  "handle": "vegan-vegetarian",
+  "title": "Vegan & Vegetarian",
+  "description": "",
+  "category": "vegan-vegetarian"
+ }
+]
