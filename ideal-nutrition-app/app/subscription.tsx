@@ -1,8 +1,9 @@
 import { router } from 'expo-router';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { api } from '@/src/api/client';
+import { confirmAsync, notify } from '@/src/lib/confirm';
 import { Badge, Button, Card, Divider, Row } from '@/src/components/ui';
 import { useSession } from '@/src/store/sessionStore';
 import { theme } from '@/src/theme/theme';
@@ -125,50 +126,42 @@ export default function SubscriptionScreen() {
         <Button
           label="Skip next delivery"
           variant="secondary"
-          onPress={() => {
+          onPress={async () => {
             const when = new Date(
               subscription.nextDeliveryDate,
             ).toLocaleDateString();
-            Alert.alert(
+            const ok = await confirmAsync(
               'Skip next delivery?',
               `By proceeding, you are skipping your delivery for ${when}.`,
-              [
-                { text: 'Keep it', style: 'cancel' },
-                {
-                  text: 'Skip',
-                  onPress: async () => {
-                    const next = new Date(subscription.nextDeliveryDate);
-                    next.setDate(next.getDate() + 7);
-                    const nextBilling = new Date(subscription.nextBillingDate);
-                    nextBilling.setDate(nextBilling.getDate() + 7);
-                    await api().updateSubscription({
-                      nextDeliveryDate: next.toISOString(),
-                      nextBillingDate: nextBilling.toISOString(),
-                    });
-                    await refresh();
-                  },
-                },
-              ],
+              'Skip',
+              'Keep it',
             );
+            if (!ok) return;
+            const next = new Date(subscription.nextDeliveryDate);
+            next.setDate(next.getDate() + 7);
+            const nextBilling = new Date(subscription.nextBillingDate);
+            nextBilling.setDate(nextBilling.getDate() + 7);
+            await api().updateSubscription({
+              nextDeliveryDate: next.toISOString(),
+              nextBillingDate: nextBilling.toISOString(),
+            });
+            await refresh();
+            notify('Skipped', 'Your next box moved out one week.');
           }}
         />
         <Button
           label="Cancel subscription"
           variant="danger"
-          onPress={() =>
-            Alert.alert(
+          onPress={async () => {
+            const ok = await confirmAsync(
               'Cancel subscription?',
               'No contracts — you can cancel anytime and restart whenever you like.',
-              [
-                { text: 'Keep Subscription', style: 'cancel' },
-                {
-                  text: 'Cancel Subscription',
-                  style: 'destructive',
-                  onPress: () => setStatus('cancelled'),
-                },
-              ],
-            )
-          }
+              'Cancel Subscription',
+              'Keep Subscription',
+              true,
+            );
+            if (ok) await setStatus('cancelled');
+          }}
         />
       </View>
       <View style={{ height: 40 }} />

@@ -40,6 +40,8 @@ export interface OrderQuote {
   discount: number;
   deliveryFee: number;
   pointsDiscount: number;
+  /** Points deducted for the applied redemption (0 if none). */
+  pointsSpent: number;
   total: number;
   pointsToEarn: number;
 }

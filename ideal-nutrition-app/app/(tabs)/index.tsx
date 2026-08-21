@@ -137,7 +137,9 @@ export default function HomeScreen() {
         <SectionHeader
           title="New this week"
           action="See all"
-          onAction={() => router.push('/(tabs)/menu')}
+          onAction={() =>
+            router.push({ pathname: '/(tabs)/menu', params: { category: 'new' } })
+          }
         />
         <FlatList
           horizontal
@@ -155,7 +157,9 @@ export default function HomeScreen() {
         <SectionHeader
           title="Best sellers"
           action="See all"
-          onAction={() => router.push('/(tabs)/menu')}
+          onAction={() =>
+            router.push({ pathname: '/(tabs)/menu', params: { category: 'all' } })
+          }
         />
         <FlatList
           horizontal

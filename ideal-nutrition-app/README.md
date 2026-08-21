@@ -73,6 +73,10 @@ program — zero UI changes. See [`INTEGRATION.md`](./INTEGRATION.md).
 ## Notes
 
 - Demo checkout simulates payment; no real charges, no customer PII.
+- Known MVP simplifications: the one-time delivery fee is a $9.99 demo value
+  (the live site computes it at checkout), the carrier-shipped subscription
+  (16+ meals) is shown but not orderable in-app, and the loyalty tiers are a
+  preview — the live program is points-only today.
 - Meal photography loads from Ideal Nutrition's public CDN; brand assets are
   used for demonstration to Ideal Nutrition only, not for store distribution.
 - The theme layer (`src/theme/theme.ts`) is a single file — the app can be

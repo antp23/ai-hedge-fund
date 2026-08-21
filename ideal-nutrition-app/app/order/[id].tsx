@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { api } from '@/src/api/client';
-import { Button, Card, Divider, Row } from '@/src/components/ui';
+import { Button, Card, Divider, EmptyState, Row } from '@/src/components/ui';
 import { useSession } from '@/src/store/sessionStore';
 import { theme } from '@/src/theme/theme';
 import type { Meal, Order, OrderStatus, StoreLocation } from '@/src/types';
@@ -34,6 +34,7 @@ function stepIndex(status: OrderStatus): number {
 export default function OrderScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const [order, setOrder] = useState<Order | null>(null);
+  const [checked, setChecked] = useState(false);
   const [meals, setMeals] = useState<Meal[]>([]);
   const [locations, setLocations] = useState<StoreLocation[]>([]);
   const refreshOrders = useSession((s) => s.refreshOrders);
@@ -47,25 +48,48 @@ export default function OrderScreen() {
   useEffect(() => {
     if (!id) return;
     let active = true;
+    let interval: ReturnType<typeof setInterval> | null = null;
+    const stop = () => {
+      if (interval) {
+        clearInterval(interval);
+        interval = null;
+      }
+    };
     const tick = async () => {
       const o = await api().getOrder(id);
-      if (active) setOrder(o);
+      if (!active) return;
+      setOrder(o);
+      setChecked(true);
+      if (!o || o.status === 'completed' || o.status === 'cancelled') stop();
     };
     tick();
-    const interval = setInterval(async () => {
+    interval = setInterval(async () => {
       await tick();
       await refreshOrders();
     }, 15_000);
     return () => {
       active = false;
-      clearInterval(interval);
+      stop();
     };
   }, [id, refreshOrders]);
 
   const mealById = useMemo(() => new Map(meals.map((m) => [m.id, m])), [meals]);
 
   if (!order) {
-    return <View style={styles.safe} />;
+    return (
+      <View style={styles.safe}>
+        {checked ? (
+          <View style={{ padding: theme.spacing(4) }}>
+            <EmptyState
+              emoji="🔎"
+              title="Order not found"
+              body="We couldn't find that order — it may be from a cleared demo session."
+            />
+            <Button label="Back home" onPress={() => router.replace('/(tabs)')} />
+          </View>
+        ) : null}
+      </View>
+    );
   }
 
   const location = locations.find((l) => l.id === order.locationId);

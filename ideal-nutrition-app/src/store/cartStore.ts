@@ -66,6 +66,8 @@ export const useCart = create<CartState>()(
   clear: () =>
     set({
       lines: [],
+      kind: 'one-time',
+      planId: null,
       pickupSlotId: null,
       redeemPoints: 0,
     }),

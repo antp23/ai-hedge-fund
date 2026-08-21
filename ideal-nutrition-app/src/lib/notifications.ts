@@ -8,6 +8,7 @@
  */
 import * as Device from 'expo-device';
 import * as Notifications from 'expo-notifications';
+import { router } from 'expo-router';
 import { Platform } from 'react-native';
 
 Notifications.setNotificationHandler({
@@ -19,6 +20,8 @@ Notifications.setNotificationHandler({
   }),
 });
 
+let responseListener: Notifications.EventSubscription | null = null;
+
 export async function initNotifications(): Promise<boolean> {
   try {
     if (Platform.OS === 'android') {
@@ -26,6 +29,17 @@ export async function initNotifications(): Promise<boolean> {
         name: 'Ideal Nutrition',
         importance: Notifications.AndroidImportance.DEFAULT,
       });
+    }
+    // Tapping an OS notification deep-links into the screen it references.
+    if (!responseListener) {
+      responseListener = Notifications.addNotificationResponseReceivedListener(
+        (response) => {
+          const href = response.notification.request.content.data?.href;
+          if (typeof href === 'string' && href.startsWith('/')) {
+            router.push(href as never);
+          }
+        },
+      );
     }
     if (!Device.isDevice) return false;
     const settings = await Notifications.getPermissionsAsync();
@@ -58,6 +72,7 @@ export async function scheduleOrderReadyNotification(
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL,
         seconds: 6 * 60,
+        channelId: 'default',
       },
     });
   } catch {
@@ -79,6 +94,7 @@ export async function scheduleMenuDropReminder(): Promise<void> {
         weekday: 6, // Friday
         hour: 10,
         minute: 0,
+        channelId: 'default',
       },
     });
   } catch {

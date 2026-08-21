@@ -23,21 +23,21 @@
  {
   "id": "634938622316",
   "handle": "glp1",
-  "title": "glp1",
+  "title": "GLP-1 Friendly",
   "description": "",
   "category": null
  },
  {
   "id": "634691584364",
   "handle": "gluten-free",
-  "title": "Gluten Free",
+  "title": "Gluten-Free",
   "description": "",
   "category": null
  },
  {
   "id": "634938327404",
   "handle": "non-gmo",
-  "title": "Non-gmo",
+  "title": "Non-GMO",
   "description": "",
   "category": null
  },
@@ -72,7 +72,7 @@
  {
   "id": "620791333228",
   "handle": "keto",
-  "title": "Traditional",
+  "title": "Keto",
   "description": "",
   "category": "keto"
  },

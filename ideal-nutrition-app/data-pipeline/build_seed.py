@@ -218,6 +218,14 @@ def build_collections(collections: list[dict]) -> list[dict]:
         "glp1": None,
         "non-gmo": None,
     }
+    # The store's own collection titles have defects (their "keto" collection
+    # is literally titled "Traditional"); prefer canonical display titles.
+    canonical_titles = {
+        "keto": "Keto",
+        "glp1": "GLP-1 Friendly",
+        "non-gmo": "Non-GMO",
+        "gluten-free": "Gluten-Free",
+    }
     out = []
     for c in collections:
         if c["handle"] not in keep:
@@ -226,7 +234,7 @@ def build_collections(collections: list[dict]) -> list[dict]:
             {
                 "id": str(c["id"]),
                 "handle": c["handle"],
-                "title": c["title"],
+                "title": canonical_titles.get(c["handle"], c["title"]),
                 "description": strip_html(c.get("body_html") or "")[:400],
                 "category": keep[c["handle"]],
             }

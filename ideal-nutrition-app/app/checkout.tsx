@@ -1,7 +1,6 @@
 import { router } from 'expo-router';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
-  Alert,
   ScrollView,
   StyleSheet,
   Text,
@@ -12,6 +11,7 @@ import {
 import { api } from '@/src/api/client';
 import type { OrderQuote } from '@/src/api/client';
 import { Button, Card, Chip, Divider, Row } from '@/src/components/ui';
+import { notify } from '@/src/lib/confirm';
 import { scheduleOrderReadyNotification } from '@/src/lib/notifications';
 import { useCart } from '@/src/store/cartStore';
 import { useSession } from '@/src/store/sessionStore';
@@ -39,8 +39,14 @@ export default function CheckoutScreen() {
   const [quote, setQuote] = useState<OrderQuote | null>(null);
   const [placing, setPlacing] = useState(false);
 
+  // Only stores with reserved online-pickup days (mirrors the live site's
+  // pickup-location list); walk-in-only stores are browsable under Locations.
   const stores = useMemo(
-    () => locations.filter((l) => l.kind !== 'delivery-area' && !l.comingSoon),
+    () =>
+      locations.filter(
+        (l) =>
+          l.kind !== 'delivery-area' && !l.comingSoon && l.pickupDays.length > 0,
+      ),
     [locations],
   );
 
@@ -86,7 +92,7 @@ export default function CheckoutScreen() {
     cart.lines.length > 0 &&
     (cart.method === 'pickup'
       ? Boolean(cart.locationId && cart.pickupSlotId)
-      : Boolean(street && city && zip && zone));
+      : Boolean(street && city && zip && zipChecked && zone));
 
   const placeOrder = async () => {
     setPlacing(true);
@@ -111,7 +117,7 @@ export default function CheckoutScreen() {
       await refresh();
       router.replace(`/order/${order.id}`);
     } catch (e) {
-      Alert.alert('Something went wrong', String(e));
+      notify('Something went wrong', String(e));
     } finally {
       setPlacing(false);
     }
@@ -214,6 +220,7 @@ export default function CheckoutScreen() {
               onChangeText={(v) => {
                 setZip(v);
                 setZipChecked(false);
+                setZone(null);
               }}
               keyboardType="number-pad"
               maxLength={5}

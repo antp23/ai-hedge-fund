@@ -201,12 +201,11 @@ export class MockApiClient implements ApiClient {
 
   private pushNotification(n: Omit<AppNotification, 'id' | 'at' | 'read'>): void {
     if (!this.state) return;
-    this.state.notifications.unshift({
-      ...n,
-      id: uid(),
-      at: new Date().toISOString(),
-      read: false,
-    });
+    // Replace (never mutate) the array so store equality checks see the change.
+    this.state.notifications = [
+      { ...n, id: uid(), at: new Date().toISOString(), read: false },
+      ...this.state.notifications,
+    ];
   }
 
   // ---- Catalog ----------------------------------------------------------
@@ -237,25 +236,38 @@ export class MockApiClient implements ApiClient {
   async checkZip(zip: string): Promise<DeliveryZone | null> {
     await sleep(LATENCY_MS);
     const clean = zip.trim().slice(0, 5);
-    return zones.find((z) => z.zips.includes(clean)) ?? null;
+    // Some ZIPs appear in multiple zones (per the live data); merge their
+    // delivery days so the user sees every day their address is served.
+    const matches = zones.filter((z) => z.zips.includes(clean));
+    if (matches.length === 0) return null;
+    if (matches.length === 1) return matches[0];
+    const dayOrder = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    const days = [...new Set(matches.flatMap((z) => z.deliveryDays))].sort(
+      (a, b) => dayOrder.indexOf(a) - dayOrder.indexOf(b),
+    );
+    return { ...matches[0], deliveryDays: days };
   }
 
   async getPickupSlots(locationId: string): Promise<PickupSlot[]> {
     await sleep(LATENCY_MS);
     const location = locations.find((l) => l.id === locationId);
-    if (!location) return [];
-    // Mirrors the live model: each store offers reserved pickup on specific
-    // weekdays (from the store's live availability API), during store hours.
-    const days = location.pickupDays.length
-      ? location.pickupDays
-      : ['Sun', 'Mon', 'Wed', 'Thu'];
+    // Mirrors the live model: each store offers reserved pickup only on the
+    // weekdays its availability API lists, during that day's store hours.
+    if (!location || location.pickupDays.length === 0) return [];
+    const hoursFor = (weekday: string) => {
+      const label =
+        weekday === 'Sat' ? 'Saturday' : weekday === 'Sun' ? 'Sunday' : 'Mon–Fri';
+      return (
+        location.hours.find((h) => h.days === label) ?? location.hours[0] ?? null
+      );
+    };
     const slots: PickupSlot[] = [];
     for (let offset = 1; offset <= 14 && slots.length < 6; offset++) {
       const d = new Date();
       d.setDate(d.getDate() + offset);
       const weekday = d.toLocaleDateString('en-US', { weekday: 'short' });
-      if (!days.includes(weekday)) continue;
-      const hours = location.hours[0];
+      if (!location.pickupDays.includes(weekday)) continue;
+      const hours = hoursFor(weekday);
       slots.push({
         id: `${locationId}-${d.toISOString().slice(0, 10)}`,
         locationId,
@@ -318,8 +330,14 @@ export class MockApiClient implements ApiClient {
     if (input.method === 'delivery') {
       // Live site: subscriptions ship free; one-time delivery is charged at
       // checkout via Shopify rates (amount not published — $9.99 demo value).
-      const freeBySubscription = input.kind === 'subscription' && (plan?.freeDelivery ?? true);
-      deliveryFee = freeBySubscription ? 0 : 9.99;
+      const freeBySubscription =
+        input.kind === 'subscription' && (plan?.freeDelivery ?? true);
+      // Tier-preview perk: Platinum and Ideal members ship one-time orders free.
+      const tierIndex = rewards.tiers.findIndex((t) => t.id === s.account.tierId);
+      const platinumIndex = rewards.tiers.findIndex((t) => t.id === 'platinum');
+      const freeByTier =
+        platinumIndex >= 0 && tierIndex >= platinumIndex;
+      deliveryFee = freeBySubscription || freeByTier ? 0 : 9.99;
     }
 
     const redeemable = Math.min(input.redeemPoints ?? 0, s.account.points);
@@ -327,10 +345,19 @@ export class MockApiClient implements ApiClient {
       .sort((a, b) => b.points - a.points)
       .find((r) => r.points <= redeemable);
     const pointsDiscount = redemption ? redemption.amountOff : 0;
+    const pointsSpent = redemption ? redemption.points : 0;
 
     const total = Math.max(0, subtotal - discount - pointsDiscount + deliveryFee);
     const pointsToEarn = Math.floor(total * earnRateFor(s.account));
-    return { subtotal, discount, deliveryFee, pointsDiscount, total, pointsToEarn };
+    return {
+      subtotal,
+      discount,
+      deliveryFee,
+      pointsDiscount,
+      pointsSpent,
+      total,
+      pointsToEarn,
+    };
   }
 
   async placeOrder(input: PlaceOrderInput): Promise<Order> {
@@ -364,11 +391,8 @@ export class MockApiClient implements ApiClient {
     };
     s.orders.unshift(order);
 
-    if (quote.pointsDiscount > 0) {
-      const spent = [...rewards.redemptions]
-        .sort((a, b) => b.points - a.points)
-        .find((r) => r.amountOff === quote.pointsDiscount);
-      s.account.points -= spent?.points ?? 0;
+    if (quote.pointsSpent > 0) {
+      s.account.points = Math.max(0, s.account.points - quote.pointsSpent);
     }
     s.account.points += quote.pointsToEarn;
     s.account.lifetimePoints += quote.pointsToEarn;
@@ -417,7 +441,7 @@ export class MockApiClient implements ApiClient {
       return advanced;
     });
     if (changed) await this.save();
-    return s.orders;
+    return [...s.orders];
   }
 
   async getOrder(id: string): Promise<Order | null> {
@@ -469,7 +493,7 @@ export class MockApiClient implements ApiClient {
 
   async getNotifications(): Promise<AppNotification[]> {
     const s = await this.load();
-    return s.notifications;
+    return [...s.notifications];
   }
 
   async markNotificationRead(id: string): Promise<void> {
