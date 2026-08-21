@@ -4,3 +4,6 @@ dist/
 web-build/
 *.log
 .DS_Store
+
+# Re-include app image assets (repo root ignores *.png)
+!assets/images/*.png
