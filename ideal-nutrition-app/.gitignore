@@ -7,3 +7,4 @@ web-build/
 
 # Re-include app image assets (repo root ignores *.png)
 !assets/images/*.png
+!docs/screenshots/*.png

@@ -6,6 +6,16 @@ customer-facing function of the current website in a native mobile experience.
 
 Built with Expo (React Native, TypeScript) — one codebase, both app stores.
 
+## Screenshots
+
+| Home | Menu | Meal detail |
+| --- | --- | --- |
+| ![Home](docs/screenshots/home.png) | ![Menu](docs/screenshots/menu.png) | ![Meal](docs/screenshots/meal.png) |
+
+| Checkout | Order tracking | Rewards |
+| --- | --- | --- |
+| ![Checkout](docs/screenshots/checkout.png) | ![Order](docs/screenshots/order-tracking.png) | ![Rewards](docs/screenshots/rewards.png) |
+
 ## What it does
 
 | Area | Features |

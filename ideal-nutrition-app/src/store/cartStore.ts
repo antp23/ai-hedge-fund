@@ -1,4 +1,6 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
 
 import type { CartLine, FulfillmentMethod, OrderKind } from '../types';
 
@@ -25,7 +27,9 @@ interface CartState {
   setRedeemPoints: (points: number) => void;
 }
 
-export const useCart = create<CartState>((set) => ({
+export const useCart = create<CartState>()(
+  persist(
+    (set) => ({
   lines: [],
   kind: 'one-time',
   planId: null,
@@ -73,7 +77,13 @@ export const useCart = create<CartState>((set) => ({
   setPickupSlot: (pickupSlotId) => set({ pickupSlotId }),
   setDeliveryAddress: (deliveryAddress) => set({ deliveryAddress }),
   setRedeemPoints: (redeemPoints) => set({ redeemPoints }),
-}));
+    }),
+    {
+      name: 'ideal-nutrition-cart-v1',
+      storage: createJSONStorage(() => AsyncStorage),
+    },
+  ),
+);
 
 export const selectCartCount = (s: CartState): number =>
   s.lines.reduce((n, l) => n + l.quantity, 0);

@@ -11,25 +11,22 @@ import {
 import { api } from '@/src/api/client';
 import { Badge, Card, Chip, Row } from '@/src/components/ui';
 import { theme } from '@/src/theme/theme';
-import type { StoreLocation } from '@/src/types';
+import type { DeliveryZone, StoreLocation } from '@/src/types';
 
 export default function LocationsScreen() {
   const [locations, setLocations] = useState<StoreLocation[]>([]);
+  const [zones, setZones] = useState<DeliveryZone[]>([]);
   const [filter, setFilter] = useState<'stores' | 'delivery'>('stores');
 
   useEffect(() => {
     api().getLocations().then(setLocations);
+    api().getDeliveryZones().then(setZones);
   }, []);
 
   const stores = useMemo(
     () => locations.filter((l) => l.kind !== 'delivery-area'),
     [locations],
   );
-  const deliveryAreas = useMemo(
-    () => locations.filter((l) => l.kind === 'delivery-area'),
-    [locations],
-  );
-  const list = filter === 'stores' ? stores : deliveryAreas;
 
   const openMaps = (loc: StoreLocation) => {
     const q = encodeURIComponent(loc.address ?? `Ideal Nutrition ${loc.city} FL`);
@@ -47,14 +44,35 @@ export default function LocationsScreen() {
           onPress={() => setFilter('stores')}
         />
         <Chip
-          label={`🚚 Delivery areas (${deliveryAreas.length})`}
+          label={`🚚 Delivery zones (${zones.length})`}
           selected={filter === 'delivery'}
           onPress={() => setFilter('delivery')}
         />
       </Row>
 
+      {filter === 'delivery' ? (
+        <View style={{ gap: theme.spacing(2.5) }}>
+          {zones.map((z) => (
+            <Card key={z.id}>
+              <Row style={{ justifyContent: 'space-between' }}>
+                <Text style={[theme.text.heading, { flex: 1 }]}>{z.name}</Text>
+                <Badge label={`${z.zips.length} ZIPs`} tone="mint" />
+              </Row>
+              {z.deliveryDays.length > 0 ? (
+                <Text style={styles.address}>
+                  Delivery days: {z.deliveryDays.join(', ')} · 8 AM – 8 PM
+                </Text>
+              ) : null}
+              {z.notes ? <Text style={styles.hours}>{z.notes}</Text> : null}
+            </Card>
+          ))}
+          {zones.length === 0 ? (
+            <Text style={styles.muted}>Loading delivery zones…</Text>
+          ) : null}
+        </View>
+      ) : (
       <View style={{ gap: theme.spacing(2.5) }}>
-        {list.map((loc) => (
+        {stores.map((loc) => (
           <Card key={loc.id}>
             <Row style={{ justifyContent: 'space-between' }}>
               <Text style={[theme.text.heading, { flex: 1 }]}>{loc.name}</Text>
@@ -103,10 +121,11 @@ export default function LocationsScreen() {
             ) : null}
           </Card>
         ))}
-        {list.length === 0 ? (
+        {stores.length === 0 ? (
           <Text style={styles.muted}>Loading locations…</Text>
         ) : null}
       </View>
+      )}
       <View style={{ height: 32 }} />
     </ScrollView>
   );
