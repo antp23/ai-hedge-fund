@@ -1,0 +1,91 @@
+{
+ "earnRules": [
+  {
+   "action": "Every $2.50 spent",
+   "points": 1,
+   "unit": "point"
+  },
+  {
+   "action": "Refer a friend (Ambassador program)",
+   "points": 25,
+   "unit": "points (app concept)"
+  }
+ ],
+ "redemptions": [
+  {
+   "id": "free-meal",
+   "points": 100,
+   "label": "Free meal (any menu item)",
+   "amountOff": 8.49
+  },
+  {
+   "id": "free-juice",
+   "points": 75,
+   "label": "Free cold-pressed juice (app concept)",
+   "amountOff": 8.49
+  },
+  {
+   "id": "free-parfait",
+   "points": 50,
+   "label": "Free parfait (app concept)",
+   "amountOff": 5.99
+  }
+ ],
+ "tiers": [
+  {
+   "id": "bronze",
+   "name": "Bronze",
+   "threshold": 0,
+   "earnRate": 0.4,
+   "perks": [
+    "1 point per $2.50 spent",
+    "Free meal at 100 points"
+   ]
+  },
+  {
+   "id": "silver",
+   "name": "Silver",
+   "threshold": 200,
+   "earnRate": 0.4,
+   "perks": [
+    "Everything in Bronze",
+    "Early access to the weekly menu drop"
+   ]
+  },
+  {
+   "id": "gold",
+   "name": "Gold",
+   "threshold": 500,
+   "earnRate": 0.5,
+   "perks": [
+    "Everything in Silver",
+    "Bonus earn rate",
+    "Priority pickup windows"
+   ]
+  },
+  {
+   "id": "platinum",
+   "name": "Platinum",
+   "threshold": 1000,
+   "earnRate": 0.5,
+   "perks": [
+    "Everything in Gold",
+    "Free delivery on one-time orders"
+   ]
+  },
+  {
+   "id": "ideal",
+   "name": "Ideal",
+   "threshold": 2000,
+   "earnRate": 0.6,
+   "perks": [
+    "Everything in Platinum",
+    "Exclusive tastings & first access to new meals"
+   ]
+  }
+ ],
+ "referral": {
+  "give": "a first-order discount",
+  "get": "bonus points"
+ }
+}

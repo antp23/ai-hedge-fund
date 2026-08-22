@@ -1,0 +1,2544 @@
+{
+ "captured": "2026-08-21",
+ "source": "idealnutritionnow.com",
+ "areas": {
+  "rewards": {
+   "summary": "Cataloged idealnutritionnow.com rewards/loyalty. It is a simple in-store retail points program: every $2.50 spent earns 1 point; 100 points earns 1 free meal; enrollment is at checkout in physical retail locations only. No third-party loyalty platform script (Smile/Yotpo/LoyaltyLion/Rivo/Stamped/Marsello/Appstle/Bon/Influence.io/Toki/Growave) is installed on the site \u2014 the lone 'Growave' string is PageFly's generic third-party element map, and 'bon'/'influence' grep hits were false positives (Gabon in a country list; a HulkApps form named 'Influencer Signup'). IMPORTANT DISCREPANCY: the task premise of Bronze/Silver/Gold/Platinum/Ideal tiers is not supported \u2014 no tier names appear anywhere in the raw HTML of /pages/rewards, /pages/rewards-perks, or any other fetched page, and probes of /pages/loyalty, /pages/retail-loyalty, /pages/rewards-program, /pages/loyalty-program all 404. Other perks: subscription = free delivery on every order + priority delivery-date choice; First Responder Program = special subscription pricing for first responders, teachers, military, veterans, healthcare workers (no discount amount published); Ambassador Program = influencer signup form only, no published rewards; no birthday perk exists. Raw HTML saved under /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/.",
+   "data": {
+    "platform_detected": {
+     "loyalty_platform": null,
+     "conclusion": "No loyalty app detected. No script/domain for smile, yotpo, loyaltylion, rivo, stamped, marsello, appstle, bon, influence.io, toki, or growave is loaded on either page. The retail loyalty program is enrolled 'at checkout at any of our retail locations', indicating a POS-side program not exposed in website code; the specific POS loyalty vendor is not identifiable from the HTML.",
+     "false_positive_notes": [
+      "'GrowaveWishlist' string appears only inside PageFly page builder's generic third-party element asset map (maps to cdn.shopify.com/extensions/.../pagefly-3rd-elements.js) \u2014 present on every PageFly page, not evidence Growave is installed",
+      "'bon' matches were the country 'Gabon' in an embedded country list; 'Influence' matches were a HulkApps Form Builder form named 'Influencer Signup'"
+     ],
+     "detected_site_stack": [
+      "Shopify (ideal-nutrition-now.myshopify.com)",
+      "PageFly page builder",
+      "Klaviyo (company_id WKBvNF)",
+      "Zendesk widget",
+      "Analyzify GA4/Ads tracking",
+      "HulkApps Form Builder",
+      "Consentmo GDPR",
+      "Shoplift A/B testing",
+      "Splide slider",
+      "Veritone pixel",
+      "Google Analytics G-P7DHQH7X9Y"
+     ]
+    },
+    "earn_rules": [
+     {
+      "action": "Spend at any retail location (Retail Loyalty Program; join at checkout at retail stores)",
+      "points": "1 point per $2.50 spent",
+      "exact_quote": "For every $2.50 spent, you'll earn 1 point"
+     }
+    ],
+    "redeem_options": [
+     {
+      "points": 100,
+      "reward": "1 free meal",
+      "exact_quote": "once you reach 100 points, you'll get a free meal on us! (rewards page) / When you reach 100 points, you earn 1 free meal! (rewards-perks page)",
+      "implied_spend_per_free_meal": "$250.00"
+     }
+    ],
+    "tiers": [],
+    "tiers_note": "DISCREPANCY WITH TASK PREMISE: no Bronze/Silver/Gold/Platinum/Ideal tiers exist anywhere in the raw HTML of /pages/rewards or /pages/rewards-perks (0 matches for bronze/silver/gold-tier/platinum/vip/tier across full page source), nor on any other fetched page. Candidate tier URLs /pages/loyalty, /pages/retail-loyalty, /pages/rewards-program, /pages/loyalty-program all return 404. The live program as published is single-level points-only.",
+    "referral_program": {
+     "points_based_referral": null,
+     "ambassador_program": {
+      "url": "https://idealnutritionnow.com/pages/ambassador-signup",
+      "page_title": "Influencer Signup",
+      "description": "Signup form to 'become an Ideal Nutrition Ambassador' (HulkApps form named 'Influencer Signup'). No published compensation, points, or reward terms.",
+      "linked_from": "site footer as 'Ambassador Program'"
+     }
+    },
+    "birthday_or_other_perks": {
+     "birthday_perk": null,
+     "subscription_perks": {
+      "free_delivery": "Free delivery on every order with a weekly subscription ('Free delivery! Just start a weekly subscription!')",
+      "priority_delivery_dates": "Subscribers get priority for delivery date choices / priority access to preferred delivery dates"
+     },
+     "first_responder_program": {
+      "eligible": [
+       "first responders",
+       "teachers",
+       "military personnel",
+       "veterans",
+       "health care workers"
+      ],
+      "benefit": "Special pricing / exclusive subscription discounts (no percentage or dollar amount published on site)",
+      "apply_url": "https://idealnutritionnow.com/pages/firstresponder"
+     },
+     "retail_program_enrollment": "Sign up at checkout at any retail location (retail stores only; not available for online delivery orders)"
+    },
+    "source_files": {
+     "rewards": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/rewards.html",
+     "rewards_perks": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/rewards-perks.html",
+     "ambassador_signup": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/ambassador-signup.html"
+    }
+   }
+  },
+  "locations": {
+   "summary": "Cataloged Ideal Nutrition retail locations from idealnutritionnow.com. The /pages/locations index embeds a Google Maps store-locator JSON (script[data-store-locator-config]) with 20 entries: 16 open retail stores, 3 coming-soon, 1 blank placeholder. Southeast-Florida city landing pages (stuart, west-palm-beach, boca-raton, wellington, palm-beach-gardens, port-st-lucie) each carry delivery neighborhoods + ZIP lists and a single-store locator card. /pages/locations-fullscreen is a stale older locator (11 entries; Fort Lauderdale/Lake Nona/St. Pete/Miramar still marked Coming Soon there) \u2014 superseded by /pages/locations. The four ideal-nutrition-* pages are iframe wrappers around per-store ordering subdomains, no additional data. All hours are range-style (Mon-Fri / Sat / Sun), not strictly per-day.",
+   "data": {
+    "source_of_truth": "script[type='application/json'][data-store-locator-config] embedded in /pages/locations (Google Maps store locator; apiKey AIzaSyA44DuhiDztaeX2ZfOy7UV00IQI_6NH73s, default pin green_pin.png)",
+    "total_locations_claimed": 19,
+    "total_open_retail_stores": 16,
+    "locations": [
+     {
+      "name": "Ideal Nutrition Downtown WPB",
+      "city": "West Palm Beach",
+      "address": "480 Hibiscus St, Suite 101, West Palm Beach, FL 33401",
+      "phone": "561-867-1414",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.707956,
+       "lng": -80.054562
+      },
+      "order_link": "https://www.idealnutritionwpb.com/",
+      "delivery_zips": [
+       "33401",
+       "33402",
+       "33403",
+       "33404",
+       "33405",
+       "33406",
+       "33407",
+       "33408",
+       "33409",
+       "33410",
+       "33411",
+       "33412",
+       "33413",
+       "33414",
+       "33415",
+       "33416",
+       "33417",
+       "33418",
+       "33419",
+       "33420",
+       "33421",
+       "33422"
+      ],
+      "delivery_neighborhoods": [
+       "Downtown WPB",
+       "El Cid",
+       "South End",
+       "Southland Park",
+       "Flamingo Park",
+       "Northwood Shores",
+       "Old Northwood",
+       "Ironhorse",
+       "Grandview Heights",
+       "Palm Beach Ranchettes",
+       "Northboro Park",
+       "Pineapple Park",
+       "Pleasant City",
+       "Riverwalk",
+       "Northshore",
+       "Glen Ridge"
+      ],
+      "notes": "Southeast FL set. City page: /pages/west-palm-beach. Also reachable via iframe wrapper /pages/ideal-nutrition-wpb -> https://wpb.idealnutritionnow.com/"
+     },
+     {
+      "name": "Ideal Nutrition PBG",
+      "city": "Palm Beach Gardens",
+      "address": "5510 PGA Blvd, Suite 113, Palm Beach Gardens, FL 33418",
+      "phone": "561-766-2122",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.838271,
+       "lng": -80.119807
+      },
+      "order_link": "https://www.idealnutritionpbg.com/",
+      "delivery_zips": [
+       "33403",
+       "33408",
+       "33410",
+       "33412",
+       "33418"
+      ],
+      "delivery_neighborhoods": [
+       "Old Palm",
+       "Frenchman's Reserve",
+       "Steeplechase",
+       "Mirasol",
+       "Frenchman's Creek",
+       "Ballenisles",
+       "Horseshoe Acres",
+       "Palm Beach Country Estates",
+       "Evergrene",
+       "Palm Beach Gardens North",
+       "Palm Beach Gardens South",
+       "PGA National Resort",
+       "Eastpointe",
+       "Downtown Palm Beach Gardens",
+       "Monet",
+       "Old Marsh Golf Club"
+      ],
+      "notes": "Southeast FL set. City page: /pages/palm-beach-gardens (its 1-store locator entry has lat/lng swapped; canonical coords used here)."
+     },
+     {
+      "name": "Ideal Nutrition Downtown Boca Raton",
+      "city": "Boca Raton",
+      "address": "329 E Palmetto Park Rd, Boca Raton, FL 33432",
+      "phone": "561-437-6100",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.3509,
+       "lng": -80.080459
+      },
+      "order_link": "https://idealnutritionnow.com/pages/ideal-nutrition-boca",
+      "delivery_zips": [
+       "33427",
+       "33428",
+       "33429",
+       "33431",
+       "33432",
+       "33433",
+       "33434",
+       "33464",
+       "33481",
+       "33486",
+       "33487",
+       "33488",
+       "33496",
+       "33497",
+       "33498",
+       "33499"
+      ],
+      "delivery_neighborhoods": [
+       "Boca West",
+       "Woodfield Country Club",
+       "St. Andrews Country Club",
+       "Royal Palm Yacht & Country Club",
+       "The Oaks at Boca Raton",
+       "Boca Falls",
+       "Boca Isles",
+       "Mizner Park / Downtown Boca",
+       "Old Floresta",
+       "Boca Del Mar",
+       "Boca Raton Square",
+       "Boca Villas",
+       "Lotus",
+       "Palm Beach Farms",
+       "Camino Gardens",
+       "Boca Grove"
+      ],
+      "notes": "Southeast FL set. City page: /pages/boca-raton. Ordering iframe /pages/ideal-nutrition-boca -> https://idealeastboca.idealnutritionnow.com/"
+     },
+     {
+      "name": "Ideal Nutrition Wellington",
+      "city": "Wellington",
+      "address": "10160 Forest Hill Blvd, Suite C-160, Wellington, FL 33414",
+      "phone": "561-990-2160",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.649267,
+       "lng": -80.206022
+      },
+      "order_link": "https://www.idealnutritionwellington.com",
+      "delivery_zips": [
+       "33414"
+      ],
+      "delivery_neighborhoods": [
+       "Paddock Park",
+       "The Landings",
+       "Palm Beach Little Ranches",
+       "Olympia",
+       "Greenview Shores",
+       "VillageWalk of Wellington",
+       "Sugar Pond Manor",
+       "Isles at Wellington",
+       "Grand Isles",
+       "Versailles",
+       "Castellina",
+       "Aero Club",
+       "Wellington Shores",
+       "Park Ridge"
+      ],
+      "notes": "Southeast FL set. City page: /pages/wellington. Ordering iframe /pages/ideal-nutrition-wellington -> https://wellington.idealnutritionnow.com/"
+     },
+     {
+      "name": "Ideal Nutrition Stuart",
+      "city": "Stuart",
+      "address": "1909 NW Federal Hwy, Stuart, FL 34994",
+      "phone": "(772) 255-7655",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 27.227967,
+       "lng": -80.265339
+      },
+      "order_link": "http://www.idealnutritionstuart.com",
+      "delivery_zips": [
+       "34994",
+       "34995",
+       "34996",
+       "34997"
+      ],
+      "delivery_neighborhoods": [
+       "Jupiter Island",
+       "North River Shores",
+       "Witham Field",
+       "South Stuart",
+       "Downtown Stuart",
+       "Willoughby"
+      ],
+      "notes": "Southeast FL set. City page: /pages/stuart (its 1-store locator entry has lat/lng swapped; canonical coords used here). Ordering iframe /pages/ideal-nutrition-stuart -> https://stuart.idealnutritionnow.com/"
+     },
+     {
+      "name": "Ideal Nutrition Tradition Port St Lucie",
+      "city": "Port St. Lucie",
+      "address": "10348 SW Discovery Way, Port St. Lucie, FL 34987",
+      "phone": "772-309-0272",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 27.254119017697764,
+       "lng": -80.43140672883503
+      },
+      "order_link": "https://www.idealnutritionpsl.com/",
+      "delivery_zips": [
+       "34952",
+       "34953",
+       "34983",
+       "34984",
+       "34985",
+       "34986",
+       "34987",
+       "34988"
+      ],
+      "delivery_neighborhoods": [
+       "Tradition",
+       "PGA Village",
+       "Veranda Gardens",
+       "St. Lucie West",
+       "River Park",
+       "Southbend Lakes",
+       "Woodland Trails",
+       "Sawgrass Lakes",
+       "Verano",
+       "Torino",
+       "Hidden Oaks",
+       "Becker Ridge",
+       "Crane Landing",
+       "Oak Hammock",
+       "Rosser Reserve",
+       "Bay St. Lucie"
+      ],
+      "notes": "Southeast FL set. City page: /pages/port-st-lucie labels it '(Now Open!)'."
+     },
+     {
+      "name": "Ideal Nutrition East Boynton Beach",
+      "city": "Boynton Beach",
+      "address": "630 E Woolbright Rd, Suite D, Boynton Beach, FL 33435",
+      "phone": "561-437-2807",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.51356760956034,
+       "lng": -80.0573006846598
+      },
+      "order_link": "https://idealnutritionboynton.com",
+      "notes": "Southeast FL. Labeled '(Now Open!)' on locations index."
+     },
+     {
+      "name": "Ideal Nutrition Downtown Miami",
+      "city": "Miami",
+      "address": "900 Biscayne Blvd., Miami, FL 33132",
+      "phone": "786-788-6144",
+      "hours": {
+       "mon_fri": "7AM - 9PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 9PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 25.78344,
+       "lng": -80.18997
+      },
+      "order_link": "https://www.idealnutritionmiami.com",
+      "notes": "Southeast FL. Extended weekday/Sunday hours vs. Palm Beach-area stores."
+     },
+     {
+      "name": "Ideal Nutrition Downtown Fort Lauderdale",
+      "city": "Fort Lauderdale",
+      "address": "150 SE 3rd Ave, Suite 103, Fort Lauderdale, FL 33301",
+      "phone": "(954) 271-1487",
+      "hours": {
+       "mon_fri": "7AM - 9PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 9PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.1213,
+       "lng": -80.1397
+      },
+      "order_link": "https://www.idealnutritionfortlauderdale.com/",
+      "notes": "Southeast FL."
+     },
+     {
+      "name": "Ideal Nutrition Miramar",
+      "city": "Miramar",
+      "address": "3 Main St, Miramar, FL 33025",
+      "phone": "954-271-3386",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 25.985466482240227,
+       "lng": -80.30018855964795
+      },
+      "order_link": "https://www.idealnutritionmiramar.com/",
+      "notes": "Southeast FL. Labeled '(Now Open!)' on locations index."
+     },
+     {
+      "name": "Ideal Nutrition Gainesville",
+      "city": "Gainesville",
+      "address": "3730 SW Archer Rd, Suite 230, Gainesville, FL 32608",
+      "phone": "(352) 565-1380",
+      "hours": {
+       "sun_fri": "9AM - 8PM",
+       "sat": "9AM - 6PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 29.621997,
+       "lng": -82.379195
+      },
+      "order_link": "https://www.idealnutritiongainesville.com/",
+      "notes": "Outside southeast FL set (North Central FL); included from the same locations index."
+     },
+     {
+      "name": "Ideal Nutrition St. Petersburg",
+      "city": "St. Petersburg",
+      "address": "360 2nd Avenue South, Saint Petersburg, FL 33701",
+      "phone": "727-202-8977",
+      "hours": {
+       "mon_fri": "7AM - 9PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 9PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 27.769532705994095,
+       "lng": -82.63734074590992
+      },
+      "order_link": "https://www.idealnutritionstpete.com/",
+      "notes": "Outside southeast FL set (Tampa Bay)."
+     },
+     {
+      "name": "Ideal Nutrition Lake Nona",
+      "city": "Orlando",
+      "address": "12958 Sunstone Ave, Suite 104, Orlando, FL 32832",
+      "phone": "407-250-5531",
+      "hours": {
+       "sun_fri": "9AM - 8PM",
+       "sat": "9AM - 6PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 28.3789,
+       "lng": -81.2416
+      },
+      "order_link": "https://idealnutritionlakenona.com",
+      "notes": "Outside southeast FL set (Central FL)."
+     },
+     {
+      "name": "Ideal Nutrition Estero",
+      "city": "Estero",
+      "address": "22780 Via Villagio, Unit 107, Estero, FL 33928",
+      "phone": "239-523-0933",
+      "hours": {
+       "sun_fri": "9AM - 8PM",
+       "sat": "9AM - 6PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 26.41424308737711,
+       "lng": -81.8108314615039
+      },
+      "order_link": "https://www.idealnutritionestero.com/",
+      "notes": "Outside southeast FL set (Southwest FL). Labeled '(Now Open!)'."
+     },
+     {
+      "name": "Ideal Nutrition Lake Mary",
+      "city": "Lake Mary",
+      "address": "242 Wheelhouse Ln, Unit 1250, Lake Mary, FL 32746",
+      "phone": "407-536-7756",
+      "hours": {
+       "mon_fri": "9AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 28.75461752578877,
+       "lng": -81.33575077116497
+      },
+      "order_link": "https://www.idealnutritionlakemary.com/",
+      "notes": "Outside southeast FL set (Central FL). Labeled '(Now Open!)'."
+     },
+     {
+      "name": "Ideal Nutrition Tampa NoHo",
+      "city": "Tampa",
+      "address": "507 N. Rome Avenue, Tampa, FL 33606",
+      "phone": "813-492-4399",
+      "hours": {
+       "mon_fri": "7AM - 8PM",
+       "sat": "9AM - 6PM",
+       "sun": "9AM - 8PM"
+      },
+      "type": "retail store",
+      "services": [
+       "in-store shopping",
+       "same-day in-store pickup",
+       "delivery"
+      ],
+      "coordinates_if_shown": {
+       "lat": 27.94885618098038,
+       "lng": -82.47643313328916
+      },
+      "order_link": "https://www.idealnutritiontampa.com/",
+      "notes": "Outside southeast FL set (Tampa Bay). Labeled '(Now Open!)'."
+     }
+    ],
+    "coming_soon": [
+     {
+      "name": "Ideal Nutrition Brandon",
+      "city": "Tampa (Brandon)",
+      "address": "10501 Estuary Lakes Drive, Tampa, Florida 33619",
+      "phone": null,
+      "coordinates_if_shown": {
+       "lat": 27.937868780845903,
+       "lng": -82.3331603981488
+      }
+     },
+     {
+      "name": "Ideal Nutrition Oviedo",
+      "city": "Oviedo",
+      "address": "1121 Alafaya Trail, Suite 1061, Oviedo, FL 32765",
+      "phone": "689-281-9941",
+      "coordinates_if_shown": {
+       "lat": 28.666786084097822,
+       "lng": -81.21198467135189
+      }
+     },
+     {
+      "name": "Ideal Nutrition Ocoee",
+      "city": "Ocoee",
+      "address": "Ocoee Village Center, 10700 Clarcona Ocoee Road, Suite 160, Ocoee, FL 32703",
+      "phone": "407-885-0161",
+      "coordinates_if_shown": {
+       "lat": 28.59956802848642,
+       "lng": -81.54006935767103
+      }
+     }
+    ],
+    "services_model": {
+     "in_store": "All open locations offer in-store shopping ('shelves freshly stocked 7 days a week') and same-day in-store pickup (linkText 'Order Same Day In-Store Pickup' on every open store card).",
+     "delivery": "Same-day local delivery plus subscription/future delivery; free delivery with a weekly subscription; pay-as-you-go also offered. City pages publish per-city delivery ZIP lists and neighborhoods (captured per location above for the 6 SE FL city pages fetched).",
+     "footer_delivery_area_labels": [
+      "Boca Raton",
+      "Broward County",
+      "Boynton Beach",
+      "Estero",
+      "Fort Lauderdale",
+      "Fort Myers",
+      "Gainesville",
+      "Hillsborough County",
+      "Hollywood",
+      "Homestead",
+      "Lake Mary",
+      "Lake Nona",
+      "Lee County",
+      "Martin County",
+      "Miami",
+      "Miami Dade County",
+      "Miramar",
+      "Naples",
+      "Orlando",
+      "Palm Beach County",
+      "Palm Beach Gardens",
+      "Pompano Beach",
+      "Port St. Lucie",
+      "Sebastian",
+      "Seminole County",
+      "St. Lucie County",
+      "St. Petersburg",
+      "Stuart",
+      "Tampa",
+      "Vero Beach",
+      "Wellington",
+      "West Palm Beach"
+     ],
+     "footer_note": "Footer 'Locations' list includes delivery-only market labels (e.g. Naples, Vero Beach, Sebastian, Pompano Beach, Hollywood, Homestead) beyond the 16 physical stores \u2014 these are delivery-area landing pages, not retail stores."
+    },
+    "data_quality_notes": {
+     "locator_placeholder": "The /pages/locations locator JSON contains 20 entries; one is an empty placeholder (all fields blank, lat/lng 0.0) and was dropped.",
+     "stale_page": "/pages/locations-fullscreen embeds an outdated 11-entry locator (Fort Lauderdale, Lake Nona, St. Petersburg, Miramar still 'Coming Soon'; older Boca link and Sun-Fri 9-8 hours). Treat /pages/locations as canonical.",
+     "iframe_pages": "/pages/ideal-nutrition-{stuart,wpb,boca,wellington} are bare iframe wrappers to per-store ordering subdomains (stuart./wpb./idealeastboca./wellington.idealnutritionnow.com); no address/hours data on them.",
+     "swapped_coords": "Single-store locator entries on /pages/stuart and /pages/palm-beach-gardens have lat and lng swapped; canonical index coordinates were used.",
+     "hours_format": "Hours are published as ranges (Mon-Fri / Sat / Sun, or Sun-Fri / Sat), not individual days."
+    },
+    "saved_html_dir": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages"
+   }
+  },
+  "ordering": {
+   "summary": "Cataloged idealnutritionnow.com ordering model from 9 /pages/ URLs plus the theme's order-app JS (in-menu.CEl-5uBl.js) and the public locations API. Core model: flat $8.49/item menu (44 meals, 5 beverages); weekly ReCharge-powered subscription requiring 12+ meals (16+ for carrier/shipped) with free delivery as the main benefit (no per-meal discount vs one-time); Pay-As-You-Go one-time orders with no minimum; delivery days vary by zone (Sun/Mon/Wed/Thu; extended zones Wed-only); subscription management locked Friday 11pm-Saturday 6am ET while orders process; verified-group discounts (first responders, teachers, military, veterans, healthcare) issued as codes via live chat; corporate and wholesale accounts via application forms reviewed by home office. heat20 page is an empty stub.",
+   "data": {
+    "meta": {
+     "platform": "Shopify Plus (ideal-nutrition-now.myshopify.com), custom Vue order app (in-menu.CEl-5uBl.js), ReCharge subscriptions (/tools/recurring/login, customer/recharge API), PageFly landing pages, Hulk Form Builder for B2B forms",
+     "backend_apis": [
+      "https://api.idealnutritionnow.com (shop/locations, shop/delivery-limits, shop/validate-cart-dates, shop/server-time, checkout, subscriptions, orders)",
+      "https://api-v2.idealnutritionnow.com (account/skip-request, account/cancellation-request, account/cancel-subscription)",
+      "https://reports.idealnutritionnow.com/api/zip-code"
+     ],
+     "fetched_at": "2026-08-21",
+     "uniform_pricing_note": "Every product in the embedded MENU_PARAMS catalog (44 'Meals', 5 'Beverage', 50 total variants) is priced 849 cents = $8.49, for BOTH one-time and subscription (selling_plan_allocations price 849, per_delivery_price 849, compare_at_price 849). Subscription gives free delivery, not a per-meal discount."
+    },
+    "subscription": {
+     "plan_sizes": {
+      "model": "Not fixed box sizes - customer picks any number of meals; subscription unlocks at a minimum meal count",
+      "minimum_meals_local_delivery_or_pickup": 12,
+      "minimum_meals_carrier_shipped": 16,
+      "source_code": "subscriptionMinMeals(){return this.deliveryType&&this.deliveryType===Rt?16:12} where Rt=\"carrier\"; isValidSubscription(){return this.totalQty>=this.subscriptionMinMeals} (meal qty only; extras/beverages do not count)",
+      "ui_copy": "\"${r}/${e} meals \u00b7 Add ${n} more for subscription & free delivery\" and \"You've qualified for subscription & free delivery\""
+     },
+     "pricing": {
+      "per_meal": "$8.49 flat per meal (all 44 meals; beverages also $8.49)",
+      "discount_vs_one_time": "None on item price - identical $8.49; subscription benefit is FREE DELIVERY plus preferred/extra delivery dates",
+      "ui_copy": "\"All subscriptions qualify for FREE DELIVERY.\" / \"(Free delivery)\" subtitle on the Weekly Subscription button"
+     },
+     "delivery_frequency": "Weekly. ReCharge selling plan attached to every product; order_interval unit = \"week\"; account shows next_charge_scheduled_at, charge_interval_frequency, order_interval_frequency. Offers page: \"Hassle-free Weekly Billing & Ordering\". Week boundary from API nextWeek = Monday 04:00:00Z (midnight ET).",
+     "swap_rules": "\"You may edit your meal selections or change pick-up or delivery day at any time.\" (order-app popper copy) and \"Select new meals any time.\" Account UI has \"Edit Meals\" / \"My Meals\" per subscription; allergen exclusions (No Beef, No Pork, No Shellfish, wheat, etc.) and protein preferences updatable via PUT /subscriptions/{id}/update-allergens; delivery address updatable via /subscriptions/{id}/update-address.",
+     "pause_skip_cancel_rules": {
+      "skip": "\"Skip Next\" button per subscription; POST /account/skip-request with optional message; confirmation: \"By proceeding, you understand that you are skipping your delivery for ${date}.\"",
+      "cancel": "\"Cancel Subscription\" flow requires selecting a cancellation reason (\"Select a cancellation reason for this subscription\") plus optional message; POST /account/cancellation-request or /account/cancel-subscription; confirm dialog offers \"Keep Subscription\" vs \"Cancel Subscription\". Marketing copy: \"You can turn off your subscription at any time!\" and \"no contracts, skip or cancel anytime\" (subscription page meta description).",
+      "pause": "No explicit pause feature found in the order app; skip-next and cancel are the offered controls."
+     },
+     "cutoff_deadlines": {
+      "management_blackout": "\"We are processing orders now. You can't manage subscription between Friday 11 pm - Saturday 6 am.\" (exact in-app string; ET store timezone) - weekly order processing window Friday night",
+      "date_availability": "Server only returns orderable dates per zone; as of Fri 2026-08-21 the offered delivery dates were Sun 08/23, Mon 08/24, Wed 08/26, Thu 08/27 (zone-dependent), i.e. ordering closes roughly 2 days before a delivery date",
+      "capacity": "One-time order delivery dates have per-date slot limits (POST /shop/delivery-limits): label \"(almost sold out)\" at <=15 slots (ONE_TIME_LOW_SLOTS_THRESHOLD:15), date disabled/sold out at 0 (ONE_TIME_SOLD_OUT_THRESHOLD:0)"
+     },
+     "free_delivery_terms": "Free delivery on all weekly subscriptions (12+ meals local / 16+ carrier). Site-wide banner: \"Free delivery! Just start a weekly subscription!\" Subscribers also get \"access to preferred delivery dates\" (how-it-works) and \"Delivery Day Preference\" (offers page); order app: \"Subscribe today for free delivery and more delivery options.\""
+    },
+    "one_time": {
+     "how_it_works": "\"Pay-As-You-Go\": same menu/order flow (Select Meals -> Review Order -> Checkout) at /pages/one-time; choose home/office delivery to a supported FL zip, in-store pickup at any retail location, or (tag-gated) school/team dropoff. Order-app copy: \"Place a one-time order with no minimum quantity, delivered to your home or office, or pick up at one of our Florida store locations.\" Discount codes must be re-entered on every one-time order (first-responder page step 3).",
+     "minimums": "None - \"(No minimum order)\" / \"No minimum required\" (offers page). how-it-works: \"Our Pay-As-You-Go option lets you order fewer than 12 meals at a time.\"",
+     "pricing": "Same flat $8.49 per meal/item as subscription; no free delivery (delivery charged at checkout via Shopify shipping rates - amount not published on these pages); in-store pickup avoids delivery cost; one-time delivery dates subject to slot capacity (sold-out dates disabled)"
+    },
+    "how_it_works_steps": [
+     {
+      "step": 1,
+      "title": "Choose Your Meals",
+      "text": "Select from our wide variety of 40+ nutritious, chef-crafted meals."
+     },
+     {
+      "step": 2,
+      "title": "Get Free Delivery",
+      "text": "Enjoy free delivery when you subscribe. We also offer pay as you go options."
+     },
+     {
+      "step": 3,
+      "title": "Pick-up In-Store",
+      "text": "Stop by & shop. Our shelves are freshly stocked 7 days a week."
+     },
+     {
+      "step": 4,
+      "title": "Heat & Enjoy",
+      "text": "Enjoy your Fresh, Healthy, and Convenient Ideal Nutrition meals."
+     }
+    ],
+    "order_flow_steps": [
+     "Select Meals",
+     "Review Order",
+     "Checkout"
+    ],
+    "order_types_in_app": [
+     {
+      "name": "Weekly Subscription",
+      "subtitle": "(Free delivery)",
+      "tooltip": "Try our weekly subscription and get free home/office delivery or in-store pick-up. You may edit your meal selections or change pick-up or delivery day at any time."
+     },
+     {
+      "name": "One-time Order",
+      "subtitle": "(No minimum order)",
+      "tooltip": "Place a one-time order with no minimum quantity, delivered to your home or office, or pick up at one of our Florida store locations."
+     }
+    ],
+    "fulfillment_methods": [
+     {
+      "type": "delivery (local courier)",
+      "zones_from_api": [
+       {
+        "area": "Broward / North Miami Dade County",
+        "days": [
+         "Mon",
+         "Wed",
+         "Thu"
+        ]
+       },
+       {
+        "area": "North Broward County",
+        "days": [
+         "Sun",
+         "Mon",
+         "Wed",
+         "Thu"
+        ]
+       },
+       {
+        "area": "Martin County",
+        "days": [
+         "Mon",
+         "Wed",
+         "Thu"
+        ]
+       },
+       {
+        "area": "Palm Beach County",
+        "days": [
+         "Sun",
+         "Wed"
+        ]
+       },
+       {
+        "area": "Extended Delivery - Orange, Osceola, Brevard County",
+        "days": [
+         "Wed"
+        ]
+       },
+       {
+        "area": "Extended Delivery - Lee, Collier Counties",
+        "days": [
+         "Wed"
+        ]
+       },
+       {
+        "area": "St Lucie County",
+        "days": [
+         "Mon",
+         "Wed",
+         "Thu"
+        ]
+       },
+       {
+        "area": "Miami Dade County",
+        "days": [
+         "Thu"
+        ]
+       },
+       {
+        "area": "Vero Beach / Sebastian",
+        "days": [
+         "Wed"
+        ]
+       },
+       {
+        "area": "Vero Beach / Fort Pierce",
+        "days": [
+         "Thu"
+        ]
+       }
+      ]
+     },
+     {
+      "type": "carrier (shipped)",
+      "status": "configured but effectively test-only: single area 'Carrier Delivery Test' zip 22222, Tue-Sat dates; 16-meal subscription minimum applies"
+     },
+     {
+      "type": "in-store pickup",
+      "locations": [
+       "Boynton",
+       "East Boca",
+       "Estero",
+       "Fort Lauderdale",
+       "Lake Mary",
+       "Lake Nona",
+       "Miami",
+       "Miramar",
+       "PBG",
+       "Port St Lucie",
+       "Stuart",
+       "Wellington",
+       "WPB"
+      ],
+      "note": "each store has its own pickup days (Sun/Mon/Wed/Thu pattern); walk-in retail also stocked 7 days a week"
+     },
+     {
+      "type": "dropoff (customer-tag gated)",
+      "note": "School Dropoff (requires customer tag 'dropoff:school', e.g. Score Academy PBG) and Team Dropoff options with their own dates"
+     }
+    ],
+    "programs": [
+     {
+      "name": "Special-pricing subscription discounts (firstresponder page)",
+      "audience": "first responders, teachers, military personnel, veterans, and health care workers",
+      "discount": "Not published as a number - an 'exclusive discount' code assigned individually after ID verification",
+      "terms": "Apply via live chat: (1) click live chat button, (2) connect with an agent and attach a picture of valid ID, (3) after verification you are assigned a discount code. \"Discount codes can be applied to one-time orders & subscription plans. (Please note: you will need to re-enter your discount code for each one-time order placed.)\""
+     },
+     {
+      "name": "Subscriptions (offers-programs page)",
+      "audience": "all customers",
+      "discount": "Free Delivery",
+      "terms": "Benefits: Free Delivery; Delivery Day Preference; Hassle-free Weekly Billing & Ordering; \"You can turn off your subscription at any time!\""
+     },
+     {
+      "name": "Pay-As-You-Go (offers-programs page)",
+      "audience": "all customers",
+      "discount": "none",
+      "terms": "No minimum required; try meals before subscribing; on-demand options"
+     },
+     {
+      "name": "Heat20 (/pages/heat20)",
+      "audience": "unknown",
+      "discount": "unknown",
+      "terms": "Page exists (HTTP 200) but has no content between header and footer - empty/stub promo page"
+     }
+    ],
+    "corporate_wholesale": {
+     "corporate_accounts": {
+      "model": "Corporate subscription account by application: \"fill out the form below. Once you have filled out and completed the application, it will be submitted to the Ideal Nutrition home office where it will be thoroughly reviewed.\"",
+      "form": "Hulk Form Builder 'B2B Form'",
+      "no_published_pricing": true
+     },
+     "wholesale": {
+      "model": "Wholesale account by application: same review-by-home-office process (\"Interested in becoming an Ideal Nutrition wholesaler?\")",
+      "form": "'Wholesale Application Form' (Hulk Form Builder)",
+      "no_published_pricing": true
+     },
+     "application_fields": [
+      "Company",
+      "Primary Contact Name",
+      "Primary Contact Phone",
+      "Primary Contact Email",
+      "Company Street Address",
+      "Address Line 2",
+      "City",
+      "State/Province/Region",
+      "Postal/Zip Code",
+      "Country",
+      "Tax ID",
+      "Please attach EIN documentation (file upload)",
+      "Website URL",
+      "Social Media Handles",
+      "Number of Locations",
+      "Number of Employees",
+      "Years in Business",
+      "Intent",
+      "Questions or Comments"
+     ],
+     "related_b2b_forms_on_site": [
+      "Franchise Inquiry",
+      "Events & Partnerships",
+      "Influencer Signup",
+      "Testimonial Submission"
+     ]
+    },
+    "support_contacts": {
+     "email": "support@idealnutritionnow.com",
+     "phone": "888-557-2018",
+     "channels": [
+      "Live Chat (Zendesk)",
+      "FAQ"
+     ]
+    },
+    "local_files": {
+     "pages_dir": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages",
+     "key_files": [
+      "subscription.html (contains 213KB MENU_PARAMS with full product catalog + deliveryAreas zips)",
+      "in-menu.js (1.5MB Vue order app with all rules)",
+      "locations.json (live API snapshot of delivery/pickup/dropoff dates)",
+      "deliveryAreas.json",
+      "apply-step-1.png/-2.png/-3.png (first-responder application steps)"
+     ]
+    }
+   }
+  },
+  "locations_fl": {
+   "summary": "Cataloged 19 pages: 10 retail stores in this set (Gainesville, Lake Mary, Lake Nona, Tampa NoHo, St. Petersburg, Estero, Downtown Miami, Miramar, Downtown Fort Lauderdale, East Boynton Beach) plus 2 referenced stores outside the set (Boca Raton, Stuart); 8 pages are delivery-area landing pages (Orlando, Naples, Fort Myers, Homestead, Hollywood, Pompano Beach, Sebastian, Vero) pointing to a nearest store; 2 coming-soon stores (Oviedo, Ocoee). Store data came from embedded data-store-locator-config JSON (name/address/hours/phone/lat-lng/link). Flagged site bugs: 4 pages carry wrong-city zip lists (template copy errors) and 2 pages show stale 'Coming Soon' status for now-open stores. One assigned page (ideal-nutrition-gainesville) is a contentless stub.",
+   "data": {
+    "locations": [
+     {
+      "name": "Ideal Nutrition Gainesville",
+      "city": "Gainesville, FL",
+      "address": "3730 SW Archer Rd Suite 230, Gainesville, FL 32608",
+      "phone": "(352) 565-1380",
+      "hours": "Sun-Fri 9AM-8PM; Sat 9AM-6PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)",
+       "one-time orders"
+      ],
+      "notes": "Source page: /pages/gainesville (retail store page \u2014 store is in-city). Dedicated ordering site: https://www.idealnutritiongainesville.com/. Lat/lng 29.621997,-82.379195. FAQ confirms: 'Yes, we have a pickup store in Gainesville at 3730 SW Archer Rd Suite 230'. DATA ANOMALY: page's 'Zip codes' block lists Port St. Lucie-area zips (34952 34953 34954 34957 34979 34981 34982 34983 34984 34985 34986 34987 34988 34990 34994 34995 34996 34948) \u2014 a template copy error; neighborhoods listed are genuinely Gainesville (Haile Plantation, Duckpond, Suburban Heights, Sugarfoot, Northwood Pines, Springtree, Lincoln Estates, Pleasant Street Historic District, University Park, Oak Hammock, Northwest Gainesville, Black Acres, Highland Court Manor, Porters Community, Longleaf, Greater Gainesville)."
+     },
+     {
+      "name": "Ideal Nutrition Lake Mary",
+      "city": "Lake Mary, FL",
+      "address": "242 Wheelhouse Ln, Unit 1250, Lake Mary, FL 32746",
+      "phone": "407-536-7756",
+      "hours": "Mon-Fri 9AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source pages: /pages/lake-mary (store page) and /pages/orlando locator. Marked '(Now Open!)'. Dedicated site: https://www.idealnutritionlakemary.com/. Zip served on page: 32746. Neighborhoods: Alaqua Lakes, Cardinal Oaks, Cardinal Oaks Cove, Carisbrooke, Chase Groves, Country Club Oaks, Country Downs, Eagle Creek, Eagle's Crossing, Fountain Parke, Grande Oaks at Heathrow, Griffin Park, Hanover Woods, Magnolia Plantation, Steeple Chase, Woodbridge Lakes. Lat 28.75461752578877, lng -81.33575077116497 (lake-mary page's own locator has lng bug = 0.0)."
+     },
+     {
+      "name": "Ideal Nutrition Lake Nona",
+      "city": "Orlando (Lake Nona), FL",
+      "address": "12958 Sunstone Ave Suite 104, Orlando, FL 32832",
+      "phone": "407-250-5531",
+      "hours": "Sun-Fri 9AM-8PM; Sat 9AM-6PM (per /pages/orlando locator)",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "CONFLICT between pages: /pages/lake-nona's own locator still shows this store as 'Coming Soon' (stale), while /pages/orlando shows it OPEN with hours and an 'Order Same Day In-Store Pickup' link (to /collections/menu \u2014 no dedicated site yet). Treat as recently opened retail store. Lat 28.3789, lng -81.2416. DATA ANOMALY: /pages/lake-nona zip block lists Palm Beach County zips (33401-33499 range, 69 zips) \u2014 template copy error; its neighborhoods are genuinely Lake Nona (Laureate Park, Isles of Lake Nona, Laurel Pointe, Golf & Country Club, Northlake Park, VillageWalk at Lake Nona, Eagle Creek, Somerset Park, Meridian Parks, Fells Landing, Morningside at Lake Nona, Lake Nona Estates, Lake Nona Central)."
+     },
+     {
+      "name": "Ideal Nutrition Tampa NoHo",
+      "city": "Tampa, FL",
+      "address": "505 N. Rome Avenue, Tampa, FL 33606",
+      "phone": "(813) 492-4399",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source page: /pages/tampa (retail store page). Marked '(Now Open!)'. Dedicated site: https://www.idealnutritiontampa.com/. Lat 27.948676926690432, lng -82.47634823611216. Zips served: 33602 33603 33604 33605 33606 33607 33609 33610 33611 33612 33613 33614 33615 33616 33617 33618 33619 33620 33621 33624 33625 33626 33629 33633 33634 33635 33637 33647 33650 33655 33660 33664."
+     },
+     {
+      "name": "Ideal Nutrition St. Petersburg",
+      "city": "St. Petersburg, FL",
+      "address": "360 2nd Avenue South, Saint Petersburg, FL 33701",
+      "phone": "561-437-6100",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source page: /pages/st-petersburg (retail store page). Dedicated site: https://www.idealnutritionstpete.com/. Lat 27.7694603, lng -82.6382549. PHONE ANOMALY: 561-437-6100 is a Palm Beach County (561) number also listed for the Boca Raton store on /pages/pompano-beach \u2014 likely a central line, not a local store line. ZIP ANOMALY: page's zip block lists Palm Beach County zips (33401-33499 range) \u2014 template copy error; neighborhoods listed are genuinely St. Pete (North Kenwood, Historic Uptown, Coquina Key, Isla del Sol, Euclid St. Paul's, Disston Heights, Pasadena, Bear Creek, Tyrone)."
+     },
+     {
+      "name": "Ideal Nutrition Estero",
+      "city": "Estero, FL",
+      "address": "22780 Via Villagio, Unit 105, Estero, FL 33928",
+      "phone": "239-523-0933",
+      "hours": "Sun-Fri 9AM-8PM; Sat 9AM-6PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source pages: /pages/estero (store page, open) and /pages/naples locator ('Now Open!'). Dedicated site: https://www.idealnutritionestero.com/. Lat 26.41424308737711, lng -81.8108314615039. Zip: 33928. Neighborhoods: Bella Terra, The Preserve at Corkscrew, Corkscrew Shores, Corkscrew Woodlands, Wildblue, The Brooks, Grandezza, Stoneybrook, The Vines, Estero Park, Country Creek, Wildcat Run, West Bay Club, Miromar Lakes, Coconut Point, Breckenridge. NOTE: /pages/fort-myers locator still shows this store as '(Coming Soon)' \u2014 stale."
+     },
+     {
+      "name": "Ideal Nutrition Downtown Miami",
+      "city": "Miami, FL",
+      "address": "900 Biscayne Blvd., Miami, FL 33132",
+      "phone": "786-788-6144",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source page: /pages/miami (retail store page); also shown as nearest store on /pages/homestead. Dedicated site: https://www.idealnutritionmiami.com. Lat 25.78344, lng -80.18997. Zips served (Miami page, 78 zips): 33014 33015 33016 33018 33054 33055 33056 33106 33109 33112 33122 33125 33126 33127 33128 33129 33130 33131 33132 33133 33134 33135 33136 33137 33138 33139 33140 33141 33142 33143 33144 33145 33146 33147 33149 33150 33154 33155 33156 33157 33158 33160 33161 33162 33165 33166 33167 33168 33169 33170 33172 33173 33174 33175 33176 33177 33178 33179 33180 33181 33182 33183 33184 33185 33186 33187 33188 33189 33190 33191 33192 33193 33194 33195 33196 33198 33199 33206."
+     },
+     {
+      "name": "Ideal Nutrition Miramar",
+      "city": "Miramar, FL",
+      "address": "3 Main St, Miramar, FL 33025",
+      "phone": "954-271-3386",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source page: /pages/miramar (retail store page). Marked '(Now Open!)'. Dedicated site: https://www.idealnutritionmiramar.com/. Lat 25.985466482240227, lng -80.30018855964795. ZIP ANOMALY: page's zip block lists Port St. Lucie-area zips (34952-34996 set, same as gainesville page) \u2014 template copy error; neighborhoods are genuinely Miramar (Escada, Flamingo Estates, Harbour Lakes Estates, Huntington, Miramar Isles South, Monarch Lakes, Spanish Lakes, Windsor Palms)."
+     },
+     {
+      "name": "Ideal Nutrition Downtown Fort Lauderdale",
+      "city": "Fort Lauderdale, FL",
+      "address": "150 SE 3rd Ave Suite 103, Fort Lauderdale, FL 33304",
+      "phone": "(954) 271-1487",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)",
+       "one-time orders (delivery $6.50-$10)"
+      ],
+      "notes": "Source page: /pages/fort-lauderdale (retail store page); also shown as nearest store on /pages/hollywood. Dedicated site: https://www.idealnutritionfortlauderdale.com/. Lat 26.1213, lng -80.1397. Zips served (41): 33301 33304 33305 33306 33308 33309 33311 33313 33319 33334 33302 33303 33310 33312 33314 33315 33316 33317 33318 33321 33322 33323 33324 33325 33326 33327 33328 33329 33330 33331 33332 33335 33336 33338 33339 33340 33346 33348 33349 33351 33394."
+     },
+     {
+      "name": "Ideal Nutrition East Boynton Beach",
+      "city": "Boynton Beach, FL",
+      "address": "630 E Woolbright Rd, Suite D, Boynton Beach, FL 33435",
+      "phone": "561-437-2807",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store",
+      "services": [
+       "same-day in-store pickup",
+       "local delivery",
+       "weekly subscription (free delivery)"
+      ],
+      "notes": "Source page: /pages/boynton-beach (retail store page). Marked '(Now Open!)'. FAQ confirms: 'Yes, feel free to visit us at 630 E Woolbright Rd, Suite D'. Dedicated site: https://idealnutritionboynton.com. Lat 26.51356760956034, lng -80.0573006846598. Zips served: 33424 33425 33426 33435 33436 33437 33472 33473 33474. Page's locator JSON also contains one empty/blank location entry (data artifact)."
+     },
+     {
+      "name": "Ideal Nutrition Boca Raton",
+      "city": "Boca Raton, FL",
+      "address": "329 E Palmetto Park Rd, Boca Raton, FL 33432",
+      "phone": "561-437-6100",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store (referenced \u2014 page not in this batch)",
+      "services": [
+       "same-day in-store pickup"
+      ],
+      "notes": "Not one of the assigned pages; appears as the nearest store in the /pages/pompano-beach locator. Store page: https://idealnutritionnow.com/pages/ideal-nutrition-boca. Lat 26.3509, lng -80.080459. Phone shared with St. Petersburg listing (561-437-6100)."
+     },
+     {
+      "name": "Ideal Nutrition Stuart",
+      "city": "Stuart, FL",
+      "address": "1909 NW Federal Hwy, Stuart, FL 34994",
+      "phone": "(772) 255-7655",
+      "hours": "Mon-Fri 7AM-8PM; Sat 9AM-6PM; Sun 9AM-8PM",
+      "type": "retail store (referenced \u2014 page not in this batch)",
+      "services": [
+       "same-day in-store pickup"
+      ],
+      "notes": "Not one of the assigned pages; appears as the nearest store in the /pages/sebastian and /pages/vero locators. Dedicated site: http://www.idealnutritionstuart.com. Lat 27.227967, lng -80.265339."
+     },
+     {
+      "name": "Orlando / Orange County delivery area",
+      "city": "Orlando, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery; one-time orders $6.50-$10)",
+       "pickup at nearest stores: Lake Mary and Lake Nona"
+      ],
+      "notes": "Source page: /pages/orlando \u2014 delivery-area landing page, no Orlando-proper store. Locator lists Lake Mary (open), Lake Nona (open), Oviedo (coming soon), Ocoee (coming soon). Zips served (44): 32714 32703 34734 34747 32751 34761 32801 32803 32804 32805 32806 32807 32808 32809 32810 32811 32812 32814 32817 32818 32819 32820 32822 32824 32825 32826 32827 32828 32829 32831 32832 32833 32834 32835 32836 32839 32821 32830 32837 32765 34786 34787 32789 32792."
+     },
+     {
+      "name": "Naples delivery area",
+      "city": "Naples, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery; individual meals $6.50-$10)",
+       "pickup at nearest store: Estero"
+      ],
+      "notes": "Source page: /pages/naples \u2014 delivery-area landing page; nearest store shown is Ideal Nutrition Estero (Now Open!). Zips served: 34103 34104 34105 34108 34109 34112 34113 34114 34116 34117 34120 34110 34119."
+     },
+     {
+      "name": "Fort Myers delivery area",
+      "city": "Fort Myers, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery; one-time orders $6.50-$10)",
+       "pickup at nearest store: Estero"
+      ],
+      "notes": "Source page: /pages/fort-myers \u2014 delivery-area landing page; nearest store shown is Estero, still labeled '(Coming Soon)' on this page (STALE \u2014 /pages/estero and /pages/naples show it open). Zips served: 33901 33905 33907 33908 33912 33913 33916 33919 33966 33967."
+     },
+     {
+      "name": "Homestead delivery area",
+      "city": "Homestead, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery; individual/one-time orders $6.50-$10)",
+       "pickup at nearest store: Downtown Miami"
+      ],
+      "notes": "Source page: /pages/homestead \u2014 delivery-area landing page; nearest store shown is Ideal Nutrition Downtown Miami. Zips served: 33030 33031 33032 33033 33035 33039 33090 33092 33034."
+     },
+     {
+      "name": "Hollywood delivery area",
+      "city": "Hollywood, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery; individual/one-time orders $6.50-$10)",
+       "pickup at nearest store: Downtown Fort Lauderdale"
+      ],
+      "notes": "Source page: /pages/hollywood \u2014 delivery-area landing page; nearest store shown is Ideal Nutrition Downtown Fort Lauderdale. Zips served: 33019 33020 33021 33022 33024 33025 33026 33027 33029 33081 33083 33023."
+     },
+     {
+      "name": "Pompano Beach delivery area",
+      "city": "Pompano Beach, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery; individual/one-time orders $6.50-$10)",
+       "pickup at nearest store: Boca Raton"
+      ],
+      "notes": "Source page: /pages/pompano-beach \u2014 delivery-area landing page; nearest store shown is Ideal Nutrition Boca Raton (329 E Palmetto Park Rd, Boca Raton, FL 33432). Zips served: 33060 33062 33063 33064 33066 33067 33068 33069 33073 33076 33061 33072."
+     },
+     {
+      "name": "Sebastian delivery area",
+      "city": "Sebastian, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery)",
+       "pickup at nearest store: Stuart"
+      ],
+      "notes": "Source page: /pages/sebastian \u2014 delivery-area landing page; nearest store shown is Ideal Nutrition Stuart (1909 NW Federal Hwy, Stuart, FL 34994). Zips served: 32976 32958 32978."
+     },
+     {
+      "name": "Vero Beach delivery area",
+      "city": "Vero Beach, FL",
+      "address": null,
+      "phone": null,
+      "hours": null,
+      "type": "delivery-only area",
+      "services": [
+       "home delivery (weekly subscription = free delivery)",
+       "pickup at nearest store: Stuart"
+      ],
+      "notes": "Source page: /pages/vero \u2014 delivery-area landing page; nearest store shown is Ideal Nutrition Stuart. Zips served: 32960 32961 32962 32963 32964 32965 32966 32967 32968 32969."
+     }
+    ],
+    "coming_soon": [
+     {
+      "name": "Ideal Nutrition Oviedo",
+      "city": "Oviedo, FL",
+      "address": "1121 Alafaya Trail, Suite 1061, Oviedo, FL 32765",
+      "phone": "689-281-9941",
+      "hours": "Coming Soon",
+      "type": "retail store (coming soon)",
+      "notes": "Listed in /pages/orlando store locator as '(Coming Soon)'. Lat 28.666786084097822, lng -81.21198467135189."
+     },
+     {
+      "name": "Ideal Nutrition Ocoee",
+      "city": "Ocoee, FL",
+      "address": "Ocoee Village Center, 10700 Clarcona Ocoee Road, Suite 160, Ocoee, FL 32703",
+      "phone": "407-885-0161",
+      "hours": "Coming Soon",
+      "type": "retail store (coming soon)",
+      "notes": "Listed in /pages/orlando store locator as '(Coming Soon)'. Lat 28.59956802848642 (lng missing/0.0 in source JSON)."
+     }
+    ],
+    "shared_facts": {
+     "pricing": "Individual meals uniformly $8.49 on all pages; 40+ menu options weekly; no contracts, pause anytime.",
+     "delivery_model": "Free delivery with weekly subscription on every page; one-time/individual-meal delivery $6.50-$10 depending on order size/plan.",
+     "sourcing_claim": "All meals ship fresh (never frozen) from South Florida kitchens in insulated bags with gel packs.",
+     "typical_store_hours": "Older/South-FL stores: Mon-Fri 7AM-8PM, Sat 9AM-6PM, Sun 9AM-8PM. Newer stores (Gainesville, Lake Nona, Estero): Sun-Fri 9AM-8PM, Sat 9AM-6PM. Lake Mary: Mon-Fri 9AM-8PM, Sat 9AM-6PM, Sun 9AM-8PM.",
+     "data_source": "Each landing page embeds a Google-Maps store locator config in a <script type=\"application/json\" data-store-locator-config> block with locations[] (name, address, hours, phone, link, lat/lng); saved HTML at /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/*.html.",
+     "known_site_bugs": "Zip-code blocks on gainesville and miramar pages contain Port St. Lucie zips; lake-nona and st-petersburg pages contain Palm Beach County zips (template copy errors \u2014 treat those four zip lists as unreliable). fort-myers and lake-nona locators show stale 'Coming Soon' status for stores that other pages show as open."
+    }
+   }
+  },
+  "faqs": {
+   "summary": "Cataloged Ideal Nutrition's FAQ page (40 Q&As across 6 sections), food-safety page, nutrition disclaimer, benefits/diet-benefits diet descriptions, and the new-packaging FAQ. All 6 pages fetched successfully (HTTP 200) with the browser UA. Key policies: meals always fresh (never frozen-shipped), 12-day fridge shelf life with printed Consume By date, freezable; USDA- and Florida DBPR-approved facilities (35\u00b0F plating, 30\u00b0F outgoing); cannot serve customers with moderate-to-severe food allergies (shared-allergen facility); trays are BPA/PFAS-free, recyclable, microwave-only heating; free delivery on subscriptions, $6.50-$10 pay-as-you-go; delivery limited to south and parts of central Florida via own refrigerated fleet; Friday 11 PM ET weekly order deadline; nutrition values are Cheftec database estimates, not medical advice.",
+   "data": {
+    "faqs": [
+     {
+      "question": "Can subscription plans be canceled or paused?",
+      "answer": "Yes. Plans can be cancelled and billing postponed up to 30 days. Call 888-557-2018, email support@idealnutritionnow.com, or chat prior to next billing; or submit a skip request from My Account > Other Options. A more detailed cancellation policy is linked on the page.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "Are meals fresh or frozen?",
+      "answer": "Meals are always fresh, packed in insulated bags with frozen gel packs to hold refrigerated temperatures in transit. Refrigerate on delivery; each meal has a printed 'consume by' date. Meals can be safely frozen if not eaten by that date; when heating from frozen, add a few extra minutes (times vary by microwave).",
+      "section": "Getting Started"
+     },
+     {
+      "question": "What type of meals do you offer?",
+      "answer": "Menu rotates weekly with meals for various dietary preferences and goals: Traditional, Paleo, Keto, Vegetarian, Vegan, and more. Each meal has a detailed ingredient list and full nutrition information, viewable by clicking the meal image then 'Nutritional Information.'",
+      "section": "Getting Started"
+     },
+     {
+      "question": "How many people does each meal feed?",
+      "answer": "Each meal is individually portioned to serve one adult. Nutrition and ingredients vary meal to meal; review the full label by clicking the meal image on the menu page.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "Does the meal menu change?",
+      "answer": "Yes, new meals are added each week (menu page linked).",
+      "section": "Getting Started"
+     },
+     {
+      "question": "How do I edit my subscription meal selection?",
+      "answer": "Go to Dashboard > My Subscription tab > View. If no changes are made, meals are selected automatically based on previous order preferences.",
+      "section": "Getting Started / Managing my Subscription (appears in both)"
+     },
+     {
+      "question": "Is this a contract?",
+      "answer": "No contracts, no strings \u2014 stay only as long as you love the meals.",
+      "section": "Getting Started / Managing my Subscription (appears in both)"
+     },
+     {
+      "question": "If I become a subscriber, when will I get billed each week?",
+      "answer": "Subscriptions are billed each week on the same day. Pause or cancel any time via 1-888-557-2018, support@idealnutritionnow.com, chat, or My Account > Other Options.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "How many times a week are meals delivered?",
+      "answer": "Delivery days vary by area; a delivery-day lookup is linked on the page.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "Do you have pick up locations?",
+      "answer": "Yes \u2014 retail locations open daily; walk in, grab, and go (locations page linked).",
+      "section": "Getting Started"
+     },
+     {
+      "question": "Do you offer free delivery?",
+      "answer": "Yes, all subscription orders are delivered for free.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "I don't want to subscribe, what do I do?",
+      "answer": "Pay-as-you-go plans are offered with no commitment required.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "How do I order?",
+      "answer": "Order a scheduled delivery or order for pick-up at a retail location via links on the page.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "How are the meals delivered?",
+      "answer": "Orders are packed in insulated bags with specialized ice packs that keep meals at safe temperatures for up to four hours after delivery. Transported in refrigerated vans by an Ideal Nutrition driver; a text message notifies you when delivery is completed.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "What if I have an allergy?",
+      "answer": "Every meal includes an allergen declaration. Per the Terms and Conditions, individuals with food allergies or dietary restrictions are strongly advised to review ingredient and allergen information on packaging and the website before consumption. All meals are prepared in a facility that also processes wheat, milk, soy, eggs, tree nuts, peanuts, fish, and shellfish.",
+      "section": "Getting Started"
+     },
+     {
+      "question": "How do I skip a delivery?",
+      "answer": "Contact customer service (support@idealnutritionnow.com, 1-888-557-2018, or chat), or submit a skip request from My Account > Other Options.",
+      "section": "Managing my Subscription"
+     },
+     {
+      "question": "Is there a delivery fee on my subscription orders?",
+      "answer": "No \u2014 free delivery on any Ideal Nutrition meal plan subscription, no extra fees.",
+      "section": "Managing my Subscription"
+     },
+     {
+      "question": "How do I pause or cancel my subscription?",
+      "answer": "Email support@idealnutritionnow.com, use Live Chat, or call 1-888-557-2018; or skip/cancel the next delivery or pick-up via My Account > Other Options. Note: subscription customers must complete the remainder of the current billing cycle before cancellation takes effect.",
+      "section": "Managing my Subscription"
+     },
+     {
+      "question": "How do I return my delivery bag?",
+      "answer": "Leave insulated bags and ice packs out for collection on the next scheduled delivery date. Never retain more than two bags at any time during a subscription. Bags may also be returned to any Ideal Nutrition retail location.",
+      "section": "Managing my Subscription"
+     },
+     {
+      "question": "What is the deadline to order each week?",
+      "answer": "Friday at 11:00 PM (ET). If no selection is made, Ideal Nutrition automatically curates the order based on previous selections and stated preferences.",
+      "section": "Managing my Subscription"
+     },
+     {
+      "question": "Can you accommodate customers with severe life-threatening food allergies?",
+      "answer": "No. Ideal Nutrition cannot accommodate customers with severe or life-threatening food allergies. By signing up you agree to the terms and conditions and understand Ideal Nutrition is not responsible for any food-related allergic reactions, mild or severe. Food is prepared in a facility handling nuts, gluten, dairy, shellfish, and other common allergens; cross-contamination cannot be guaranteed against. If you have a moderate to severe food allergy, they cannot serve you. Questions: 1-888-557-2018 or support@idealnutritionnow.com.",
+      "section": "Food Safety"
+     },
+     {
+      "question": "How safe is the packaging?",
+      "answer": "Trays are 100% recyclable, food-grade, U.S.-sourced, free from toxic chemicals, additives, and heavy metals. The black color is purely aesthetic \u2014 no iron oxide pigments or metallic additives. Microwave-safe with non-outgassing resins (no harmful gases/chemicals when heated). PFAS- and BPA-free at every stage of production.",
+      "section": "Food Safety"
+     },
+     {
+      "question": "How are the meals plated at Ideal Nutrition?",
+      "answer": "After cooking, ingredients are rapidly cooled to safe plating temperatures in refrigerated plating rooms. Meals are plated in a USDA- and Florida DBPR-approved temperature-controlled facility at 35\u00b0F, then transferred to a USDA- and Florida DBPR-approved outgoing facility at 30\u00b0F where orders are packed into insulated bags and loaded into refrigerated vehicles. Facilities undergo daily sanitation and inspection. Plating team members wear full protective gear (body suits, head and face coverings) and use sanitized tools.",
+      "section": "Food Safety"
+     },
+     {
+      "question": "At what temperature should I keep my meals?",
+      "answer": "Keep hot cooked food between 140 and 165 degrees Fahrenheit. Keep cold food below 40 degrees Fahrenheit.",
+      "section": "Food Safety"
+     },
+     {
+      "question": "What is the best way to track my daily macro intake with Ideal Nutrition?",
+      "answer": "Meals are available in the MyFitnessPal app for daily tracking (www.myfitnesspal.com).",
+      "section": "Nutrition and Ingredients"
+     },
+     {
+      "question": "What type of meals do you offer? (Nutrition and Ingredients variant)",
+      "answer": "Menu changes weekly with menus for different dietary needs: Traditional, Paleo, Keto, Vegetarian, Vegan, Breakfast and more. Ingredients and nutrition info viewable by clicking the meal's picture or the (i) icon.",
+      "section": "Nutrition and Ingredients"
+     },
+     {
+      "question": "How can I send Ideal Nutrition new meal ideas?",
+      "answer": "New ideas are welcomed; a submission link is provided on the page.",
+      "section": "Nutrition and Ingredients"
+     },
+     {
+      "question": "Do you offer low sodium meals?",
+      "answer": "Sodium is kept as low as possible. To find the lowest-sodium meals, click each meal photo then Nutritional Information to check sodium content; meals can be updated weekly.",
+      "section": "Nutrition and Ingredients"
+     },
+     {
+      "question": "How long do meals last?",
+      "answer": "Meals stay fresh up to 12 days in the fridge until the next delivery arrives; a 'Consume By' date is printed on each meal label.",
+      "section": "Nutrition and Ingredients"
+     },
+     {
+      "question": "What is your delivery fee?",
+      "answer": "$0 for subscribers to any meal plan. Pay-as-you-go delivery fee ranges from $6.50 to $10 per delivery.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "Where do you deliver?",
+      "answer": "Currently all of south Florida and some of central Florida; reach is always increasing (Delivery Areas page linked).",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "Which delivery carrier do you use?",
+      "answer": "All deliveries are made by Ideal Nutrition Logistics. Drivers are trained on food safety and health code; deliveries use refrigerated vehicles keeping food below 40 degrees.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "How are my meals packaged?",
+      "answer": "Meals come in completely BPA-free individual plastic containers, freezable and microwaveable, safe for food storage and microwave heating, and recyclable. Shipped in insulated bags with gel packs holding refrigerated temperatures. Gel packs are normally slightly melted on arrival (they release cold air into the bag as they melt); transfer meals to the fridge immediately after opening.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "Do I need to be home to receive my meals?",
+      "answer": "No. Insulated bags with gel packs keep the bag at refrigerated temperatures. Driver transports orders in a refrigerated van and a text message is sent when meals are dropped off. Transfer meals to the fridge immediately.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "How does the food stay fresh during transit?",
+      "answer": "Meals are delivered in refrigerated vehicles and packaged in an insulated bag with ice packs. Slightly melted gel packs on arrival are normal; transfer meals to the fridge immediately.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "Do you offer curbside pickup?",
+      "answer": "Yes, for any in-store pickup order: pull up to the storefront, call in with your name and order info, and the order is brought out.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "Where are your retail locations?",
+      "answer": "Many retail locations in South Florida; see the Store Locator page.",
+      "section": "Deliveries and Retail Locations"
+     },
+     {
+      "question": "How do I get points for my purchase?",
+      "answer": "1 point per $2.50 spent at any retail location; 100 points = 1 free meal.",
+      "section": "Misc FAQs"
+     },
+     {
+      "question": "How do I open my own Ideal Nutrition Store?",
+      "answer": "See the Franchise Inquiry page.",
+      "section": "Misc FAQs"
+     }
+    ],
+    "food_safety": {
+     "shelf_life": "Meals stay fresh up to 12 days refrigerated; each label carries a printed 'Consume By' date. Meals can be safely frozen if not consumed by the printed date.",
+     "storage": "Refrigerate immediately upon delivery. Keep cold food below 40\u00b0F; keep hot cooked food between 140\u00b0F and 165\u00b0F. Insulated delivery bags with gel/ice packs hold safe temperatures up to four hours after delivery; slightly melted gel packs on arrival are normal.",
+     "heating_instructions": "Microwave only ('and nowhere else'). Remove any sauce cups from inside the package first; ensure the 'ideal seal' is cracked/open before microwaving. When heating from frozen, add a few extra minutes to the standard heating time (times vary by microwave). After the meal, recycle the container or run it through the dishwasher to reuse it.",
+     "packaging": {
+      "trays": "100% recyclable, food-grade, U.S.-sourced materials; free from toxic chemicals, additives, and heavy metals; PFAS-free and BPA-free at every production stage; microwave-safe non-outgassing resins; black color is purely aesthetic (no iron oxide pigments or metallic additives). Containers are freezable, microwaveable, and dishwasher-reusable.",
+      "new_packaging_changes": "Higher-quality ingredients strategically separated by compartments; more even heating due to new container layout; same amount of food as before; reduced plastic (eliminating 10 tons of plastic waste in 2025) while more durable and secure; clearer label extending to the side of the container. Rolling out for in-store and delivery purchases.",
+      "delivery_packaging": "Insulated bags with frozen gel/ice packs; orders transported in refrigerated vans/trucks by Ideal Nutrition Logistics drivers keeping food below 40\u00b0F; text notification on delivery completion. Bags/ice packs are returned by leaving them out on the next delivery date (max two bags retained) or at any retail location.",
+      "labeling": "Full-disclosure packaging: 'Consume By Date' and nutrition facts clearly labeled on meals and on the website; every meal includes an allergen declaration."
+     },
+     "claims": [
+      "Meals are plated and packaged at USDA- and Florida DBPR-approved temperature-controlled facilities (plating room 35\u00b0F; outgoing facility 30\u00b0F) with daily sanitation and inspection/quality-assurance procedures.",
+      "Ingredients are rapidly cooled to safe plating temperatures immediately after cooking in refrigerated plating rooms.",
+      "All plating team members wear full protective gear (body suits, head and face coverings) and use sanitized tools for plating and measuring.",
+      "Meals are always fresh, never shipped frozen.",
+      "Allergy policy: cannot accommodate customers with severe or life-threatening food allergies; will not serve customers with moderate to severe food allergies. Facility processes wheat, milk, soy, eggs, tree nuts, peanuts, fish, shellfish, gluten, and other common allergens; cross-contamination cannot be ruled out; company disclaims responsibility for food-related allergic reactions per its terms and conditions."
+     ]
+    },
+    "diets_supported": [
+     {
+      "name": "Traditional",
+      "description": "A road map to healthy eating: rather than highly processed foods stripped of nutrients and flavor, traditional diets celebrate seasonal and regional produce, hearty recipes, and the pleasures of the table."
+     },
+     {
+      "name": "Paleo",
+      "description": "'Hunter-gatherer' style animal- and plant-based eating: meat, natural animal products (eggs, honey, coconut oil), vegetables, healthy fats, fruits, and raw nuts/seeds; eliminates all dairy, legumes, oils, and grains. Premise: recently emerged processed foods drove chronic diseases like obesity and diabetes."
+     },
+     {
+      "name": "Ketogenic (Keto)",
+      "description": "Reduces carbohydrate intake and raises fat intake so the body burns fat rather than carbohydrates as fuel; used for decades as an epilepsy treatment and being explored for other uses."
+     },
+     {
+      "name": "Vegetarian",
+      "description": "Refrains from most meat and animal products, with many forms (e.g., lacto-vegetarians exclude meat and fish but allow dairy; others cut dairy but allow fish); positives and negatives vary by person."
+     },
+     {
+      "name": "Vegan",
+      "description": "Eliminates ALL animal products; composed of plant-based, high-fiber foods: fruits, vegetables, whole grains, nuts, roots, spices, seeds, and legumes."
+     },
+     {
+      "name": "Breakfast",
+      "description": "Breakfast meal menu (named in FAQ meal types and site diet navigation; no dedicated description on the benefits pages)."
+     },
+     {
+      "name": "Comfort Cravings",
+      "description": "Listed in site diet navigation (Comfort Cravings Meal Delivery); no description on the fetched pages."
+     },
+     {
+      "name": "Protein by the Oz",
+      "description": "Listed in site diet navigation (Protein by the Oz Meal Delivery); no description on the fetched pages."
+     },
+     {
+      "name": "Gluten-Free",
+      "description": "Listed in site diet navigation (Gluten-Free Meal Delivery); no description on the fetched pages."
+     },
+     {
+      "name": "Non-GMO",
+      "description": "Listed in site diet navigation (Non-GMO Meal Delivery); no description on the fetched pages."
+     },
+     {
+      "name": "GLP-1 Friendly",
+      "description": "Listed in site diet navigation (GLP-1 Friendly Meal Delivery); no description on the fetched pages."
+     }
+    ],
+    "general_diet_benefits_claimed": {
+     "weight_control": "A balanced diet of whole grains, vegetables, fruits with smaller portions of dairy and meat makes maintaining healthy body weight easier by leaving less room for calorie-dense processed foods and fatty/sugary snacks.",
+     "immune_system": "Balanced diet supplies vitamins/minerals needed for immune function; even minimal deficiencies (vitamin A, B-vitamins, C, E, zinc, iron, selenium) can impair it. Cites David Katz, M.D., M.P.H., director of Yale Prevention Research Center, on essential nutrients and vascular function.",
+     "heart_health": "Cites the American Heart Association: healthy diet/lifestyle are the best weapons against cardiovascular disease; unrefined whole grains, fruits, vegetables help control weight and blood pressure; fish twice weekly recommended; oily fish omega-3s can help lower coronary artery disease risk.",
+     "energy": "Healthy carbohydrates (whole grains, fruits, vegetables, legumes) digest slowly, steadying blood sugar and insulin for steady energy; healthy proteins from lean meats, poultry, fish, whole grains, tofu, beans, nuts."
+    },
+    "disclaimers": {
+     "nutrition_disclaimer": "Nutrient values are estimates only; variations may occur due to product availability, food preparation, ingredient origin and freshness, and other factors. Estimates are developed with Cheftec software (National Restaurant Association endorsed; an FDA-recognized method) using database nutrition analysis, one of two FDA-approved methods. No representation or warranty is made regarding the Cheftec database information, which may change.",
+     "not_medical_advice": "The site is not a substitute for a trained health professional. Nutritional information is for informational purposes only; nothing on the site constitutes medical advice or care, and none of it should be used to diagnose or treat any health problem or disease. Consult a physician/health care provider before taking any product or using any information on the site; discuss concerns with a physician or registered dietitian.",
+     "allergy_disclaimer": "Per terms and conditions, Ideal Nutrition is not responsible for any food-related allergic reactions, mild or severe; cannot serve customers with moderate to severe food allergies; facility handles nuts, gluten, dairy, shellfish, and other common allergens and cross-contamination cannot be guaranteed against.",
+     "cancellation_policy_note": "Subscription customers must complete the remainder of their current billing cycle before cancellation takes effect; billing may be postponed up to 30 days."
+    },
+    "contact": {
+     "phone": "1-888-557-2018",
+     "email": "support@idealnutritionnow.com",
+     "channels": [
+      "phone",
+      "email",
+      "live chat",
+      "My Account > Other Options (skip/cancel)"
+     ]
+    }
+   }
+  },
+  "delivery": {
+   "summary": "Cataloged Ideal Nutrition delivery zones from 12 pages. Found the full zip->zone->delivery-day mapping embedded as JavaScript (vars cities/zipArrays/deliveryDays) on /pages/zip-lookup: 10 zones, 439 unique FL zips. Delivery model: free delivery for active weekly subscribers, per-order fee on one-time orders (amount not published), delivery windows 8AM-8PM on zone-specific days, no order cutoff times published on these pages. Notable anomalies: martin-county page's visible zip list mistakenly shows Tampa zips (33602-33664); hillsborough-county's 28 zips appear in NO zip-lookup zone (Tampa NoHo store is pickup-only, no home delivery in the validator); seminole zips ride inside the 'Extended Delivery - Orange, Osceola, Brevard' Wednesday zone; lee-county zips inside the 'Lee, Collier' Wednesday zone. delivery-areas-1 and delivery-areas-2 are near-duplicate drafts of delivery-areas with identical zone/day data.",
+   "data": {
+    "delivery_model": {
+     "days_per_week_by_area": "varies by zone: 1 day (extended areas) to 4 days (North Broward)",
+     "delivery_window": "8AM - 8PM on scheduled days (all zones)",
+     "cutoffs": "none published on any of these pages",
+     "fees": {
+      "subscribers": "Free delivery for active weekly subscribers ('Free delivery! Just start a weekly subscription!')",
+      "one_time_orders": "One-time orders incur a delivery fee on a per order basis (amount not published on these pages)"
+     },
+     "free_delivery_rules": "Free delivery applies to active subscribers only; footnoted on delivery-areas: '*Free delivery applies to active subscribers. One-time orders incur a delivery fee on a per order basis.'",
+     "eta_contact": "1-888-557-2018 on delivery day for better ETA; times can change due to environmental factors and order volume",
+     "packaging": "meals arrive chilled in BPA-free containers with gel packs, in insulated delivery bags (county-page FAQs)",
+     "zip_validator_mechanics": "zip-lookup page validates client-side against embedded JS arrays (var cities, var zipArrays, var deliveryDays) and POSTs every lookup {code,status,location,user_id} to https://reports.idealnutritionnow.com/api/zip-code; match fires confetti + 'You are within our delivery area!' with Area and Delivery Days",
+     "published_marketing_zones_from_delivery_areas_page": [
+      {
+       "area": "Palm Beach County",
+       "days": "Sundays & Wednesdays 8AM-8PM"
+      },
+      {
+       "area": "Miami Dade County",
+       "days": "Mondays, Wednesdays, & Thursdays 8AM-8PM"
+      },
+      {
+       "area": "Broward County",
+       "days": "Sunday, Mondays, Wednesdays & Thursdays 8AM-8PM"
+      },
+      {
+       "area": "Fort Pierce, Vero Beach & Sebastian",
+       "days": "Wednesdays & Thursdays (varies by area) 8AM-8PM"
+      },
+      {
+       "area": "Martin & St. Lucie County",
+       "days": "Monday, Wednesdays, & Thursdays 8AM-8PM"
+      },
+      {
+       "area": "City of Orlando",
+       "days": "Wednesdays 8AM-8PM"
+      }
+     ]
+    },
+    "zip_list_found": true,
+    "zones": [
+     {
+      "name": "Broward / North Miami Dade County",
+      "delivery_days": [
+       "Monday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "cities_or_zips": [
+       "33004",
+       "33008",
+       "33009",
+       "33010",
+       "33012",
+       "33013",
+       "33014",
+       "33015",
+       "33016",
+       "33018",
+       "33019",
+       "33020",
+       "33021",
+       "33022",
+       "33023",
+       "33024",
+       "33025",
+       "33026",
+       "33027",
+       "33028",
+       "33029",
+       "33054",
+       "33055",
+       "33056",
+       "33061",
+       "33072",
+       "33081",
+       "33083",
+       "33138",
+       "33141",
+       "33147",
+       "33150",
+       "33154",
+       "33160",
+       "33161",
+       "33162",
+       "33163",
+       "33167",
+       "33168",
+       "33169",
+       "33179",
+       "33180",
+       "33188",
+       "33191",
+       "33192",
+       "33302",
+       "33303",
+       "33310",
+       "33312",
+       "33314",
+       "33315",
+       "33316",
+       "33317",
+       "33318",
+       "33321",
+       "33322",
+       "33323",
+       "33324",
+       "33325",
+       "33326",
+       "33327",
+       "33328",
+       "33329",
+       "33330",
+       "33331",
+       "33332",
+       "33335",
+       "33336",
+       "33338",
+       "33339",
+       "33340",
+       "33346",
+       "33348",
+       "33349",
+       "33351",
+       "33388",
+       "33394",
+       "33443"
+      ],
+      "notes": "78 unique zips; overlaps Miami Dade zone on several 331xx/330xx zips"
+     },
+     {
+      "name": "North Broward County",
+      "delivery_days": [
+       "Sunday",
+       "Monday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "cities_or_zips": [
+       "33060",
+       "33062",
+       "33063",
+       "33064",
+       "33065",
+       "33066",
+       "33067",
+       "33068",
+       "33069",
+       "33071",
+       "33073",
+       "33076",
+       "33301",
+       "33304",
+       "33305",
+       "33306",
+       "33308",
+       "33309",
+       "33311",
+       "33313",
+       "33319",
+       "33334",
+       "33441",
+       "33442"
+      ],
+      "notes": "24 zips; most delivery days of any zone (4/week); covers Pompano, Coral Springs, Deerfield, Parkland, downtown Fort Lauderdale"
+     },
+     {
+      "name": "Martin County",
+      "delivery_days": [
+       "Monday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "cities_or_zips": [
+       "33455",
+       "34957",
+       "34990",
+       "34991",
+       "34992",
+       "34994",
+       "34996",
+       "34997"
+      ],
+      "notes": "8 zips (Stuart, Palm City, Hobe Sound, Jensen Beach). WARNING: the /pages/martin-county page's visible 'Zip codes:' block erroneously lists 32 Tampa-area zips (33602-33664); this zip-lookup list is authoritative"
+     },
+     {
+      "name": "Palm Beach County",
+      "delivery_days": [
+       "Sunday",
+       "Wednesday"
+      ],
+      "cities_or_zips": [
+       "33401",
+       "33402",
+       "33403",
+       "33404",
+       "33405",
+       "33406",
+       "33407",
+       "33408",
+       "33409",
+       "33410",
+       "33411",
+       "33412",
+       "33413",
+       "33414",
+       "33415",
+       "33416",
+       "33417",
+       "33418",
+       "33420",
+       "33421",
+       "33422",
+       "33424",
+       "33425",
+       "33426",
+       "33427",
+       "33428",
+       "33429",
+       "33431",
+       "33432",
+       "33433",
+       "33434",
+       "33435",
+       "33436",
+       "33437",
+       "33438",
+       "33444",
+       "33445",
+       "33446",
+       "33447",
+       "33448",
+       "33449",
+       "33458",
+       "33460",
+       "33461",
+       "33462",
+       "33463",
+       "33464",
+       "33466",
+       "33467",
+       "33468",
+       "33469",
+       "33470",
+       "33472",
+       "33473",
+       "33474",
+       "33477",
+       "33478",
+       "33480",
+       "33481",
+       "33482",
+       "33483",
+       "33484",
+       "33486",
+       "33487",
+       "33488",
+       "33496",
+       "33497",
+       "33498",
+       "33499"
+      ],
+      "notes": "69 zips; WPB, Boca, Boynton, Delray, Jupiter, Wellington, PBG"
+     },
+     {
+      "name": "Extended Delivery - Orange, Osceola, Brevard County",
+      "delivery_days": [
+       "Wednesday"
+      ],
+      "cities_or_zips": [
+       "32701",
+       "32703",
+       "32707",
+       "32708",
+       "32714",
+       "32746",
+       "32750",
+       "32751",
+       "32754",
+       "32765",
+       "32771",
+       "32773",
+       "32779",
+       "32789",
+       "32792",
+       "32801",
+       "32803",
+       "32804",
+       "32805",
+       "32806",
+       "32807",
+       "32808",
+       "32809",
+       "32810",
+       "32811",
+       "32812",
+       "32814",
+       "32817",
+       "32818",
+       "32819",
+       "32820",
+       "32821",
+       "32822",
+       "32824",
+       "32825",
+       "32826",
+       "32827",
+       "32828",
+       "32829",
+       "32830",
+       "32831",
+       "32832",
+       "32833",
+       "32834",
+       "32835",
+       "32836",
+       "32837",
+       "32839",
+       "32901",
+       "32904",
+       "32905",
+       "32907",
+       "32908",
+       "32909",
+       "32934",
+       "32935",
+       "32937",
+       "32940",
+       "32948",
+       "32950",
+       "33848",
+       "33896",
+       "33897",
+       "34734",
+       "34739",
+       "34741",
+       "34742",
+       "34743",
+       "34744",
+       "34746",
+       "34747",
+       "34758",
+       "34759",
+       "34761",
+       "34769",
+       "34771",
+       "34772",
+       "34773",
+       "34786",
+       "34787"
+      ],
+      "notes": "80 zips, Wednesday only; despite the zone name it also contains all 12 Seminole County zips (32701-32792 range) listed on the seminole-county page, plus Orlando, Kissimmee/Osceola, and Melbourne/Brevard"
+     },
+     {
+      "name": "Extended Delivery - Lee, Collier Counties",
+      "delivery_days": [
+       "Wednesday"
+      ],
+      "cities_or_zips": [
+       "33430",
+       "33440",
+       "33476",
+       "33493",
+       "33901",
+       "33904",
+       "33905",
+       "33907",
+       "33908",
+       "33909",
+       "33912",
+       "33913",
+       "33914",
+       "33916",
+       "33919",
+       "33920",
+       "33928",
+       "33935",
+       "33936",
+       "33956",
+       "33966",
+       "33967",
+       "33971",
+       "33972",
+       "33973",
+       "33974",
+       "33976",
+       "33990",
+       "34103",
+       "34104",
+       "34105",
+       "34108",
+       "34109",
+       "34110",
+       "34112",
+       "34113",
+       "34114",
+       "34116",
+       "34117",
+       "34119",
+       "34120",
+       "34134",
+       "34135",
+       "34141",
+       "34142",
+       "34172"
+      ],
+      "notes": "46 zips, Wednesday only; Fort Myers, Cape Coral, Estero, Bonita Springs, Naples; also includes inland 33430/33440/33476/33493 (Belle Glade/Clewiston corridor)"
+     },
+     {
+      "name": "St Lucie County",
+      "delivery_days": [
+       "Monday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "cities_or_zips": [
+       "34948",
+       "34952",
+       "34953",
+       "34954",
+       "34957",
+       "34979",
+       "34981",
+       "34982",
+       "34983",
+       "34984",
+       "34985",
+       "34986",
+       "34987",
+       "34988",
+       "34990",
+       "34994",
+       "34995",
+       "34996"
+      ],
+      "notes": "18 unique zips; Port St. Lucie, Tradition, Fort Pierce south"
+     },
+     {
+      "name": "Miami Dade County",
+      "delivery_days": [
+       "Thursday"
+      ],
+      "cities_or_zips": [
+       "33002",
+       "33010",
+       "33011",
+       "33013",
+       "33014",
+       "33015",
+       "33017",
+       "33030",
+       "33031",
+       "33032",
+       "33033",
+       "33034",
+       "33035",
+       "33039",
+       "33054",
+       "33055",
+       "33056",
+       "33090",
+       "33092",
+       "33101",
+       "33102",
+       "33106",
+       "33109",
+       "33111",
+       "33112",
+       "33114",
+       "33116",
+       "33119",
+       "33122",
+       "33124",
+       "33125",
+       "33126",
+       "33127",
+       "33128",
+       "33129",
+       "33130",
+       "33131",
+       "33132",
+       "33133",
+       "33134",
+       "33135",
+       "33136",
+       "33137",
+       "33138",
+       "33139",
+       "33140",
+       "33141",
+       "33142",
+       "33143",
+       "33144",
+       "33145",
+       "33146",
+       "33149",
+       "33152",
+       "33153",
+       "33154",
+       "33155",
+       "33156",
+       "33157",
+       "33158",
+       "33159",
+       "33160",
+       "33161",
+       "33162",
+       "33164",
+       "33165",
+       "33166",
+       "33168",
+       "33169",
+       "33170",
+       "33172",
+       "33173",
+       "33174",
+       "33175",
+       "33176",
+       "33177",
+       "33178",
+       "33179",
+       "33180",
+       "33181",
+       "33182",
+       "33183",
+       "33184",
+       "33185",
+       "33186",
+       "33187",
+       "33189",
+       "33190",
+       "33193",
+       "33195",
+       "33196",
+       "33197",
+       "33198",
+       "33199",
+       "33206",
+       "33222",
+       "33231",
+       "33233",
+       "33234",
+       "33238",
+       "33239",
+       "33242",
+       "33243",
+       "33245",
+       "33247",
+       "33255",
+       "33256",
+       "33257",
+       "33261",
+       "33265",
+       "33266",
+       "33269",
+       "33280",
+       "33283",
+       "33296",
+       "33299"
+      ],
+      "notes": "116 unique zips, Thursday only in the lookup (the marketing delivery-areas page says Mon/Wed/Thu for Miami Dade \u2014 northern Dade zips get the extra days via the Broward/North Miami Dade zone overlap)"
+     },
+     {
+      "name": "Vero Beach / Sebastian",
+      "delivery_days": [
+       "Wednesday"
+      ],
+      "cities_or_zips": [
+       "32948",
+       "32957",
+       "32958",
+       "32960",
+       "32961",
+       "32962",
+       "32963",
+       "32964",
+       "32965",
+       "32966",
+       "32967",
+       "32968",
+       "32969",
+       "32970",
+       "32976",
+       "32978"
+      ],
+      "notes": "16 unique zips"
+     },
+     {
+      "name": "Vero Beach / Fort Pierce",
+      "delivery_days": [
+       "Thursday"
+      ],
+      "cities_or_zips": [
+       "32948",
+       "32960",
+       "32962",
+       "32963",
+       "32967",
+       "32968",
+       "34945",
+       "34946",
+       "34947",
+       "34949",
+       "34950",
+       "34951",
+       "34981",
+       "34982"
+      ],
+      "notes": "14 unique zips; overlaps Vero/Sebastian zone (those zips get both Wed and Thu)"
+     }
+    ],
+    "county_pages": {
+     "palm-beach-county": {
+      "neighborhoods": [
+       "Downtown",
+       "El Cid",
+       "Flamingo Park",
+       "Grandview Heights",
+       "Old Northwood",
+       "Northwood",
+       "Northwood Hills",
+       "Prospect Park",
+       "Northboro Park",
+       "North Shore",
+       "Poinciana Park",
+       "Pleasant City",
+       "Andros Isle",
+       "South End",
+       "Westfield",
+       "Water Catchment Area"
+      ],
+      "page_zip_count": 73,
+      "all_page_zips_in_lookup": true,
+      "stores": [
+       "Downtown WPB - 480 Hibiscus St Suite 101, West Palm Beach FL 33401",
+       "PBG - 5510 PGA Blvd Suite 113, Palm Beach Gardens FL 33418",
+       "Downtown Boca Raton - 329 E Palmetto Park Rd, Boca Raton FL 33432",
+       "East Boynton Beach (Now Open!) - 630 E Woolbright Rd Suite D, Boynton Beach FL 33435"
+      ]
+     },
+     "broward-county": {
+      "neighborhoods": [
+       "Fort Lauderdale",
+       "Plantation",
+       "Pembroke Pines",
+       "Sunrise",
+       "Hollywood",
+       "Deerfield Beach",
+       "Miramar",
+       "Lauderhill",
+       "Coral Springs",
+       "Weston",
+       "Pompano Beach",
+       "Tamarac",
+       "Davie",
+       "Coconut Creek",
+       "Margate",
+       "Parkland"
+      ],
+      "page_zip_count": 79,
+      "all_page_zips_in_lookup": true,
+      "stores": [
+       "Downtown Fort Lauderdale - 150 SE 3rd Ave Suite 103, Fort Lauderdale FL 33304",
+       "Miramar (Now Open!) - 3 Main St, Miramar FL 33025"
+      ]
+     },
+     "dade-county": {
+      "neighborhoods": [
+       "Miami",
+       "Hialeah",
+       "Miami Gardens",
+       "Homestead",
+       "Doral",
+       "Kendall",
+       "Miami Beach",
+       "The Hammocks",
+       "Westchester",
+       "North Miami",
+       "Coral Gables",
+       "Aventura",
+       "Key Biscayne",
+       "Coconut Grove",
+       "Little Havana",
+       "Wynwood"
+      ],
+      "page_zip_count": 127,
+      "all_page_zips_in_lookup": true,
+      "stores": [
+       "Downtown Miami - 900 Biscayne Blvd, Miami FL 33132"
+      ]
+     },
+     "st-lucie-county": {
+      "neighborhoods": [
+       "Port St. Lucie",
+       "St. Lucie West",
+       "Tradition",
+       "Fort Pierce",
+       "White City",
+       "River Park",
+       "Indian River Estates",
+       "Lakewood Park",
+       "Hutchinson Island South",
+       "South Hutchinson Island",
+       "North Hutchinson Island",
+       "Fort Pierce South",
+       "Fort Pierce North",
+       "Spanish Lakes",
+       "Torino",
+       "Palm Lake Park"
+      ],
+      "page_zip_count": 21,
+      "all_page_zips_in_lookup": true,
+      "stores": [
+       "Tradition Port St Lucie (Now Open!) - 10348 SW Discovery Way, Port St. Lucie FL 34987 (kitchen located here; store listed 'Coming Soon' in one widget)"
+      ],
+      "notes": "meals cooked fresh in the Port St. Lucie kitchen"
+     },
+     "martin-county": {
+      "neighborhoods": [
+       "Stuart",
+       "Palm City",
+       "Jensen Beach",
+       "Hobe Sound",
+       "Indiantown",
+       "Jupiter Island",
+       "Port Salerno",
+       "Sewall's Point",
+       "Rio",
+       "North River Shores",
+       "Ocean Breeze"
+      ],
+      "page_zip_count": 32,
+      "all_page_zips_in_lookup": false,
+      "data_error": "page's 'Zip codes:' block lists Tampa zips 33602-33664 instead of Martin County zips; use zip-lookup zone (33455, 34957, 34990-34997) as authoritative",
+      "stores": [
+       "Stuart - 1909 NW Federal Hwy, Stuart FL 34994 (pickup available)"
+      ]
+     },
+     "lee-county": {
+      "neighborhoods": [
+       "Cape Coral",
+       "Fort Myers",
+       "Bonita Springs",
+       "Estero",
+       "Sanibel",
+       "Fort Myers Beach",
+       "Lehigh Acres",
+       "North Fort Myers",
+       "San Carlos Park",
+       "Gateway",
+       "Villas",
+       "Iona",
+       "Cypress Lake",
+       "Three Oaks",
+       "Pine Island Center",
+       "St. James City"
+      ],
+      "page_zip_count": 27,
+      "all_page_zips_in_lookup": true,
+      "delivery_zone": "Extended Delivery - Lee, Collier Counties (Wednesday only)",
+      "stores": [
+       "Estero - 22780 Via Villagio Unit 105, Estero FL 33928 (Same Day In-Store Pickup)"
+      ]
+     },
+     "seminole-county": {
+      "neighborhoods": [
+       "Wekiva",
+       "Heathrow",
+       "Geneva",
+       "Live Oak Reserve",
+       "Winter Springs",
+       "Oviedo",
+       "Longwood Lakes",
+       "Lake Howell",
+       "Saint Josephs",
+       "Lake Mary",
+       "Goldenrod",
+       "Beck Hammock",
+       "Longwood",
+       "Bear Lake",
+       "Fern Park",
+       "Casselberry"
+      ],
+      "page_zip_count": 12,
+      "all_page_zips_in_lookup": true,
+      "delivery_zone": "zips fall inside 'Extended Delivery - Orange, Osceola, Brevard County' zone (Wednesday only)",
+      "stores": [
+       "Lake Mary - 242 Wheelhouse Ln Unit 1250, Lake Mary FL 32746 (Same Day In-Store Pickup)",
+       "Oviedo (Coming Soon) - 1121 Alafaya Trail Suite 1061, Oviedo FL 32765"
+      ]
+     },
+     "hillsborough-county": {
+      "neighborhoods": [
+       "Blumingdale",
+       "Riverview",
+       "University",
+       "Ruskin",
+       "Valrico",
+       "Lutz",
+       "Wimauma",
+       "Temple Terrace",
+       "Seffner",
+       "Dover",
+       "Thonotosassa",
+       "Gibsonton",
+       "Sun City Center",
+       "Town n Country",
+       "Greater Carrollwood",
+       "Citrus Park"
+      ],
+      "page_zip_count": 28,
+      "all_page_zips_in_lookup": false,
+      "gap": "none of the 28 page zips (33503-33598) appear in any zip-lookup zone -- Hillsborough has no home-delivery zone in the validator; service is via Tampa NoHo store pickup",
+      "stores": [
+       "Tampa NoHo (Now Open!) - 505 N Rome Avenue, Tampa FL 33606 (Same Day In-Store Pickup)"
+      ]
+     }
+    },
+    "anomalies_and_notes": [
+     "delivery-areas-1 and delivery-areas-2 are byte-identical near-duplicates of delivery-areas (draft copies) with the same zone/day content; not linked from nav",
+     "zip-lookup zone days vs marketing page days disagree for Miami Dade (lookup: Thursday only for the core-Dade zone; marketing page: Mon/Wed/Thu) -- overlap zips shared with the 'Broward / North Miami Dade' zone get Mon/Wed/Thu, which reconciles the two",
+     "several zips appear in two zones (e.g. 330xx/331xx North Dade zips, Vero Beach 329xx zips, 34957/34990/34994/34996 Martin-StLucie border) -- the JS returns the FIRST matching zone, so order matters: Broward/North Miami Dade wins over Miami Dade; Martin wins over St Lucie; Vero/Sebastian wins over Vero/Fort Pierce",
+     "one-time delivery fee amount is not published anywhere on these 12 pages",
+     "county landing pages share a common template: zip checker widget, store finder, 20 sample meals all at $8.49, benefits block (40+ menu options weekly, no contracts, delivered refrigerated), FAQ block",
+     "raw HTML files saved under /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/; parsed zone JSON at /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/zip_zones.json and county extract at .../county_pages.json"
+    ]
+   }
+  },
+  "company_tech": {
+   "summary": "Cataloged Ideal Nutrition company story (founded 2016 by Wolfgang Brunet, ex-law-enforcement; INC 5000 #1757 in 2025; 10-year timeline), franchise program (franchising since 2020; public inquiry form plus a password-gated NDA franchise portal on custom backend api-v2.idealnutritionnow.com; no terms public), tech stack (Shopify, custom private theme 'in-shopify-theme', Recharge subscriptions, Klaviyo, Analyzify GA4, PageFly, Lucky Orange, Shoplift, Zendesk, accessiBe, Zigpoll, Avada SEO, Instafeed, Elfsight, Consentmo, HulkApps forms), and brand (black + yellow #f7ca00, Montserrat body / Hanson Bold display, anniversary logo, 'Stop Cooking, Start Saving'). All pages returned 200; franchise, news, and events-and-partnerships pages have little or no unique body content (noted in data). Raw HTML saved under /tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/.",
+   "data": {
+    "company": {
+     "founded": "2016",
+     "founders": [
+      {
+       "name": "Wolfgang Brunet",
+       "title": "Founder and CEO",
+       "background": "Former South Florida law enforcement officer; started the company to share the benefits he experienced from eating prepared meals made with whole, real ingredients"
+      }
+     ],
+     "legal_name": "Ideal Nutrition LLC",
+     "mission": "Create affordable, delicious, and healthy meals through teamwork, innovation, and a positive work environment, while maintaining an unwavering commitment to delivering a consistently high-quality product",
+     "story_highlights": [
+      "Began 2016 in a 900 sq ft commercial kitchen with a fleet of four vehicles",
+      "Healthy meal prep service serving Florida: Orlando to Homestead, East Coast to Fort Myers; goal of full statewide coverage",
+      "Now operates two high-capacity kitchens plus a centralized distribution center; flagship 43,000 sq ft kitchen off Haverhill Road (West Palm Beach) is the central production/logistics hub; new 45,000+ sq ft distribution center added in 2026",
+      "Delivers thousands of meals each week across Florida; fleet grew to 28+ branded vehicles by 2025 plus 4 marketing-specific vehicles (2024)",
+      "INC 5000 2025: ranked #1757 nationally (first year on list), #176 in Florida, #81 in South Florida, #31 nationally in consumer services",
+      "Sports partnerships: Cognizant Classic / formerly Honda Classic (yearly, since 2021), Miami Heat official partner (since 2022), Florida Panthers official meal prep company (since 2024, Stache Dash support), Miami Marlins choice for healthy prepared meals (2025)",
+      "2025 sustainable packaging launch eliminates 10+ tons of plastic waste in 2025 alone; containers 100% recycled material, recyclable, BPA free",
+      "Community: donates 1,000+ pounds of meals weekly to local shelters; supports Little Smiles (South Florida children's nonprofit); 'Save Lives, Save Money' discounts for active-duty military, veterans, first responders, teachers, healthcare workers; pet adoption/education/disaster-relief charity work",
+      "2026 marks the company's 10-year anniversary (site running an anniversary logo); launched Ideal Juices cold-pressed juice line powered by Monday Juicery ($8.49/juice, five SKUs: Greens, Roots, Zest, Citrus, Amber)",
+      "Meals plated/packaged at USDA- and Florida DBPR-approved temperature-controlled facilities with daily sanitation and QA inspection; 40+ meals on menu, new meals weekly, $8.49/meal price point, free delivery on subscriptions"
+     ],
+     "growth_stats": {
+      "revenue": null,
+      "meals_sold": "'Millions of Healthy Meals Sold' (careers page claim; no exact figure)",
+      "employees": "Careers page states both 'over 300 dedicated employees' and a stat block '200 Employees (and Counting)' \u2014 internally inconsistent; page also contains leftover lorem-ipsum placeholder text",
+      "other": [
+       "Thousands of meals delivered each week",
+       "'Highest Rated Meal Prep in Florida' (self-claim)",
+       "INC 5000 2025 rank #1757 of 5000",
+       "31 location/delivery-area pages listed in footer, ~19 retail storefronts named in timeline"
+      ]
+     },
+     "timeline": [
+      {
+       "year": "2016",
+       "event": "Founded; began in a 900 sq ft commercial kitchen with a fleet of four vehicles"
+      },
+      {
+       "year": "2017-2018",
+       "event": "Growth via online purchases and home/office deliveries on value proposition of quality at an affordable price"
+      },
+      {
+       "year": "2019",
+       "event": "First walk-in retail location opened in West Palm Beach (February); upstairs office added \u2014 first step toward formal HQ"
+      },
+      {
+       "year": "2020",
+       "event": "First FRANCHISE retail location opened (March 2020)"
+      },
+      {
+       "year": "2021",
+       "event": "Relocated to 10,000 sq ft kitchen; added 11 fleet vehicles; corporate HQ launched; new storefronts Boca Raton and Palm Beach Gardens; yearly partnership with Cognizant Classic (formerly Honda Classic) began"
+      },
+      {
+       "year": "2022",
+       "event": "Opened flagship 43,000 sq ft kitchen off Haverhill Road (central production/logistics hub); became official partner of the Miami Heat"
+      },
+      {
+       "year": "2023",
+       "event": "Storefronts: Miami (March), Wellington (April), Stuart (December); began delivering to Miami-Dade County"
+      },
+      {
+       "year": "2024",
+       "event": "Became official meal prep company of the Florida Panthers (Stache Dash + community wellness); moved into larger premium office space; delivery extended south to Homestead; rolled out 4 marketing vehicles"
+      },
+      {
+       "year": "2025",
+       "event": "Updated sustainable packaging (10+ tons plastic saved); strengthened Miami Marlins partnership; INC 5000 recognition (#1757 national, #176 FL, #81 South FL, #31 consumer services); fleet grew to 28+ branded vehicles; storefronts opened in Gainesville, Fort Lauderdale, St. Petersburg, Lake Nona, Port St. Lucie; delivery extended north to Orlando and west to Naples"
+      },
+      {
+       "year": "2026",
+       "event": "10-year anniversary; storefronts added in Miramar, Boynton Beach, Estero, Lake Mary, Tampa with more planned; launched Ideal Juices (cold-pressed, powered by Monday Juicery); added new 45,000+ sq ft distribution center"
+      }
+     ]
+    },
+    "franchise": {
+     "is_franchising": true,
+     "since": "March 2020 (first franchise retail location per company timeline)",
+     "terms_shown": "None public. No fees, royalties, investment ranges, or FDD details on the site. /pages/franchise contains only an iframe to https://api-v2.idealnutritionnow.com/franchise \u2014 a password-gated 'Ideal Nutrition Franchise Portal' with a 3-step flow: (1) enter access password provided by the Ideal Nutrition team, (2) e-sign a Non-Disclosure Agreement (name/email/title/company + drawn signature), (3) view a confidential franchise manual. /pages/franchise-inquiry hosts a public application form (HulkApps Form Builder) reviewed by the 'Ideal Nutrition home office'.",
+     "pitch_points": [
+      "Positioned as franchise opportunity with 'one of INC 5000's fastest growing private companies in America'",
+      "Applications submitted to home office for thorough review",
+      "Confidential materials (franchise manual) released only after password access + signed NDA",
+      "Custom in-house backend (api-v2.idealnutritionnow.com) runs the franchise portal \u2014 not a third-party franchise SaaS"
+     ]
+    },
+    "tech_stack": {
+     "platform": "Shopify (store: ideal-nutrition-now.myshopify.com, shop_id 43089821856; Shop Pay / shop.app checkout, Shopify Web Pixels Manager; bilingual EN/Espanol storefront)",
+     "theme": "Custom private theme 'in-shopify-theme/master' (schema_name 'Ideal Nutrition', schema_version 1.0.0, theme id 184321081708, theme_store_id null \u2014 not a theme-store theme; Vite-hashed bundles in-theme.DpnZ4MH4.js / in-theme.hyz5_J7d.css, theme version t/178; Splide.js 4.1.4 carousel via jsdelivr)",
+     "subscription_app": "Recharge (static.rechargecdn.com/assets/js/widget.min.js script tag; products carry native Shopify selling_plan_groups)",
+     "loyalty_app": "None detected on-site. Retail loyalty is an in-store POS points program ($2.50 spent = 1 point; 100 points = free meal, join at retail checkout); online 'rewards' = subscription perks (free delivery, priority delivery dates) plus first-responder/military/teacher/healthcare discount program. GrowaveWishlist/PushOwl/Okendo strings on pages are PageFly's integration catalog, not installed apps",
+     "sms_or_push_app": "Klaviyo (email + onsite, company_id WKBvNF, klaviyo-email-marketing-sms embed block); no dedicated SMS app (Postscript/Attentive) detected",
+     "reviews_app": "None actively rendering. Theme JS contains Okendo metafield hooks (okendoProductReviewAverageValue/Count) but no Okendo widget script; no Judge.me/Loox/Yotpo/Stamped scripts. Elfsight widget platform loaded (static.elfsight.com + apps.elfsight.com, app id f179570c-35b7-4b9d-8eea-c7f53f374c17) \u2014 likely powers testimonials/reviews embed",
+     "analytics": [
+      "Analyzify GA4 & Ads Tracking Shopify app (an_ga4_gads, an_fb, an_gtm, an_gtag_ss server-side gtag modules)",
+      "Google Analytics 4 via gtag (G-P7DHQH7X9Y)",
+      "Lucky Orange session recording/heatmaps (site-id 2f766875)",
+      "Shoplift A/B testing / CRO (shoplift.ai, price-test observers in theme)",
+      "Zigpoll surveys/polls (accountId 6696c251922950380bc7e291)",
+      "Veritone pixel (pixel.veritone-ce.com, pixel-id 94b31727-30f4-4d3b-b565-3646d4fa88ee) \u2014 ad attribution",
+      "Shopify Web Pixels Manager (sandboxed customer events)"
+     ],
+     "other_apps": [
+      "PageFly Landing Page Builder (extension 01a01da9-...; gmap, instagram, facebook, htmlvideo elements)",
+      "HulkApps Form Builder (powers franchise-inquiry and other forms)",
+      "Consentmo GDPR cookie consent (gdpr-backpack)",
+      "Zendesk chat/support widget (key 699d4b24-bb63-4453-9e17-dc96d12760c8)",
+      "accessiBe accessibility widget (acsbapp.com, leadColor #146ff8)",
+      "Instafeed Instagram feed (cdn.nfcube.com)",
+      "Avada SEO Suite (seo.apps.avada.io)",
+      "Elfsight widget platform",
+      "Custom in-house backend: api-v2.idealnutritionnow.com (franchise NDA portal; company runs custom APIs alongside Shopify)",
+      "Google Fonts (Montserrat variable)"
+     ]
+    },
+    "brand": {
+     "logo_url": "https://idealnutritionnow.com/cdn/shop/files/anniversary-logo_1088x.png (current = 10-year anniversary variant of logo)",
+     "primary_colors": {
+      "primary_black": "#000000 (--colors_primary)",
+      "brand_yellow_cta": "#f7ca00 (--colors_secondary; CTA buttons; hover #e6ba00; light tint #fff2b9)",
+      "text_dark": "#252223 (--colors_default)",
+      "warning_yellow": "#ffc529",
+      "danger_red": "#ee4343",
+      "green_accent": "#30763c / #30783b (health/eco accents)",
+      "neutrals": "#5b5b5b, #c1c9c9, #f3f4f4, #f8f8f8"
+     },
+     "fonts": {
+      "body_and_ui": "Montserrat (Google Fonts variable 100-900, italic; 109 uses in theme CSS \u2014 dominant face)",
+      "display": "Hanson Bold (custom @font-face, HansonBold.woff2 self-hosted, weight 700 \u2014 headline/display font)"
+     },
+     "tagline": "Hero: 'Stop Cooking, Start Saving'. SEO/OG title: 'Florida's Fresh & Healthy Meal Delivery Service'. Recurring triad: 'Fresh, Healthy, and Convenient'. Advantage bullets: Clean Ingredients, Always Fresh, Macro Friendly, Chef Crafted, Locally Made, Community Focused, USDA and FDA certified, $8.49/meal",
+     "tone_notes": "Energetic, value-forward ('affordable', '$8.49/meal', 'free delivery'), health/macro-focused, community- and service-member-oriented (founder ex-law-enforcement, first-responder discounts, charity), family-feel customer service voice, eco-conscious messaging, bilingual EN/ES, black-and-yellow athletic aesthetic (Hanson Bold display + Montserrat)"
+    },
+    "page_notes": {
+     "franchise": "Body is only the gated iframe portal (api-v2.idealnutritionnow.com/franchise); no marketing copy",
+     "news": "Renders a contact/support template (phone, email, live chat, Support/Sales departments) \u2014 no news articles",
+     "events-and-partnerships": "Empty body \u2014 nav/footer only",
+     "ideal-careers": "Contains leftover placeholder content ('Heading 4', lorem ipsum); job listings routed to Indeed.com",
+     "raw_html_dir": "/tmp/claude-0/-home-user-ai-hedge-fund/1907c4b3-6657-555b-ba9a-5be9c62a1281/scratchpad/pages/"
+    }
+   }
+  }
+ }
+}
